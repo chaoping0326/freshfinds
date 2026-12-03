@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keeper Security: Vault First or PAM First? | FreshFinds</title>
+    <meta name="description" content="Keeper sells password management, KeeperPAM, Secrets Manager and self-managed Keeper. Decide by identity type, then let the certification list filter the rest.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 21 de maio de 2026 | Categoria: Software</div>
+    <h1>Keeper Security: Vault First or PAM First?</h1>
+
+    <div class="article-body">
+        <p>Keeper's homepage leads with privileged access management and FedRAMP High, which is the right pitch for a federal agency and the wrong one for a five-person studio that simply needs to stop sharing logins in a spreadsheet. The same catalogue serves both, split across password management, KeeperPAM, Secrets Manager, Endpoint Privilege Manager, KeeperDB and a self-managed edition. The first decision is not which product — it is which identity you are trying to control.</p>
+        <h2>Four Products, Four Different Buyers</h2>
+        <table>
+            <thead><tr><th>Product</th><th>Who actually buys it</th><th>The trigger</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Personal and Family</td><td>Households, freelancers</td><td>Shared logins and a breach you read about</td></tr>
+            <tr>
+            <td>Business and Enterprise password management</td><td>Teams of any size</td><td>Staff turnover and shared credentials</td></tr>
+            <tr>
+            <td>KeeperPAM</td><td>Infrastructure and operations teams</td><td>Standing admin access and no audit trail</td></tr>
+            <tr>
+            <td>Secrets Manager, KeeperDB, Endpoint Privilege Manager</td><td>Platform and database teams</td><td>Machine identities and database sessions</td></tr>
+            <tr>
+            <td>Self-Managed Keeper</td><td>Regulated or air-gapped environments</td><td>Data must not leave your infrastructure</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/f74fGjRU1XvTvrzl_abcaGW18hjLeYhEWiSxcrGVmQECznOI_bDTBPH4oqfou_b4zntJ6nZXqzFwF5HeDFt06qiEXuc86rEGzm_b_b1nVwP1Dgg_c_c?url=https%3A%2F%2Fwww.keepersecurity.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Keepersecurity</a>.</p>
+        <h2>The Question That Sorts the Catalogue</h2>
+        <p>Ask what is being protected, not who is logging in. A human typing a password needs a vault with sharing, rotation and a breach check. A service account presenting a key needs a secrets manager. An administrator opening a production database needs a session that is recorded, limited in time and revocable. Those are three different products and three different budgets, and most failed evaluations start with one of them and end up comparing features that belong to the others.</p>
+        <h2>Just-in-Time Access Is the Feature to Evaluate</h2>
+        <p>The detail that separates KeeperPAM from a password vault is the removal of standing privilege: access granted just in time, elevation controls, session control and full audit trails across admins, workloads and service accounts. The practical test in a trial is simple — can you prove, after the fact, who opened which session and what they did in it, without asking the administrator to volunteer the information? If the answer is a spreadsheet and a memory, the product is not doing the job you are buying it for.</p>
+        <h2>KeeperAI and What Automatic Termination Means</h2>
+        <p>KeeperAI is described as analysing privileged activity and classifying risk in real time, automatically ending high-risk sessions and generating encrypted, forensic-ready summaries. For a buyer, that translates into one question worth asking in a demo: what counts as high-risk, and who configures it? A system that terminates sessions on a rule you did not write will eventually terminate one you needed, and the difference between a useful feature and a support ticket is how much of that logic you can inspect and tune.</p>
+        <h2>Certifications as a Procurement Filter</h2>
+        <p>The compliance list is long — FedRAMP High, GovRAMP High, FIPS 140-3, ISO 27001, 27017 and 27018, SOC 2, HIPAA, GDPR, FDA 21 CFR Part 11, CMMC Level 1, PCI DSS Level 1 — and it is best used as a filter rather than as a score. If you sell to a federal agency, FedRAMP High ends the conversation early. If you handle patient data, HIPAA is the gate. If you take card payments, PCI DSS Level 1 matters more than the rest combined. Everything else on the list is reassurance you can quote to your own security team.</p>
+        <h2>What a Trial Should Prove</h2>
+        <p>Keeper runs a free trial and the site is explicit that personal, business and MSP trials are separate journeys. Use the trial to test three things rather than to browse: import your existing vault, provision one privileged account through PAM, and run a report. The architecture claim — zero trust, zero knowledge, end-to-end encryption decrypted at device and record level — is not something a buyer can verify, but the operational claims are, and a trial that never runs a report tells you nothing about the audit trail you are paying for.</p>
+        <h2>What to Skip</h2>
+        <p>Skip the PAM evaluation if you have no standing privilege to remove; a vault with rotation and sharing is cheaper and enough. Skip Secrets Manager until you have machine identities to manage. Skip the competitive comparison pages until you have a shortlist, because they are written to flatter the reader's current vendor choice. And skip the enterprise tier for a team that has not yet imported a single vault — migration, not features, is what slows adoption.</p>
+        <h2>Self-Managed Keeper, and Who It Is For</h2>
+        <p>Self-Managed Keeper runs on your own infrastructure, and it exists for organisations that cannot accept a cloud vault regardless of how many attestations it holds: defence contractors, some health systems, anyone with a residency clause written into a contract. The trade is operational — you own patching, backup and availability. Choose it because a clause requires it, not because it sounds more secure, since the cloud edition carries the FedRAMP and ISO attestations your auditors will ask about.</p>
+        <h2>The Numbers They Quote</h2>
+        <p>150 plus countries served, 100,000 plus business customers, five million people secured, plus analyst placements: the 2026 Gartner Magic Quadrant for PAM, an EMA overall leader position, seven consecutive years as a G2 enterprise leader and five on GigaOm. Those figures answer a legitimate procurement question — will this vendor still exist in three years. They do not answer whether the product fits your team, and no quadrant placement ever has.</p>
+        <h2>The Order to Evaluate In</h2>
+        <ul>
+            <li>Run the free dark web scan for the personal case, or the business equivalent for a team.</li>
+            <li>Write down every identity you have: humans, service accounts, admins, databases.</li>
+            <li>Pick the one product that covers the largest group of those identities first.</li>
+            <li>Only then test PAM, and judge it on the audit report rather than the dashboard.</li>
+        </ul>
+        <blockquote><p>A password manager protects a login. A PAM platform protects the ability to prove what happened after it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Start with the identities you actually have, not the product with the strongest headline. Vaults for humans, secrets managers for machines, PAM for administrators and sessions, self-managed for data that cannot leave the building — and the certification list only matters to the extent it matches the compliance you are already being audited against.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/f74fGjRU1XvTvrzl_abcaGW18hjLeYhEWiSxcrGVmQECznOI_bDTBPH4oqfou_b4zntJ6nZXqzFwF5HeDFt06qiEXuc86rEGzm_b_b1nVwP1Dgg_c_c?url=https%3A%2F%2Fwww.keepersecurity.com%2F" target="_blank" rel="sponsored nofollow noopener">Start a Keeper Trial</a></p>
+        </div>
+        <p>Product names, certifications and trial paths above were taken from the site at the time of writing; editions and compliance scopes change, so confirm the current specification with the vendor before you commit.</p>
+        <p style="font-size:13px;color:#888;">Keepersecurity 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/f74fGjRU1XvTvrzl_abcaGW18hjLeYhEWiSxcrGVmQECznOI_bDTBPH4oqfou_b4zntJ6nZXqzFwF5HeDFt06qiEXuc86rEGzm_b_b1nVwP1Dgg_c_c?url=https%3A%2F%2Fwww.keepersecurity.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

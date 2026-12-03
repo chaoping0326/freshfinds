@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sea NY: build the outfit from the dress outward | FreshFinds</title>
+    <meta name="description" content="How to shop Sea NY's four collections as one wardrobe: dresses first, outerwear that fits over them, bottoms that pair back, and accessories that finish it">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 29 de abril de 2026 | Categoria: Lifestyle</div>
+    <h1>Sea NY: build the outfit from the dress outward</h1>
+
+    <div class="article-body">
+        <p>A shop with four collections and no styling copy leaves you to invent the order. Sea NY's site is arranged around dresses, bottoms, outerwear and accessories, with new arrivals at the front, and that arrangement is more useful than it first looks: it is a wardrobe in four parts rather than four separate shops. The efficient way through it is to pick the part that carries the outfit — usually the dress — and then work outward, adding only the pieces that make the first one wearable on more than one occasion.</p>
+        <h2>Start with the dress, and ask three questions</h2>
+        <p>The dresses collection is the natural entry point, and a dress is the easiest single purchase to get right because it makes the whole silhouette decision for you. Ask three questions before you add anything to the cart. Where will it be worn — a working day, an evening, a weekend? What goes underneath and over it, because a slip dress and a shirt dress need completely different outer layers? And can it be worn twice in a fortnight, or is it a one-event purchase? A dress that fails the third question is a dress that hangs unworn, and that is the most common expensive mistake in womenswear.</p>
+        <h2>Outerwear has to fit over the dress, not beside it</h2>
+        <p>The outerwear collection is where a dress purchase is quietly confirmed or cancelled. A coat that fits over a T-shirt will not necessarily close over a knit dress, and a cropped jacket that works with tailored bottoms can look wrong over a full skirt. The practical rule is to decide the dress first and the outerwear second, then check the two together in the size chart: sleeve length relative to the dress sleeve, and room across the chest. If you are buying outerwear without a specific dress in mind, buy the longer, plainer shape — it is the one that works over the most of what you already own.</p>
+        <table>
+            <thead><tr><th>What you own</th><th>What to add</th><th>Why it works</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>A plain dress</td><td>A structured outer layer</td><td>Changes the occasion without changing the dress</td></tr>
+            <tr>
+            <td>A print dress</td><td>A neutral coat or jacket</td><td>Keeps the print as the focal point</td></tr>
+            <tr>
+            <td>Tailored bottoms</td><td>A simple top in a second colour</td><td>Builds two outfits from one pair</td></tr>
+            <tr>
+            <td>A dress worn weekly</td><td>Accessories that repeat it</td><td>Same dress, different reading</td></tr>
+            <tr>
+            <td>Nothing that layers</td><td>One knit and one outer layer</td><td>Turns summer pieces into autumn ones</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/ddf5cQ0Mh2h8MwYukhxhgAn2ASA_b6LxDf0sIZD_aHB4eM82p3aCETauQMfUHJtKSI5bEEfZdibUk_bj34xm1Y91Il9x8NcrymSiwBYRcQLpg_c_c?url=https%3A%2F%2Fsea-ny.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sea Ny</a>.</p>
+        <p>The table works backwards from what is already in the wardrobe, which is the only honest way to shop a collection page. If a row does not apply to you, skip it and move to the next; if two rows apply, the second purchase is the one that unlocks the first.</p>
+        <h2>Bottoms, and the top that is missing</h2>
+        <p>Bottoms are the collection that most often produces a half-outfit, because the piece that finishes them — the right top — is not in the same place on the site. Two things help. First, decide the rise and the hem against shoes you already own, since those are the two measurements a product page cannot resolve for you. Second, look for a top that works with the waistband you have chosen rather than the trend you have seen: a top that tucks cleanly and a bottom that sits at a height you are comfortable in will be worn together for years. If you are buying one item here, buy the bottom, because it is the piece that changes what the rest of the wardrobe can do.</p>
+        <h2>Accessories: the cheapest second outfit</h2>
+        <p>The accessories collection is the smallest and the highest-leverage. A belt changes the waist of a dress; a bag changes the register of an outfit from daytime to evening; a scarf adds the colour that a neutral wardrobe is missing. The mistake is buying accessories as decoration rather than as function, because decoration competes with the clothes while function completes them. Before buying, name the outfit it will be worn with. If you cannot name one, the accessory is a maybe, and a maybe is a return.</p>
+        <h2>New Arrivals is a rotation, not a queue</h2>
+        <p>New arrivals at the top of the site are the part that changes most often, which makes them useful as a rotation and dangerous as a to-do list. A workable habit is to check the section once a fortnight, buy only what answers a gap you already noticed, and ignore everything else — the arrivals will still be there, and the ones that matter will still be in your size for longer than the ones that do not. Shopping the newest page every week is how a wardrobe becomes a collection of similar things bought at different times.</p>
+        <h2>The account, and the $50 line</h2>
+        <p>Creating an account is worth doing before the first order rather than after it, because order history is the only reliable record of what you bought in which size. The cart also notes that orders over $50 can be paid with Affirm, which is a budgeting detail rather than a reason to spend: if the basket is only over the line because of the payment option, the basket is the problem. Set the account up, save the sizes that worked, and use the history the next time a collection page tempts you towards a repeat purchase.</p>
+        <h2>What to skip</h2>
+        <ul>
+            <li>A dress with no plan for what goes over it.</li>
+            <li>Outerwear bought before the dress it has to fit.</li>
+            <li>Bottoms chosen without checking the hem against your shoes.</li>
+            <li>An accessory you cannot name an outfit for.</li>
+            <li>A basket made larger by a payment option rather than by a need.</li>
+        </ul>
+        <blockquote><p>Four collections only become a wardrobe when one purchase decides the next.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/ddf5cQ0Mh2h8MwYukhxhgAn2ASA_b6LxDf0sIZD_aHB4eM82p3aCETauQMfUHJtKSI5bEEfZdibUk_bj34xm1Y91Il9x8NcrymSiwBYRcQLpg_c_c?url=https%3A%2F%2Fsea-ny.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sea NY</a></p>
+        </div>
+        <p>Choose the piece that carries the outfit, add the layer that makes it wearable, and finish with one accessory you can name an occasion for. Prices, sizes and availability are shown on the product pages, so confirm the details before you check out.</p>
+        <p style="font-size:13px;color:#888;">Sea Ny 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ddf5cQ0Mh2h8MwYukhxhgAn2ASA_b6LxDf0sIZD_aHB4eM82p3aCETauQMfUHJtKSI5bEEfZdibUk_bj34xm1Y91Il9x8NcrymSiwBYRcQLpg_c_c?url=https%3A%2F%2Fsea-ny.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

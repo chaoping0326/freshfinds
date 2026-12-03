@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>adidas US: The Member Price Is the Real Price This Week | FreshFinds</title>
+    <meta name="description" content="How the adidas US Black Friday member access works, what the 60% headline really means at the tag, and which winter and gift categories are worth the order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 5 de novembro de 2026 | Categoria: Footwear</div>
+    <h1>adidas US: The Member Price Is the Real Price This Week</h1>
+
+    <div class="article-body">
+        <p>The number that matters on adidas.com this week is not on the product tile. It is the second price that appears once you are logged in, next to a sale tag that everyone can see. Members get first access to up to 60% off during the Black Friday window, and the site states the sale ends on 11/18, which makes this a question of arithmetic rather than taste: the same shoe costs a different amount depending on whether you have signed in. Below is how to read that difference, and what to spend the saved money on before the window closes.</p>
+        <h2>The gap between the tag and the member price</h2>
+        <p>Look at how the sale rows are actually written on the page. A pair tagged at $36 shows $27 for members; another at $36 shows $23; a third at $51 shows $33. That is a 25%, 36% and 35% reduction respectively — real money, but a long way from the 60% ceiling used in the banner. The ceiling exists because a few items do reach it; most do not. Treat 60% as the best case you might find, and judge each item on the gap between the two prices in front of you.</p>
+        <table>
+            <thead><tr><th>Sale tag</th><th>Member price</th><th>Reduction</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>$36</td><td>$27</td><td>25%</td></tr>
+            <tr>
+            <td>$36</td><td>$23</td><td>36%</td></tr>
+            <tr>
+            <td>$51</td><td>$33</td><td>35%</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/7796Ph81KaLryJP6atmKfbvGUMMGBcHQ7HeRlNZk0TTtLuERu00hYDv03_aliep7BXdcFLWTZ6Jv9ObGJ0whMib9AK9ioUKoEUFDeQDBb1A_c_c?url=https%3A%2F%2Fwww.adidas.com%2Fsa%2F" target="_blank" rel="sponsored nofollow noopener">Shop Adidas</a>.</p>
+        <p>Two practical notes follow. First, sign in before you browse, otherwise every tile shows the higher number and you will misjudge what you can afford. Second, the member price is not a coupon you can stack later; it is applied at the account level, so the cart total after logging in is the only total worth comparing. If you see a price you like while logged out, log in and check again before assuming it held.</p>
+        <h2>The categories where a 30-ish percent cut changes the decision</h2>
+        <p>A discount of a third does not make every purchase sensible. It changes the decision most in three places. Seasonal footwear is the first: the sandals and lightweight trainers that are cheap to produce but always priced as full-price summer stock get cut hard in November, and if you know your size in a given silhouette, buying next summer's pair now is the closest thing to a free option. Warm winter accessories are the second: gloves, beanies and scarves are low-ticket, so a third off saves little in absolute terms but makes a gift order easy to justify. The third is anything in the cold weather wardrobe that you will wear daily for four months, because cost per wear falls fastest on the items you use most.</p>
+        <h2>Gifting, in the order that avoids returns</h2>
+        <ul>
+            <li>Gifts they'll love and the Holiday Gift Guide: start here for ideas, then check whether the item you found is included in the member pricing.</li>
+            <li>Warm winter accessories: the only gift category where sizing is close to irrelevant, which makes it the safest online purchase.</li>
+            <li>Seasonal footwear: buy only if you know the recipient's size in that exact silhouette.</li>
+            <li>College fan shop: team product for people who already own everything else, and the one place where a wrong size is forgivable.</li>
+            <li>The latest drops: save these for yourself; limited releases are the worst gifts because they cannot be exchanged for the colourway the recipient wanted.</li>
+        </ul>
+        <p>If you are buying for several people, group the order around the categories that cannot go wrong — accessories, cold weather basics, team product — and put anything size-dependent in a separate order so a single return does not delay everything else. The gift guide is organised by recipient and price, which is useful for ideas and less useful for stock: popular sizes in the guide sell out first, so if you find something in the right size, take it.</p>
+        <h2>What the 60% claim is actually good for</h2>
+        <p>Deep discounts land on the stock that has been on the shelf longest: last season's colourways, odd sizes, and the models that were slightly too specific to sell at full price. That is not a criticism, it is the mechanism. If you need a neutral everyday shoe and can accept a colour that is not this season's, the member window is the best moment of the year to buy it. If you need one particular model in one particular colour in your size, the discount will probably not apply, and waiting until 11/18 will cost you the size rather than save you money.</p>
+        <h2>Sizing, before the panic of a closing window</h2>
+        <p>The site's biggest operational risk is not price but size: a sale that ends on a fixed date produces rushed decisions about fit. Run shoes and lifestyle shoes are built on different lasts, so a 9 in one is not a 9 in the other, and clothing sized for training is cut closer than lifestyle apparel. If you have bought adidas before, use that as your reference and buy the same size in the same family. If you have not, buy one pair to establish the size and accept that you may miss the deepest discount this time — a wrong-size bargain costs more than a full-price pair you wear.</p>
+        <blockquote><p>A member price is only a saving if the size is right; otherwise it is a return label and a lost week.</p></blockquote>
+        <h2>An order-of-operations checklist</h2>
+        <p>Log in, then browse. Decide whether you are shopping for the season you are in or the one after it, because the two lead to different categories. Build the order around full-price items you would have bought anyway and let the member price be the bonus, rather than letting the discount pull you into a category you never shop. Check the end date on the banner rather than assuming the window runs to the end of the month, and read the returns terms for sale items on the product page before checkout. Shipping thresholds and delivery estimates are listed per order, and in the last days of a sale window they are the part that slips.</p>
+        <h2>The short version</h2>
+        <p>Membership is the discount: without an account the headline does not exist for you. Real member reductions sit around a quarter to a third on the items shown, with the 60% figure reserved for the deepest clearance. Spend the difference on accessories and cold-weather basics that cannot be returned for fit, buy seasonal footwear only in a shape you already know, and treat the closing date as a hard deadline rather than a suggestion.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/7796Ph81KaLryJP6atmKfbvGUMMGBcHQ7HeRlNZk0TTtLuERu00hYDv03_aliep7BXdcFLWTZ6Jv9ObGJ0whMib9AK9ioUKoEUFDeQDBb1A_c_c?url=https%3A%2F%2Fwww.adidas.com%2Fsa%2F" target="_blank" rel="sponsored nofollow noopener">Shop adidas US</a></p>
+        </div>
+        <p>Sign in first, then open the sale and the holiday gift guide, and compare the two prices on each tile before you decide which order the item belongs in.</p>
+        <p style="font-size:13px;color:#888;">Adidas 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/7796Ph81KaLryJP6atmKfbvGUMMGBcHQ7HeRlNZk0TTtLuERu00hYDv03_aliep7BXdcFLWTZ6Jv9ObGJ0whMib9AK9ioUKoEUFDeQDBb1A_c_c?url=https%3A%2F%2Fwww.adidas.com%2Fsa%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandro's holiday event: buy layers, not a look | FreshFinds</title>
+    <meta name="description" content="Sandro Paris Canada takes 30% off fall/winter styles this holiday: which leather layers earn their place, what exclusions mean, and when a gift card wins">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 21 de janeiro de 2026 | Categoria: Lifestyle</div>
+    <h1>Sandro's holiday event: buy layers, not a look</h1>
+
+    <div class="article-body">
+        <p>Every December, the same gift goes wrong in the same way: someone buys a complete look from a photograph, and one piece of it does not fit. The dress is right but the coat is wrong, or the knit works but the trousers do not. Sandro's holiday page avoids that trap by accident — it is built around layers rather than outfits. Leather, wool, knitwear and outerwear are sold as pieces that go over other pieces, which means a gift can be one item instead of a costume, and still be the thing the person wears all winter.</p>
+        <h2>Thirty percent off, with a footnote</h2>
+        <p>The Holiday Event takes 30% off fall/winter styles for women and men, and the page repeats the offer across several banners. It also repeats a second line: exclusions apply. That footnote is the whole decision. A discount that does not apply to the coat you want changes nothing, and a discount that does apply to a knit you will wear every week is a real saving. Before building a basket around the 30%, open the product page and check that the item is inside the event — and check the size you need, because a sold-out size is a discount you cannot use.</p>
+        <h2>Leather & Layers is the useful edit</h2>
+        <p>The site's Leather & Layers selection, split into women's and men's, is the closest thing to a buying guide on the page. Leather and layering solve the same problem from two directions: leather blocks wind and keeps a shape, while a layer underneath adds warmth without bulk. For a Canadian winter, that combination matters more than the trend of the season. If you are buying a gift for someone who already owns a good coat, the layer is the better present: a zip-neck knit or a wool cardigan extends the coat they already have, and it does not need to fit like a jacket.</p>
+        <h2>Knits, scarves and the cold test</h2>
+        <p>The gift picks on the page are mostly small, wearable pieces: a zipped wool cardigan, a fringed wool scarf, a zip-neck knit sweater, a wool and cashmere hat, a faux fur collar with ribbon, a braided leather card holder, and a pair of Light Wave suede sneakers. Read that list as a hierarchy of risk. A scarf and a hat fit almost anyone; a cardigan needs the right size but forgives a little; sneakers need an exact size and a taste for the style. The collar is the most decorative and the least necessary — a good gift only if you know the recipient wears one.</p>
+        <h2>The gift guide, sorted by risk</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Why it works as a gift</th><th>Who it suits</th><th>The catch</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Fringed wool scarf</td><td>No size, immediate use</td><td>Almost anyone</td><td>Colour is the only decision</td></tr>
+            <tr>
+            <td>Wool and cashmere hat</td><td>Small, warm, easy to wrap</td><td>Anyone who walks in winter</td><td>Fit varies between heads</td></tr>
+            <tr>
+            <td>Zip-neck knit sweater</td><td>Layers under a coat</td><td>Someone who dresses simply</td><td>Sleeve length matters</td></tr>
+            <tr>
+            <td>Zipped wool cardigan</td><td>Works open or closed</td><td>Office and weekend wear</td><td>Needs the right size</td></tr>
+            <tr>
+            <td>Leather card holder</td><td>Useful every day</td><td>The person who has everything</td><td>Personalisation is limited</td></tr>
+            <tr>
+            <td>Faux fur collar with ribbon</td><td>Decorative, memorable</td><td>Someone with a plain coat</td><td>Highly personal taste</td></tr>
+            <tr>
+            <td>Light Wave suede sneakers</td><td>Strong gift if the size is right</td><td>A confirmed sneaker wearer</td><td>Size and suede care</td></tr>
+            <tr>
+            <td>Gift card</td><td>Always fits</td><td>Anyone you are unsure about</td><td>Feels less personal</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/f178HzRvRe4bJ92330Hn1XhD1eA5qom9Okq8zO7cAuC_alcRwBfDXxCYkgfKiM7nXbecvniWGvtAGfkOfSMKJElITR1n1W48hdec5FewwDA_c_c?url=https%3A%2F%2Fca.sandro-paris.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sandro Paris</a>.</p>
+        <p>The table is ordered by how badly each choice can fail. A scarf cannot be the wrong size. A sneaker can, and suede adds a maintenance question on top. Buy from the top of the list when you are unsure, and from the bottom only when you know the person well enough to be specific.</p>
+        <h2>Sizing a coat you cannot try on</h2>
+        <p>Outerwear is the most expensive thing in the event and the hardest to buy for someone else. The measurements that matter are across the shoulders, the sleeve length and the room left for a sweater underneath. A coat that fits over a shirt may not close over a knit, and that difference decides whether it is worn in January or only in October. If you are buying for yourself, measure a coat you already own and compare it to the size chart on the product page; if you are buying for someone else, buy the layer instead, or choose a gift card and let them try the coat in person.</p>
+        <h2>Gift cards and the last-minute problem</h2>
+        <p>The site sells gift cards, and for a fashion brand they solve a specific problem: the recipient knows their size and their taste, and you do not. The trade-off is that a gift card is a promise rather than a present — it needs a note to feel considered. Pair it with something small from the gift selection, a card holder or a scarf, and it reads as a decision rather than as a default. The same logic applies to the final week before the holidays, when sizes are picked over and the remaining stock is not the stock you would have chosen.</p>
+        <h2>Our Studio, and what it is for</h2>
+        <p>The Our Studio section points to the savoir-faire side of the brand: how the pieces are made rather than what is on sale. It is not a shopping tool, but it is a useful check on value. A wool cardigan explained through its construction is a different proposition from a wool cardigan shown only in a photograph, and if you are spending on a gift, that context is worth two minutes. The FW26 campaign page does the opposite job, showing the season as a mood; useful for choosing a colour, not for choosing a size.</p>
+        <h2>Four things to skip</h2>
+        <ul>
+            <li>A coat bought in a size you have not verified against a size chart.</li>
+            <li>A decorative piece, like the collar, for someone whose style you have not seen.</li>
+            <li>A basket built only to reach the 30% event, with items outside it.</li>
+            <li>Suede shoes for someone who will not look after suede.</li>
+        </ul>
+        <blockquote><p>A winter gift is judged in February, not in December: the piece that stays in the rotation is the one that was bought for the weather.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/f178HzRvRe4bJ92330Hn1XhD1eA5qom9Okq8zO7cAuC_alcRwBfDXxCYkgfKiM7nXbecvniWGvtAGfkOfSMKJElITR1n1W48hdec5FewwDA_c_c?url=https%3A%2F%2Fca.sandro-paris.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop the Sandro holiday event</a></p>
+        </div>
+        <p>Start with the layer, add the accessory, and let the discount decide only between two pieces you already wanted. Prices, sizes and exclusions are shown on the product page and change through the season, so confirm both the event price and the return conditions before you order.</p>
+        <p style="font-size:13px;color:#888;">Sandro Paris 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/f178HzRvRe4bJ92330Hn1XhD1eA5qom9Okq8zO7cAuC_alcRwBfDXxCYkgfKiM7nXbecvniWGvtAGfkOfSMKJElITR1n1W48hdec5FewwDA_c_c?url=https%3A%2F%2Fca.sandro-paris.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

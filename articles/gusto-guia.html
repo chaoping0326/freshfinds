@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gusto: The First Ninety Days of a New Hire, Mapped | FreshFinds</title>
+    <meta name="description" content="From offer letter to first payslip: what has to happen in weeks one, four and twelve, and which of those steps payroll software should be carrying.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 22 de junho de 2026 | Categoria: Lifestyle</div>
+    <h1>Gusto: The First Ninety Days of a New Hire, Mapped</h1>
+
+    <div class="article-body">
+        <p>Hiring someone creates about twenty small administrative tasks, and they arrive in a fixed order whether or not anyone planned for them. The offer goes out, the paperwork comes back, the start date gets closer, a laptop appears, and then somebody asks which benefits the new person is entitled to. Companies that handle this well are not more organised; they have decided in advance which of those tasks a system carries and which a person carries. Gusto's page is organised around that split, with hiring tools, onboarding, payroll and benefits presented as one sequence rather than four products.</p>
+        <h2>Before the Start Date</h2>
+        <p>The work that matters most happens before anyone shows up. The offer needs terms that match what payroll will later pay, the personal details need collecting once rather than three times, and the start date needs to be known to whoever runs payroll. Every one of those is trivial on its own and expensive when it slips, because a first payslip that is wrong teaches a new employee something about the company that is hard to undo.</p>
+        <h2>What Happens in Which Week</h2>
+        <p>The table below is the sequence most small companies follow, with the step that usually gets dropped marked in the last column. The page advertises tools for each of these areas, which is useful mainly as a checklist: if a step has no owner, it is the one that will be missed.</p>
+        <table>
+            <thead><tr><th>When</th><th>What has to happen</th><th>What gets dropped</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Before day one</td><td>Offer, contract, personal details collected once</td><td>Tax and banking details arrive late</td></tr>
+            <tr>
+            <td>Day one</td><td>Onboarding paperwork, equipment, first login</td><td>Nobody owns the first hour</td></tr>
+            <tr>
+            <td>Week one</td><td>Benefits choices presented with deadlines</td><td>Enrolment window closes unnoticed</td></tr>
+            <tr>
+            <td>First pay run</td><td>Payroll set up with the right start date</td><td>Prorated first payslip is wrong</td></tr>
+            <tr>
+            <td>Week four</td><td>Time tracking and time off, if the role needs it</td><td>Overtime is tracked on paper</td></tr>
+            <tr>
+            <td>Day ninety</td><td>Review of the whole flow, not just the person</td><td>Nobody asks what broke</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d7af69VTRfNg91LHy4X5kgV9YjIulx_aYDhfvp_an5NkfI3Pa3mCOU9MJDbVHlLqpCdVKIEmUTIbhIdvo64nIwvzjgTf_aMQtls19qHquCYNQ_c_c?url=http%3A%2F%2Fwww.gusto.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gusto</a>.</p>
+        <p>The last row is the one worth protecting. A first hire is also a rehearsal for the second, and the fixes cost nothing if they are made while the details are still memorable.</p>
+        <h2>Benefits Are a Deadline Business</h2>
+        <p>The page lists health, dental and 401k among the benefits a company can offer through the platform, and presents them as something you extend to a team rather than something you administer by email. The operational point is simpler than the marketing: benefit choices have windows, and a window missed in week one becomes a problem in month three. Decide who presents the options, put the deadline in the same calendar as the payroll run, and keep the confirmation somewhere you can find it.</p>
+        <h2>Payroll in Five Minutes Is a Benchmark, Not a Promise</h2>
+        <p>Running payroll in five minutes is the claim on the page, and it is only true after the setup is done properly. The first run is never five minutes; it is the run where you discover a missing tax form, a wrong start date or a bank detail typed twice. Treat the first two cycles as setup and measure yourself against the third. If the third run still takes an afternoon, the problem is upstream in the data, not in the software.</p>
+        <h2>Time, Hiring and the Rest of the Stack</h2>
+        <p>Time tracking that talks to payroll is worth more than time tracking that exports a spreadsheet, because the second one creates a reconciliation job nobody enjoys. The hiring tools matter in a different way: they decide what the new person sees before day one, which is the only moment when a company can make a strong impression for free. For a solo founder the calculation is different again, since the page explicitly addresses solopreneurs — the value there is not the features but the fact that one system replaces a folder of reminders.</p>
+        <h2>Five Checks Before You Commit</h2>
+        <ul>
+            <li>Run one full payroll cycle with a test employee before a real one starts.</li>
+            <li>Confirm who owns each step in the table above, by name.</li>
+            <li>Put benefit enrolment deadlines in the same calendar as the pay run.</li>
+            <li>Check that time tracking hands hours to payroll without a manual export.</li>
+            <li>Before choosing a tier, use the plan comparison rather than the homepage.</li>
+            <li>Ask about compliance support for the states where you actually employ people.</li>
+        </ul>
+        <h2>The Company of One</h2>
+        <p>For a solo founder the sequence collapses. There is no onboarding to design and no benefits window to miss, and the page's emphasis on solopreneurs acknowledges that. What a one-person company needs is the smallest setup that produces a correct payslip and a record of it, plus a clear answer to what happens when the first contractor appears. Build for that next step rather than for the org chart you hope to have in three years; the modules you switch on now are the ones you will be maintaining in the meantime.</p>
+        <h2>Where It Stops Being Worth It</h2>
+        <p>Software does not replace judgement about who to hire, how to classify them, or what to pay them. It also does not remove the need to read your own filings. What it removes is the reconciliation between four tools that were never designed to talk to each other. If your company has one employee and one pay run a month, that reconciliation is cheap and the platform is a convenience; at eight employees across three states, the same reconciliation is a job.</p>
+        <blockquote><p>The first payroll is a setup project. Every payroll after it is a test of whether the setup was honest.</p></blockquote>
+        <h2>A Sensible Order</h2>
+        <p>Pick the payroll flow first, because it is the part that cannot be improvised. Add onboarding next, since it feeds the same data. Add benefits when you have someone to enrol, and time tracking when someone actually needs to record hours. Compare plans only once you know which of those you are switching on, and talk to sales with your headcount and states in hand rather than browsing tiers. Nobody on the page needs every module on day one.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/d7af69VTRfNg91LHy4X5kgV9YjIulx_aYDhfvp_an5NkfI3Pa3mCOU9MJDbVHlLqpCdVKIEmUTIbhIdvo64nIwvzjgTf_aMQtls19qHquCYNQ_c_c?url=http%3A%2F%2Fwww.gusto.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gusto</a></p>
+        </div>
+        <p>Plans and pricing change, so compare the current tiers and confirm what is included before you move payroll across.</p>
+        <p style="font-size:13px;color:#888;">Gusto 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d7af69VTRfNg91LHy4X5kgV9YjIulx_aYDhfvp_an5NkfI3Pa3mCOU9MJDbVHlLqpCdVKIEmUTIbhIdvo64nIwvzjgTf_aMQtls19qHquCYNQ_c_c?url=http%3A%2F%2Fwww.gusto.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

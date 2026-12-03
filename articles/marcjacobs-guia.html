@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marc Jacobs sale: mini bag, tote or camera bag | FreshFinds</title>
+    <meta name="description" content="The winter sale cuts up to 50 per cent on selected bags, with free shipping on every order. Which shape holds your day, and which one only holds a phone.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 10 de junho de 2026 | Categoria: Lifestyle</div>
+    <h1>Marc Jacobs sale: mini bag, tote or camera bag</h1>
+
+    <div class="article-body">
+        <p>The useful question in a Marc Jacobs sale is not which bag is discounted. It is which bag you would carry on a Tuesday. The winter markdowns reach up to fifty per cent on selected styles, and the shapes on offer pull in opposite directions: a denim chain mini, a metallic Snapshot, a camo jacquard tote, a leather mini, a sequin wallet on a chain. They are all bags, and they hold very different amounts of life.</p>
+        <h2>Start with what has to go inside</h2>
+        <p>The homepage says it plainly about the handbag range: phone, lipstick, keys, wallet. That is a small-bag brief, and it rules out most of the sale if you carry a laptop, a water bottle or a pair of flats. The <strong>Leather Mini Bag</strong> and the <strong>Denim Chain Mini Bag</strong> are evening and weekend shapes. The <strong>Camo Jacquard Medium Tote</strong> is the one that swallows a day. Choosing between them is not a style decision until you have emptied your current bag onto a table and looked at the pile.</p>
+        <table>
+            <thead><tr><th>Shape</th><th>Holds</th><th>Carry it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>The Denim Chain Mini Bag</td><td>Phone, card holder, keys</td><td>Evening, weekends, denim</td></tr>
+            <tr>
+            <td>The Metallic Snapshot Dtm</td><td>Phone, small wallet, lipstick</td><td>Going out, parties, travel</td></tr>
+            <tr>
+            <td>The Camo Jacquard Medium Tote</td><td>A full day, a laptop, a jumper</td><td>Work, flights, errands</td></tr>
+            <tr>
+            <td>The Leather Mini Bag</td><td>Phone, cards, keys</td><td>Dinner, events, minimal days</td></tr>
+            <tr>
+            <td>The Popshot Camera Bag</td><td>Phone, compact camera, cards</td><td>City days, sightseeing</td></tr>
+            <tr>
+            <td>The Scene Wallet on Chain in Sequin</td><td>Cards, phone, lipstick</td><td>Occasions, no jacket pockets</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/f8ecJma4fyGAMcnKAg47h6jPh79lv_a8MqTM6LANuT7q5WJV2WdJQSOAHqnbbvjPCsZMNqQjPw3tcQ18VBqkdy8HsEQkNlzp_bKQwlFWstbQ_c_c?url=https%3A%2F%2Fwww.marcjacobs.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Marcjacobs</a>.</p>
+        <h2>The tote is the only work bag in the sale</h2>
+        <p>If the bag has to go to an office, the field narrows to one. The <strong>Camo Jacquard Medium Tote Bag</strong> is sized for a day rather than an evening, and the print does the decorating so the outfit does not have to. Everything else in the sale is a small bag, which is fine if you carry a tote separately and pointless if you do not. Be honest here: a mini bag bought as a work bag becomes a decorative object within a fortnight, and the sale price does not soften that.</p>
+        <h2>Metallic, denim and sequin: how much noise</h2>
+        <p>Three of the sale pieces are deliberately loud. The <strong>Metallic Snapshot</strong> is a finish that reads as evening wear. The <strong>Denim Chain Mini</strong> is casual and works with jeans, which makes it the easiest of the small shapes to use in daylight. The <strong>Scene Wallet on Chain in Sequin</strong> is the most occasion-specific: beautiful at a party, odd at a supermarket. Buy one loud piece, not two, and let the rest of the wardrobe stay quiet. The <strong>Leather Mini Bag</strong> in black, camel or cotton is the neutral option that survives the season after the sale.</p>
+        <h2>Discounts are not uniform</h2>
+        <p>The markdowns on the sale page are not one number. Some styles are cut by half, others by thirty per cent, so the percentage on the badge matters as much as the price. That changes the order in which to shop: decide the shape first, then check the discount on that shape, rather than starting from the deepest cut and talking yourself into a bag you did not need. A mini bag at half price is still a mini bag, and the money is only saved if you carry it.</p>
+        <p>Four checks before checkout:</p>
+        <ul>
+            <li>Empty your current bag and measure the pile against the shape you are considering.</li>
+            <li>Decide whether the bag must hold a laptop; if yes, only the tote qualifies.</li>
+            <li>Pick one loud finish, metallic, sequin or denim, and keep the second bag neutral.</li>
+            <li>Check the discount on the specific style, since the sale runs at different percentages.</li>
+            <li>Confirm the strap or chain length suits how you carry a bag, shoulder or crossbody.</li>
+        </ul>
+        <h2>Gifts, and the trap of buying for someone else</h2>
+        <p>The gift edit on the site leans on the idea that some presents are too good to give away, which is a fair warning. A bag is a hard gift because it depends on the recipient's daily load, their coat colour and whether they carry a laptop. If you are buying for someone else, the <strong>Y2K Charm Necklace</strong> and the beauty pieces are easier: the <strong>Perfect Eau de Parfum</strong>, the <strong>Flashes Mascara</strong> and the <strong>Drawn This Way Eyeliner</strong> do not depend on what the person carries. Buy the bag for yourself, and the small things for other people.</p>
+        <h2>Shoes and the outfit around the bag</h2>
+        <p>The sale also reaches shoes and ready to wear, including the <strong>72 Spring Sneakers</strong> in the faux shearling and daisy yellow multi versions, and the <strong>Zoe Puffer</strong>. The combination that works is a neutral bag with a loud shoe, or a loud bag with a plain shoe. Buying both at once in the same season is how a wardrobe starts to look like a shop window. If this is your first purchase from the sale, take the leather mini in a neutral colour and one pair of sneakers, and let the sequin wait for a party you have already been invited to.</p>
+        <blockquote><p>A bag is not a bargain because it is half price. It is a bargain when you carry it twice a week.</p></blockquote>
+        <h2>Shipping, returns and the practical part</h2>
+        <p>Free shipping applies to all orders, which removes the usual reason to add a small item to reach a threshold: there is no threshold. That is worth using deliberately. Order the one bag you want, try it with the coat you actually wear, and keep the packaging until you are sure, because a bag that does not sit right on the shoulder will not improve with time. Sale items often carry their own return terms, so read them before the tags come off.</p>
+        <p>The order to shop in: empty your bag, pick the shape, decide how loud the finish should be, then look at the discount. Start with the tote if the bag has to work, or the leather mini if it only has to go out. Add a neutral second piece before a second loud one.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/f8ecJma4fyGAMcnKAg47h6jPh79lv_a8MqTM6LANuT7q5WJV2WdJQSOAHqnbbvjPCsZMNqQjPw3tcQ18VBqkdy8HsEQkNlzp_bKQwlFWstbQ_c_c?url=https%3A%2F%2Fwww.marcjacobs.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop the Marc Jacobs sale</a></p>
+        </div>
+        <p>Markdowns, stock and percentages change through the season, so check the badge on the style you want rather than the headline. Free shipping applies to every order, and the shapes fall into two clear groups: bags that hold a day, and bags that hold an evening.</p>
+        <p style="font-size:13px;color:#888;">Marcjacobs 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/f8ecJma4fyGAMcnKAg47h6jPh79lv_a8MqTM6LANuT7q5WJV2WdJQSOAHqnbbvjPCsZMNqQjPw3tcQ18VBqkdy8HsEQkNlzp_bKQwlFWstbQ_c_c?url=https%3A%2F%2Fwww.marcjacobs.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

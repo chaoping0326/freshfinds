@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anastasia Beverly Hills: Build the Brow, Then the Base, Then the Set | FreshFinds</title>
+    <meta name="description" content="Brow Wiz at $38, a matte foundation at $49, sets at $59 and $199. The order that makes the shelf work, and the fourth item a tiered discount talks you into.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 20 de outubro de 2026 | Categoria: Lifestyle</div>
+    <h1>Anastasia Beverly Hills: Build the Brow, Then the Base, Then the Set</h1>
+
+    <div class="article-body">
+        <p>Most routines start with foundation and add brows at the end. Anastasia Beverly Hills has arranged its shelf the other way round: the eyebrow is the anchor and the face and lip products are grouped around it. That order changes what you buy first, and it explains how one shop can sell an $18 liner and a $199 set without contradicting itself.</p>
+        <h2>Brow First, Because the Brow Sets the Face</h2>
+        <p>A brow product is the one item in a routine that changes proportion rather than colour. Brow Wiz, at $38 in Medium Brown, is the pencil most people mean when they say brow pencil: fine enough to draw individual hairs, firm enough not to smear by lunchtime. ArchiBrow Pencil is the other order in the same family, and if you own one you do not need the other on day one. Buy one, learn it, then decide whether the second adds anything.</p>
+        <h2>The Face Layer: Primer, Foundation, Contour</h2>
+        <p>Under the brow, the face has three jobs: hold, even out and shape. Hydra Prime is the hold. Impeccable Blurring Second-Skin Matte Foundation at $49 is the evening out, and the word matte is a warning as much as a description - on dry skin that finish will find every flake, so a hydrating primer underneath is not optional. Smooth Blur Contour Stick at $34 is the shaping, and it is the piece most often bought too early, because contour only reads once the base is even.</p>
+        <h2>What the Price Ladder Tells You</h2>
+        <table>
+            <thead><tr><th>Item</th><th>Price on site</th><th>Buy it when</th><th>Skip it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Brow Wiz</td><td>$38</td><td>You draw individual hairs</td><td>You want a powder finish</td></tr>
+            <tr>
+            <td>Smooth Blur Contour Stick</td><td>$34</td><td>Your base is already even</td><td>You are still choosing a foundation</td></tr>
+            <tr>
+            <td>Impeccable Blurring Matte Foundation</td><td>$49</td><td>You want a matte finish</td><td>Your skin is dry and untested</td></tr>
+            <tr>
+            <td>Lip Liner</td><td>$18</td><td>You want a defined edge</td><td>You prefer a blurred lip</td></tr>
+            <tr>
+            <td>Brow or lip set</td><td>$59 and $199 tiers</td><td>You know every shade inside</td><td>You are buying blind</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9dfaobXqjMRakpkNBnHC5SUdFAL_aVtVeQdwpwAqB8LU72xuFkbyyKE0xx736idCp9SSH15GYliHsYcoYjOm0PUn_a01_aLXApHPSgedl68Gg_c_c?url=https%3A%2F%2Fwww.anastasiabeverlyhills.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Anastasiabeverlyhills</a>.</p>
+        <p>Two numbers deserve a second look: a $59 set described as a $105 value, and a $199 set described as a $401 value. Both are good value only if you would have bought most of the contents at full price. Count how many items you would actually use; if it is fewer than half, the set is the more expensive way to buy the two things you wanted.</p>
+        <p>The $199 tier is the one to think about hardest, because it is priced for someone replacing a routine rather than starting one. If you already own a brow pencil and a liner, most of that set is a duplicate, and the $401 figure describes what the contents cost separately rather than what they are worth to you. The $59 tier is easier: at that size the contents are usually consumables you will actually finish.</p>
+        <h2>Gifting by Price, Not by Guess</h2>
+        <p>The shop filters gifts by price and by category, which is the correct order - decide the spend, then the category, then the shade. A brow product is the safest gift in the range because the pencil format is forgiving, and a neutral lip liner is second. Foundation is the one thing not to buy for someone else unless you know both the shade and the finish they already wear, and even then the matte version is not a neutral default.</p>
+        <h2>The Promo Arithmetic</h2>
+        <p>The current promotion is buy more, save more, up to 30% off, with free ground shipping on domestic orders. The trap in tiered discounts is buying a fourth item to reach a band. Work out the difference in cash rather than percentage: if the extra item costs less than the discount it unlocks, buy it; if it costs more, you have simply spent money to feel efficient. Shipping thresholds count the subtotal before tax rather than after it, which is where most tier arithmetic goes wrong.</p>
+        <h2>The Routine in Order</h2>
+        <ul>
+            <li>Brow pencil first, in short strokes, then brush through.</li>
+            <li>Primer, then foundation, then contour - never the reverse.</li>
+            <li>Eyeliner or the eyeshadow stick before mascara, not after.</li>
+            <li>Lip liner, then lipstick or velvet, then blot once.</li>
+            <li>One new product a month, so a bad one is identifiable.</li>
+        </ul>
+        <p>Tools matter less than order, but two are worth having: a spoolie to brush the brow through after drawing it, and a small brush for the contour stick, because a stick edge drags on a matte base. Neither is sold as a step and both change how the products on this shelf look. Order also decides wear time - a brow drawn on bare skin lasts longer than one drawn over foundation.</p>
+        <h2>What Not to Buy</h2>
+        <p>Do not buy three brow formats at once: they do the same job with different textures, and the second will dry out before you finish the first. Do not buy a contour stick before you have a foundation you trust. And do not buy a set for one item inside it - the value claim is calculated on the full contents, and the contents you ignore are exactly what make it a worse deal than the single product. The same rule applies to shade sets: a set is only a shortcut when every shade inside is one you would have chosen from the shelf anyway.</p>
+        <blockquote><p>Buy the brow first, the base second, and the set only once you already know every shade inside it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Brow, base, colour: that is the order the shelf rewards. One pencil, one primer, one foundation, one contour stick and one liner cover a full face, and the sets only become worth it after those five are settled. Shades, bundles and stock move, so confirm the current listing before ordering.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/9dfaobXqjMRakpkNBnHC5SUdFAL_aVtVeQdwpwAqB8LU72xuFkbyyKE0xx736idCp9SSH15GYliHsYcoYjOm0PUn_a01_aLXApHPSgedl68Gg_c_c?url=https%3A%2F%2Fwww.anastasiabeverlyhills.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Anastasia Beverly Hills</a></p>
+        </div>
+        <p>Promotions and bundle contents change with the season, and a value figure is only as good as the items you will use - check the current set against the singles before you commit.</p>
+        <p style="font-size:13px;color:#888;">Anastasiabeverlyhills 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9dfaobXqjMRakpkNBnHC5SUdFAL_aVtVeQdwpwAqB8LU72xuFkbyyKE0xx736idCp9SSH15GYliHsYcoYjOm0PUn_a01_aLXApHPSgedl68Gg_c_c?url=https%3A%2F%2Fwww.anastasiabeverlyhills.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

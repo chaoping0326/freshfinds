@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dedcool: Build a Milk Scent Wardrobe, Not a Haul | FreshFinds</title>
+    <meta name="description" content="Dedcool's milk fragrances, the $144 set and the cheaper layering pieces: which bottle to buy first, what the set actually saves, and what to skip.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 10 de setembro de 2026 | Categoria: Lifestyle</div>
+    <h1>Dedcool: Build a Milk Scent Wardrobe, Not a Haul</h1>
+
+    <div class="article-body">
+        <p>Dedcool's best sellers are almost all one family. Xtra Milk, Mineral Milk and Mochi Milk are three $90 fragrances built on the same idea, and everything else on the front page — the room and linen spray, the laundry detergent, the set — is a way of putting that idea on something other than skin. That makes the shop unusually easy to shop badly: three bottles at $90 each look like variety and behave like a single purchase repeated.</p>
+        <h2>The family, priced plainly</h2>
+        <p>Here is the shelf as the site lists it, without the sale theatre. The numbers matter because they decide the order you buy in, and because one of them is the cheapest way to test the whole line.</p>
+        <table>
+            <thead><tr><th>Item</th><th>Price</th><th>Buy it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>The (Almost) Everything Set</td><td>$144.00, listed against a $207.00 regular price</td><td>You want to try the family across skin, room and laundry in one go</td></tr>
+            <tr>
+            <td>Xtra Milk Fragrance</td><td>$90.00</td><td>You want the reference scent first — it is the one the other products borrow</td></tr>
+            <tr>
+            <td>Mineral Milk Fragrance</td><td>$90.00</td><td>You already know the milk idea suits you and want the cleaner, less sweet version</td></tr>
+            <tr>
+            <td>Mochi Milk Fragrance</td><td>$90.00</td><td>You want the softest of the three and you have tested it on skin</td></tr>
+            <tr>
+            <td>Room + Linen Spray in Xtra Milk</td><td>$28.00</td><td>You like the scent but will not wear it, or you want it in a room</td></tr>
+            <tr>
+            <td>Dedtergent in Xtra Milk</td><td>$24.50</td><td>You already own the fragrance and want the laundry to match</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/32576a06AkJhFOd_b5_aPVU_aJBWqQFz_awBVMywFFQMAOyQvU8VNUl3ZOQ5JjxOj7QpaXl3_bi9eMI7moymKuU4U2BpGKGaSgLPzThqJxGgqKQ_c_c?url=https%3A%2F%2Fdedcool.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Dedcool</a>.</p>
+        <h2>Why the set is the sensible first order</h2>
+        <p>At <strong>$144</strong> against a <strong>$207</strong> regular price, the set is roughly <strong>$63 less</strong> than buying the pieces separately — and $63 is about two thirds of a fourth bottle you would not have needed. More importantly, it moves the decision from a guess to a comparison. Buying one $90 fragrance means committing to a scent you have smelled only through a screen. Buying the set means you own the whole family at once and can decide, over a few weeks, which one you would rebuy.</p>
+        <p>The counter-argument is real, though: a set spreads your money across products you may not want. If you do not use a linen spray and you do not care what your laundry smells like, the two smallest items in the box are dead weight, and the set becomes a $144 way of buying one fragrance plus clutter. Be honest about which of those two people you are before you click.</p>
+        <h2>The layering order that works</h2>
+        <p>Milk scents are the kind of thing people describe as close to the skin, which is a polite way of saying they do not project far. That has a practical consequence for how you buy: the fragrance is the centre of the wardrobe, and the spray and detergent are reinforcement, not substitutes. If your budget only covers one item and you want to be smelled by other people, buy the fragrance. If you want your flat and your shirts to smell of it, buy the cheap items and skip the bottle.</p>
+        <p>The layering sequence worth trying, once you own more than one piece: fragrance on skin first, then the room and linen spray on fabric rather than on you, and the detergent doing its work in the wash. Doing it in that order means the scent arrives in layers instead of hitting all at once, and it also means the cheapest items last the longest — a $24.50 detergent stretches across many loads while a $90 bottle disappears at whatever rate you spray.</p>
+        <h2>What to skip on a first order</h2>
+        <ul>
+            <li>Two full-size fragrances at once. The milk family overlaps heavily; you will reach for one and neglect the other.</li>
+            <li>The Advent Calendar as a way to try the line. It is a seasonal format, and the contents are chosen for the calendar, not for you.</li>
+            <li>The set if you do not use room spray or scent your laundry — you are paying for two items you will not touch.</li>
+            <li>Any second bottle before you have worn the first for a fortnight, in real weather, on real skin.</li>
+        </ul>
+        <h2>The sale, and how to read it</h2>
+        <p>The homepage leads with a coming sale and an early-access sign-up, and the crossed-out prices on the product cards are already doing the work of a discount before the event starts. Treat an early-access list as a way to see the prices a day before everyone else, not as a way to get a better product. The set is the item most likely to move, because it is the one with the largest regular price to discount, and it is also the item you should be most certain about, since a discounted box of things you do not use is still a box of things you do not use.</p>
+        <p>One more thing worth noticing: the sale language on the page is louder than the price movement. A $144 set against $207 looks like a large saving until you remember that the $207 is the price of buying the same items one by one, which nobody was going to do. Compare the $144 to what you actually intended to spend, not to a number the shop assembled for you.</p>
+        <h2>A buying order for the first three months</h2>
+        <p>Start with the set if you want the full picture, or with Xtra Milk alone if you only want to smell like the brand. Wear it for two weeks before deciding anything. If the scent is right but too quiet, the room and linen spray is the cheap fix and the detergent is the even cheaper one. If the scent is right and you want a second version of it, Mineral Milk or Mochi Milk is the next bottle — but only after the first one is half gone, because that is when you will know whether you actually wear it.</p>
+        <p>If the scent is wrong, you have spent $90 instead of $144 and learned the same lesson, which is the argument for buying the single bottle first. The set is the better deal for someone who already likes milk scents, and the worse one for someone who is still deciding.</p>
+        <blockquote><p>Three fragrances from one family are not a collection. They are one decision, made three times.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Buy the single fragrance first unless you already know the family suits you, then add the $28 spray or the $24.50 detergent before adding a second $90 bottle. The set at $144 is the honest deal in the shop for anyone who will use all of it. Prices shown are as listed on the site; confirm the current figure on the product page before ordering.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/32576a06AkJhFOd_b5_aPVU_aJBWqQFz_awBVMywFFQMAOyQvU8VNUl3ZOQ5JjxOj7QpaXl3_bi9eMI7moymKuU4U2BpGKGaSgLPzThqJxGgqKQ_c_c?url=https%3A%2F%2Fdedcool.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Dedcool</a></p>
+        </div>
+        <p>Product names and prices come from the Dedcool store page reviewed here; stock and pricing change, so check the listing before you buy.</p>
+        <p style="font-size:13px;color:#888;">Dedcool 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/32576a06AkJhFOd_b5_aPVU_aJBWqQFz_awBVMywFFQMAOyQvU8VNUl3ZOQ5JjxOj7QpaXl3_bi9eMI7moymKuU4U2BpGKGaSgLPzThqJxGgqKQ_c_c?url=https%3A%2F%2Fdedcool.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

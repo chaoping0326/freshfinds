@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wallester: how to judge a white-label card platform before you sign | FreshFinds</title>
+    <meta name="description" content="A buyer's checklist for Wallester: who holds the licence, what 24-hour onboarding really covers, and how to test the API and the back office first.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 24 de novembro de 2025 | Categoria: Lifestyle</div>
+    <h1>Wallester: how to judge a white-label card platform before you sign</h1>
+
+    <div class="article-body">
+        <p>The interesting question about Wallester is not whether the platform can issue a card. Almost every platform in this category can. The question is what your company still owns after the integration is finished — the licence relationship, the customer file, the support queue, the branding — and that is decided long before anyone signs, usually in a discovery call where nobody writes the answers down. This is a working checklist for that call, built around what the site actually claims: accounts, cards and payments behind your own brand, an app, a back office and an API.</p>
+        <h2>Start with what you are buying, in plain terms</h2>
+        <p>The page describes a white-label setup: you offer customers accounts, cards and payments under your own name, delivered through a branded mobile app, a back office portal and an API, on a regulated platform underneath. That is four products bundled into one contract, and they have very different switching costs. A branded app is expensive to replace. An API integration is expensive to replace. A back office portal is cheap to replace. So the first thing to establish is which of the four you are actually buying, because the answer decides how much lock-in you are accepting in exchange for the speed.</p>
+        <h2>Compliance: the part you cannot delegate by contract</h2>
+        <p>One of the section headings on the site is "You focus on business. We handle compliance", and it is a fair summary of the model — but it is also the sentence most likely to be misread. A platform can hold the licence, run the safeguarding and supply the controls. It cannot take on your obligations as a distributor: how you describe the product, who you sell it to, how complaints are handled, how financial promotions are approved. Ask which entity holds the permission, which entity appears on the customer statement, and which entity the customer complains to. If the answers are three different companies, your operations team needs to know that before launch, not after the first complaint.</p>
+        <h2>The 24-hour claim, read carefully</h2>
+        <p>The site's headline promises you can get started with Wallester Business in just 24 hours. That is a real and useful claim, and it is also narrower than it sounds. Opening a business account in a day is not the same as launching a card programme in a day, and the second thing is what most buyers are actually planning. Ask three questions: what exactly happens inside the 24 hours, what is the realistic timeline from signed contract to first live card, and which steps depend on third parties you do not control. A vendor that answers all three precisely is easier to plan around than one that repeats the headline.</p>
+        <table>
+            <thead><tr><th>Decision</th><th>Question to ask</th><th>Why it changes the answer</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Licence</td><td>Which entity holds the permission and appears on the statement?</td><td>Determines your regulatory exposure and the customer's dispute route</td></tr>
+            <tr>
+            <td>Scope of 24 hours</td><td>Is it account opening or a live programme?</td><td>Sets the difference between a week and a quarter</td></tr>
+            <tr>
+            <td>Integration route</td><td>API first or back office first?</td><td>Decides whether you need engineers in month one</td></tr>
+            <tr>
+            <td>Branded app</td><td>Native, wrapped, or white-labelled from a template?</td><td>Approve review time and update cadence depend on this</td></tr>
+            <tr>
+            <td>Support model</td><td>Who answers the customer, and in which language?</td><td>Your service promise is only as good as their queue</td></tr>
+            <tr>
+            <td>Commercial model</td><td>Per card, per account, or per programme?</td><td>Changes which customer segments are viable</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6715WG1gKxvrrS6i_bSBK996kybslDhp7gToIGvQhIwrPkanKoTfANBC7yj8zJHSdaM0EdATG9KYVruvLoCVsVrjYDSF2bh6EyK1gERCmIg_c_c?url=https%3A%2F%2Fwallester.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Wallester</a>.</p>
+        <p>The last column is the only one that matters for the decision. Take the table into the call, fill in the third column in your own words, and treat any row you cannot fill as an open risk rather than a detail.</p>
+        <h2>Test the API and the portal before the contract</h2>
+        <p>The site offers a way to check the API and try a demo, which is the cheapest diligence available and the one most buyers skip. Do it with a real scenario rather than a feature tour: create an account, issue a card, simulate a declined authorisation, generate a statement, then find that same transaction in the back office. If the two views disagree, you have found the integration work you will be doing later. The demo also tells you whether the portal is built for your operations team or for an engineer, and that single distinction often decides the support cost of the whole programme.</p>
+        <h2>Where the numbers section belongs in your business case</h2>
+        <p>"Wallester in numbers" and the customer quotes are marketing material, and they belong in the appendix of your business case, not in the assumptions. What you need instead is three numbers from the vendor: how many live programmes look like yours, what the average time to first transaction is, and what the support response commitment is in writing. Pricing is quoted per programme rather than published on the page, so ask for a worked example at your own volume — a small programme with a fixed fee and a large one with per-card pricing are not comparable until both are modelled at your numbers.</p>
+        <ul>
+            <li>Write down which of the four products — accounts, cards, payments, app — you are buying, and accept lock-in only for the ones you cannot build.</li>
+            <li>Ask for the licence entity in writing, including the name that appears on the customer's statement.</li>
+            <li>Separate account opening in 24 hours from programme launch, and get a dated plan for the second one.</li>
+            <li>Run the demo against a real customer journey, including a declined payment, before you discuss commercials.</li>
+            <li>Request a worked pricing example at your own volume, because a per-card model and a platform fee diverge sharply as you grow.</li>
+        </ul>
+        <blockquote><p>Speed to launch is a feature. Knowing exactly what you still own after launch is the decision.</p></blockquote>
+        <h2>What to leave out of the evaluation</h2>
+        <p>Leave out the award badges and the press mentions, which describe the company rather than your programme. Leave out the feature list until you have priced the three features you will actually use. And leave out the assumption that a partner model removes compliance work: it moves the work, and the part that stays with you is the part your regulator will ask about first.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/6715WG1gKxvrrS6i_bSBK996kybslDhp7gToIGvQhIwrPkanKoTfANBC7yj8zJHSdaM0EdATG9KYVruvLoCVsVrjYDSF2bh6EyK1gERCmIg_c_c?url=https%3A%2F%2Fwallester.com%2F" target="_blank" rel="sponsored nofollow noopener">Talk to Wallester sales</a></p>
+        </div>
+        <p>Timelines, licensing details and commercial terms are quoted per programme, so confirm them directly with the team rather than from the marketing pages, and keep the written answers next to the contract.</p>
+        <p style="font-size:13px;color:#888;">Wallester 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6715WG1gKxvrrS6i_bSBK996kybslDhp7gToIGvQhIwrPkanKoTfANBC7yj8zJHSdaM0EdATG9KYVruvLoCVsVrjYDSF2bh6EyK1gERCmIg_c_c?url=https%3A%2F%2Fwallester.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

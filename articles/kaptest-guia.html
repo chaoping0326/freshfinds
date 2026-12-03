@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaplan Test Prep: Match the Code to the Course | FreshFinds</title>
+    <meta name="description" content="SAVE400, SALE200 and 25PROMO each belong to a different Kaplan course. Choose the course format first, then take the discount that actually applies to it.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 16 de julho de 2026 | Categoria: Lifestyle</div>
+    <h1>Kaplan Test Prep: Match the Code to the Course</h1>
+
+    <div class="article-body">
+        <p>Kaplan's homepage puts four discounts above the courses, which is backwards. The codes are not a store-wide sale — each one is tied to a specific product, and the arithmetic only works if you have already chosen the format. A $400 code on a $2,399 course and a 25 per cent code on a $399 course are not competing offers; they are two different decisions that happen to be printed next to each other. Choose the format, then find the code that belongs to it.</p>
+        <h2>Format Before Discount, Always</h2>
+        <p>The catalogue splits into live online courses, self-paced courses and advisory programmes, and the split is more consequential than the price. Live online means scheduled classes and a teacher; self-paced means the same content on your own calendar; advising means a person helping with applications rather than content. A discount on the wrong format is a discount on something you will abandon in week three, which is the most expensive outcome in test prep and the most common one.</p>
+        <h2>The Three Codes and the Courses They Belong To</h2>
+        <table>
+            <thead><tr><th>Code</th><th>Course</th><th>Price shown</th><th>What it applies to</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>SAVE400</td><td>MCAT Live Online</td><td>$2,399 down to $1,999</td><td>The MCAT live course only</td></tr>
+            <tr>
+            <td>SALE200</td><td>LSAT Live Online</td><td>$1,299 down to $1,099</td><td>The LSAT live course only</td></tr>
+            <tr>
+            <td>25PROMO</td><td>FNP Review Course, self paced</td><td>$399 down to $300</td><td>The nurse practitioner review course</td></tr>
+            <tr>
+            <td>Up to $1,500 off</td><td>Select prep, headline offer</td><td>Varies by course</td><td>Whatever the banner names, not the whole site</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4fd6JCodJWugR21VnOHvOZzeBtDxb4cYNDKIN_bYGxDAxIdW_bbTKQ3euty1a8SKEp2w578PlI6qNIe5lxvIkWKOji8uSft_bZdt9PVDnhHCA_c_c?url=http%3A%2F%2Fwww.kaptest.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Kaptest</a>.</p>
+        <h2>Why the Codes Are Not Interchangeable</h2>
+        <p>Each code is attached to a product at the point where the product is described, which means it will not travel. Trying SAVE400 on an LSAT course and finding it does not apply is not a website fault; it is the way the promotion was built. The practical habit is to note the course name beside the code before you click, then check that the name on the checkout page matches. A 25 per cent code on a $399 course saves about a hundred dollars, which is a different scale from the $400 off a $2,399 course, and treating them as points on one ladder is how people end up buying the wrong course.</p>
+        <h2>Start With a Free Practice Test</h2>
+        <p>Kaplan publishes free practice tests for the MCAT, LSAT, GMAT and the ACT and SAT, each with a performance report broken down by section and question type. That is the correct first purchase, because it costs nothing and it converts a guess into a number. Take the free test, read the report, and only then decide whether you need a course at all — a student already scoring where they need to may only want question banks, and a course bought before the diagnostic is a course bought on hope.</p>
+        <h2>What College Advantage Adds at $650</h2>
+        <p>Kaplan College Advantage starts at $650 and is not a test prep course: it is advising, built around milestones from freshman year to acceptance day, and it includes access to KapAdvisor, an admissions consultant tool, plus optional one-to-one advising with people who have sat on admissions committees. Buy it if the problem is the application rather than the exam. Buy the exam course if the problem is the score. Buying both in the same term is how families spend twice without improving either.</p>
+        <h2>Reading the Rating on a $2,000 Course</h2>
+        <p>The site shows a 4.4 out of 5 Trustpilot rating from 6,327 reviews. At this price, read the four-star reviews rather than the five: the one-star ones are about technical problems, the five-star ones are about teachers, and the middle is where you find out how the platform behaves when something breaks. The count matters more than the average — 6,327 reviews is a large enough sample that a 4.4 is a real signal rather than a curated wall.</p>
+        <h2>Live Online Versus Self-Paced, in Practice</h2>
+        <p>Live online means a schedule you did not choose, and that is the point: the classes are the accountability. Self-paced means the same content without the calendar, and for a motivated student working full time it is usually the better buy. The honest test is whether you have ever finished a self-directed course. If the answer is no, the live format is not an upsell — it is the delivery mechanism for the thing you are actually buying, which is a deadline.</p>
+        <h2>The Guarantee Is a Contract With Conditions</h2>
+        <p>The page states that Kaplan guarantees you will score higher, and the detail worth reading before enrolling is what that guarantee asks of you: attendance, completed assignments, practice test results. A guarantee is a contract with conditions rather than a promise, and the conditions are what decide whether a $1,999 course is refundable if the score does not move. Read that page before the discount page, because it changes what you are actually buying.</p>
+        <h2>The Order of Decisions</h2>
+        <ul>
+            <li>Take the free practice test for your exam and read the section breakdown.</li>
+            <li>Decide between live online, self-paced and advising, in that order of cost.</li>
+            <li>Match the code to the course name on the checkout page before you pay.</li>
+            <li>Add College Advantage in a later term if the application is the weak part.</li>
+        </ul>
+        <blockquote><p>A discount on the wrong course is not a saving. It is the price of a course you stop attending.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Free diagnostic, then format, then the code that belongs to that format. The headline figure of up to $1,500 off applies to select prep rather than to everything, and the codes are small, specific keys rather than a general discount — treat them as the last step and the decision gets much simpler.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/4fd6JCodJWugR21VnOHvOZzeBtDxb4cYNDKIN_bYGxDAxIdW_bbTKQ3euty1a8SKEp2w578PlI6qNIe5lxvIkWKOji8uSft_bZdt9PVDnhHCA_c_c?url=http%3A%2F%2Fwww.kaptest.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Kaplan Test Prep</a></p>
+        </div>
+        <p>Prices, codes and course formats above were shown at the time of writing; promotions expire and course prices change, so confirm the current offer on the course page before enrolling.</p>
+        <p style="font-size:13px;color:#888;">Kaptest 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4fd6JCodJWugR21VnOHvOZzeBtDxb4cYNDKIN_bYGxDAxIdW_bbTKQ3euty1a8SKEp2w578PlI6qNIe5lxvIkWKOji8uSft_bZdt9PVDnhHCA_c_c?url=http%3A%2F%2Fwww.kaptest.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

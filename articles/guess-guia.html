@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess gifting: choose the piece, not the whole look | FreshFinds</title>
+    <meta name="description" content="Dresses, denim, bags and small gifts from Guess: which categories survive as presents, which need a size you cannot guess, and how the 10% welcome offer works.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 24 de junho de 2026 | Categoria: Lifestyle</div>
+    <h1>Guess gifting: choose the piece, not the whole look</h1>
+
+    <div class="article-body">
+        <p>A fashion gift fails in a way that has nothing to do with taste: it fails on fit. The recipient likes the colour, the label is right, and the thing still ends up in the back of the wardrobe because it pulls across the shoulder or the waist sits an inch too low. Guess solves part of that problem by selling across a wide spread of categories, from dresses and denim to bags, jewellery and shoes, which means the smart move is not to buy a whole outfit but to choose the category where fit matters least. That single decision prevents most disappointing gifts.</p>
+        <h2>Start with the person, then the gift guide</h2>
+        <p>The site arranges its gifting around three audiences — women, men and kids — and around a set of edits with names like the Gift Guide, Iconic Bags Gifts and Small Gifts. Those edits are merchandising, not advice: they group things the store wants to sell together, which is useful for browsing and useless for deciding. Before opening them, answer two questions about the recipient: what do they already own too much of, and what would they never buy for themselves? A person with ten black dresses does not need an eleventh; a person who never spends on accessories will use a good bag every week.</p>
+        <h2>Dresses and jumpsuits: the size problem</h2>
+        <p>A dress is the highest-risk gift in the catalogue, because a single measurement decides whether it works. Jumpsuits are worse: the torso length has to match, and there is no hem to adjust. If you know the size, a dress is also the most impressive gift, because it arrives as a complete answer rather than as an ingredient. If you do not know the size, do not guess from a photo — choose a different category. Asking is allowed: a gift that arrives in the right size is not a smaller surprise. The page's “Home is where the dress is” edit is a good place to find the shape the brand is pushing this season, but the product page is where the measurements are.</p>
+        <h2>Knitwear, coats and the layering test</h2>
+        <p>Knitwear and outerwear are more forgiving than a dress and more useful in a winter gift. A knit stretches, a coat sits over whatever is underneath, and both are worn for months rather than for one evening. The test is layering: will the knit work over a shirt, and will the coat close over the knit? The page's “Double the Softness” selection points at the soft, tactile side of the range, which is exactly what makes a knit a good present — it is pleasant before it is practical. A coat is the bigger spend, so it is the piece to buy only when you know the size.</p>
+        <h2>Bags, jewellery and small gifts: the low-risk tier</h2>
+        <p>This is where a gift can be both safe and good. A bag does not need a size, only a decision about use: an evening shape, a work tote, or something in between. Jewellery has the same advantage and a different risk — taste is personal, so keep it simple unless you know the wearer's habits. The site groups these under Iconic Bags Gifts and Small Gifts, and that grouping is genuinely helpful, because it puts the low-risk options in one place. If you are buying for someone you do not know well, start here rather than with clothing.</p>
+        <h2>Denim is the hardest gift to get right</h2>
+        <table>
+            <thead><tr><th>Category</th><th>Gift potential</th><th>Main risk</th><th>How to reduce it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Dresses & jumpsuits</td><td>High impact, complete gift</td><td>One measurement decides everything</td><td>Buy only with a known size</td></tr>
+            <tr>
+            <td>Knitwear</td><td>Useful, worn for months</td><td>Length and sleeve fit</td><td>Choose a relaxed shape</td></tr>
+            <tr>
+            <td>Coats & jackets</td><td>Big, memorable gift</td><td>Cost and fit together</td><td>Know the size before you spend</td></tr>
+            <tr>
+            <td>Bags</td><td>Safe and practical</td><td>Style rather than size</td><td>Pick a neutral shape</td></tr>
+            <tr>
+            <td>Jewellery</td><td>Small, personal</td><td>Taste is subjective</td><td>Keep it simple</td></tr>
+            <tr>
+            <td>Denim</td><td>Everyday wear</td><td>Waist, rise and length</td><td>Avoid unless you know the fit</td></tr>
+            <tr>
+            <td>Shoes</td><td>Strong gift if right</td><td>Size and width</td><td>Check the return window first</td></tr>
+            <tr>
+            <td>Small gifts</td><td>Easy add-on</td><td>Can feel like filler</td><td>Pair it with something useful</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/4771cBVkTjN_b4Bla9vM2EY0wPeKt0qJR9bRAQaRIlh9QWPY6Jpsn4lfO5ZCSHFnc3VmTZdP3QtBuH4rfuegE6W3SvASI9HhPeCDs5QeoUw_c_c?url=https%3A%2F%2Fguess.com" target="_blank" rel="sponsored nofollow noopener">Shop Guess</a>.</p>
+        <p>Denim deserves its own warning. Waist, rise, length and stretch all vary between models, and a pair that fits one person can be unwearable on another with the same nominal size. If you are buying jeans as a gift, buy for someone whose existing pair you can read the label of, and check the return conditions before ordering. A practical shortcut: measure a pair they already wear — waistband flat, inside leg from crotch to hem — and compare those numbers with the size chart, not with the label.</p>
+        <h2>The 10% welcome offer, used properly</h2>
+        <p>The site offers 10% off a first order to people who sign up for the newsletter, and suggests creating an account for what it calls exclusive benefits. The offer is real and simple, but it creates a trap: a discount on a first order is a reason to buy something you were already going to buy, not a reason to buy two things to use it twice. Sign up before you fill the basket, apply the code at checkout, and check whether the items you chose are excluded. If the discount does not apply, the basket is still the same basket.</p>
+        <h2>Four things to skip</h2>
+        <ul>
+            <li>Clothing in a size you are guessing from a photograph.</li>
+            <li>A whole outfit bought as one gift: if one piece misses, the gift misses.</li>
+            <li>Jewellery in a very specific style for someone whose taste you have not seen.</li>
+            <li>A second item added only to reach a discount threshold.</li>
+        </ul>
+        <blockquote><p>The best clothing gift is not the one that looks best in the box. It is the one that still fits in February.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/4771cBVkTjN_b4Bla9vM2EY0wPeKt0qJR9bRAQaRIlh9QWPY6Jpsn4lfO5ZCSHFnc3VmTZdP3QtBuH4rfuegE6W3SvASI9HhPeCDs5QeoUw_c_c?url=https%3A%2F%2Fguess.com" target="_blank" rel="sponsored nofollow noopener">Shop the Guess gift guide</a></p>
+        </div>
+        <p>Buy the category first, the size second, the style third — and let the discount come last. If the answer to “will it fit?” is unclear, the bag is still the strongest safe gift. Prices, sizes and availability are shown on each product page and change with the season, so confirm the details at checkout rather than relying on a saved link.</p>
+        <p style="font-size:13px;color:#888;">Guess 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4771cBVkTjN_b4Bla9vM2EY0wPeKt0qJR9bRAQaRIlh9QWPY6Jpsn4lfO5ZCSHFnc3VmTZdP3QtBuH4rfuegE6W3SvASI9HhPeCDs5QeoUw_c_c?url=https%3A%2F%2Fguess.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

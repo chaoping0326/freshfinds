@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game keys as gifts: what the recipient needs before you pay | FreshFinds</title>
+    <meta name="description" content="A gift card, a Steam Gift, a Game Pass code and an account all fail differently. How to buy a game key for someone else without buying the wrong thing.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 9 de agosto de 2026 | Categoria: Software</div>
+    <h1>Game keys as gifts: what the recipient needs before you pay</h1>
+
+    <div class="article-body">
+        <p>Buying a game key for yourself is a small decision. Buying one for somebody else is a small logistics project. The code has to match their platform, their region and their account, and none of those three things can be fixed after the purchase. GameSeal sells all of it in one catalogue — games, gift cards, subscriptions, top-ups, software — and the difference between a gift that works and one that becomes an apology is almost always in the item title.</p>
+        <h2>A gift is a redemption problem first</h2>
+        <p>The recipient cannot use what you bought unless four things line up: the platform they play on, the country their account is registered in, the format the code arrives in, and whether the code is transferable at all. Get any one wrong and the price you paid stops mattering. So the order of the conversation is: what do they play on, which account do they use, and do they want a game, time, or credit to choose for themselves? Only then does the catalogue make sense.</p>
+        <h2>Five gift formats and what each one asks of the recipient</h2>
+        <table>
+            <thead><tr><th>Format</th><th>What the recipient needs</th><th>Where it is redeemed</th><th>The trap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Game key</td><td>The right platform and the right region</td><td>Steam, PlayStation, Xbox, Nintendo, Microsoft Store</td><td>A Microsoft Store key is not a Steam key</td></tr>
+            <tr>
+            <td>Gift card</td><td>An account in the country the card was issued for</td><td>The store that issued the balance</td><td>Wrong country is the single most common failure</td></tr>
+            <tr>
+            <td>Subscription code</td><td>An active account for that service</td><td>The service's own redemption page</td><td>The period starts at redemption, not purchase</td></tr>
+            <tr>
+            <td>Top-up</td><td>The exact player ID and server</td><td>In-game currency balance</td><td>A wrong ID cannot be reversed</td></tr>
+            <tr>
+            <td>Account</td><td>Willingness to take over someone else's login</td><td>Nowhere — you receive credentials</td><td>Cheapest option, and the one that can be taken back</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/25e24pGk0JN5O1ytGaxk2s5faSB4ca6bnLteZ32GrBGP4bIixJLjN_bPVFo8djgfEiOJLezSCbJbJ_bJSNi2Qi9rVibdZiz9Ghdrhxga700Q_c_c?url=https%3A%2F%2Fgameseal.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gameseal</a>.</p>
+        <p>Read the fourth column as a list of things that cannot be undone. A game key in the wrong region is dead. A gift card for the wrong country is dead. A top-up to a wrong ID is gone. An account can be recovered by its original owner. Everything else on the site is a normal purchase with a normal return path.</p>
+        <h2>Gift cards: country first, then the amount</h2>
+        <p>The gift card section runs across Roblox and Robux, Apple, Amazon, Netflix, gaming platforms, lifestyle cards and even a cryptocurrency category. The amount is the easy part. The country of issue is the part that decides whether the balance can be added at all, and it is written on the card listing rather than guessed from the language of the page. A card bought for the wrong country is the one gift on this list that has no workaround: the recipient cannot convert it, and neither can you.</p>
+        <h2>Subscriptions: the clock starts at redemption</h2>
+        <p>Game Pass codes and other subscription keys are gifts of time, which makes them generous and awkward in equal measure. The period begins when the code is redeemed, not when it is bought, so a code bought in November and opened in January is still a full period — that part is in the recipient's favour. The awkward part is stacking: two codes redeemed onto an account that already has an active period may not add up the way the buyer expected. If the gift is meant to extend something, check the account's current end date first.</p>
+        <h2>Steam Gifts, Steam Accounts, and the difference that costs money</h2>
+        <p>Behind the word Steam the catalogue holds three different products. A <strong>Steam key</strong> is a code you redeem in your own library. A <strong>Steam Gift</strong> is sent to an account, so the recipient has to accept it from the right friend list, in the right region. A <strong>Steam Account</strong> is a ready-made login with the game already attached — cheaper than a key, and the only format where the seller may still be able to take the account back. As a gift, the key is the safest, the Gift is the friendliest, and the account is the one to avoid unless the recipient understands exactly what they are receiving.</p>
+        <h2>Currency: why the receipt is in euros</h2>
+        <p>Prices on the version of the store consulted are shown in euros, not pounds, so a UK buyer should expect the card to be charged in euros and the bank to apply its own conversion. That is worth knowing before comparing the total against a UK retailer, because a favourable sticker price can be eaten by a conversion fee. It also means the listed price is not the final price, and the gap depends on the card rather than on the shop.</p>
+        <h2>Mystery keys and preorders are gifts for a particular person</h2>
+        <p>Mystery keys are cheap and fun and completely unsuitable for most recipients, because the buyer does not know what the gift is and neither does the person opening it. Preorders are the opposite: a known title delivered at release, which is ideal for someone counting the days and useless for someone who wanted to play this evening. Both are legitimate products; both are the wrong choice for a gift to a person whose taste you are guessing at.</p>
+        <h2>Delivery and what to do when it goes wrong</h2>
+        <p>Delivery is digital and the shop advertises activation in around fifteen seconds, with the order visible in the customer account and the code either displayed there or sent by email. That is fast enough that the gift can be given on the day, and fast enough that a mistake is discovered immediately. If it does go wrong, the shop runs customer support and publishes buying guides on its blog, and the order record is the thing to quote. Keep the order email: it is the proof of purchase that a support conversation needs.</p>
+        <ul>
+            <li>Ask what platform they play on before opening the catalogue.</li>
+            <li>Ask which country their account is registered in, not where they live.</li>
+            <li>Prefer a key over an account when the gift is for someone else.</li>
+            <li>For a gift card, match the country of issue first and the amount second.</li>
+            <li>For a subscription, check the account's current end date before stacking.</li>
+            <li>Assume the charge is in euros and check what the card adds.</li>
+        </ul>
+        <blockquote><p>The best-value gift is the one the recipient can actually redeem, and that is decided by three lines on the listing, not by the discount.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/25e24pGk0JN5O1ytGaxk2s5faSB4ca6bnLteZ32GrBGP4bIixJLjN_bPVFo8djgfEiOJLezSCbJbJ_bJSNi2Qi9rVibdZiz9Ghdrhxga700Q_c_c?url=https%3A%2F%2Fgameseal.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop GameSeal</a></p>
+        </div>
+        <p>Prices, currency and available regions are those shown on the store at the time of writing and change with each promotion; confirm the platform, region and delivery format on the listing before paying.</p>
+        <p style="font-size:13px;color:#888;">Gameseal 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/25e24pGk0JN5O1ytGaxk2s5faSB4ca6bnLteZ32GrBGP4bIixJLjN_bPVFo8djgfEiOJLezSCbJbJ_bJSNi2Qi9rVibdZiz9Ghdrhxga700Q_c_c?url=https%3A%2F%2Fgameseal.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

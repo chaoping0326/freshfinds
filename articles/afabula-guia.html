@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afabula Bazar: Making Sense of the Price Tiers | FreshFinds</title>
+    <meta name="description" content="A shopper's read of the Afabula bazar and zumzum rails: how the R$ price buckets work, which size bands to filter first, and where the real discounts sit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 9 de novembro de 2026 | Categoria: Lifestyle</div>
+    <h1>Afabula Bazar: Making Sense of the Price Tiers</h1>
+
+    <div class="article-body">
+        <p>The clearest signal on Afabula is not a banner, it is a word: <em>bazar</em>. In Brazilian retail a bazar is the last-chance rail — old collections, broken size runs, colours nobody ordered twice — and this site gives it its own section with its own price buckets. If you only ever shop the new-in rail, you are paying for the privilege of perfect size availability.</p>
+        <h2>What bazar means in practice</h2>
+        <p>The bazar section is split by segment: <em>meninas</em>, <em>meninos</em>, and a teen rail called <em>farm futura</em>. Inside, the filter is price rather than category — <em>até R$99</em>, <em>até R$229</em> and <em>até R$329</em>. That is a different shopping logic from the rest of the site, and it rewards a specific approach: set the ceiling first, then use the size filter, and only then look at what is left.</p>
+        <p>The reason to work in that order is availability. A bazar rail is deepest at the extremes of the price ladder, because mid-priced pieces sell through evenly while cheap basics and expensive occasion wear both leave gaps. Expect the R$99 ceiling to be busy and the R$229 to R$329 band to be where the interesting pieces hide.</p>
+        <p>The site runs a promotion alongside it, labelled <em>40% verão e 20% alto verão</em>. Those are two summer collections rather than two discount levels for the same stock: the standard summer drop takes the deeper cut, the high-summer drop the smaller one. A bazar purchase and a promotion purchase are therefore different transactions. The promotion rail still has full size runs; the bazar rail has whatever survived.</p>
+        <h2>Zumzum is the accessories answer</h2>
+        <p>Separate from clothing, the <em>linha zumzum</em> covers the things children actually break: bottles, backpacks and bags, pencil cases, lunch boxes, umbrellas. It is advertised at up to 50% off, and it is the most practical part of the site for anyone buying for a school term rather than for a photograph.</p>
+        <ul>
+            <li><strong>Garrafa</strong> — water bottles, the item that gets lost most often.</li>
+            <li><strong>Mochila e bolsa</strong> — backpacks and bags for school and weekends.</li>
+            <li><strong>Estojo</strong> — pencil cases, usually bought in pairs.</li>
+            <li><strong>Lancheira</strong> — lunch boxes sized to fit inside the backpack.</li>
+            <li><strong>Guarda-chuva</strong> — umbrellas, the cheapest way to stop a wet walk home.</li>
+        </ul>
+        <p>Back-to-school shopping is where the discounts compound: clothing on the promotion rail plus accessories at up to half price covers a term in one order, and neither part depends on a precise fit the way a coat does.</p>
+        <p>Sizing on the accessories side is the easy part, and that is the point. A bottle, a pencil case and a lunch box have no fit to get wrong, so they are the safest way to use a deep discount on a site whose sizing you have not yet tested. Buy the accessories at half price, buy one piece of clothing to calibrate, then come back for the rest.</p>
+        <h2>The price buckets, side by side</h2>
+        <p>Three different bucket systems run on the site at once, which is why the numbers can look inconsistent from page to page. Here is how they line up.</p>
+        <table>
+            <thead><tr><th>Rail</th><th>Ceilings</th><th>Typical contents</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Promotion (40% verão e 20% alto verão)</td><td>até R$99, R$149, R$189, R$249</td><td>Summer dresses, T-shirts, shorts, light sets</td></tr>
+            <tr>
+            <td>Verão 27</td><td>até R$198, R$298, R$398</td><td>Full seasonal looks at full or near-full price</td></tr>
+            <tr>
+            <td>Bazar</td><td>até R$99, R$229, R$329</td><td>Last-chance pieces and broken size runs</td></tr>
+            <tr>
+            <td>Zumzum</td><td>up to 50% off</td><td>Bottles, bags, pencil cases, lunch boxes, umbrellas</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/1151492G7mHV1lOGqp7s1LWAKKxbbWPgFe8Wp4e0IPU2fyz32zCoX10fM9XqPIAWfFjgFZLrESvlkyNpTDavm8pbvmryNLZyahRtUbuA6Q_c_c?url=https%3A%2F%2Fwww.afabula.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Shop Afabula</a>.</p>
+        <h2>Which size band to filter first</h2>
+        <p>The size taxonomy is the same as the rest of the site: RN, PP, P, M, G and U for babies, plus 6, 12 and 18 months; 2, 4, 6, 8 and 10 anos for children; 8, 10, 12 and 14 anos on the teen rail. On a bazar rail the useful move is to filter two adjacent sizes rather than one, because stock thins unpredictably and a garment one size up is often the difference between finding something and finding nothing.</p>
+        <p>The teen rail deserves a note. Its category list is the longest on the site — dresses, rompers, blouses and T-shirts, shorts, skirts, short-skirts, trousers, coats, jeans, beachwear, accessories — and it is the only band where jeans appear as a category of their own. If you are buying for a child moving out of the 8 to 10 range, start there rather than in the children's section.</p>
+        <h2>The practical pages, and why they matter</h2>
+        <p>Four footer pages decide whether a bargain stays a bargain: <em>Prazo de entrega</em>, <em>Troca e Devolução</em>, <em>Regulamento e Promoções</em> and <em>Duvidas frequentes</em>. The promotions regulations page matters most on a bazar purchase, because last-chance items are the ones most likely to be excluded from exchange. The delivery page tells you the realistic window; the exchange page tells you what happens if the size guess was wrong.</p>
+        <blockquote><p>Cadastre-se e ganhe 20% de desconto na primeira compra.</p></blockquote>
+        <h2>What a sensible bazar order looks like</h2>
+        <p>Build around the school term, not around the discount. Two <em>camiseta</em> or <em>blusa</em> pieces, one <em>calça</em> or <em>bermuda</em>, one <em>praia</em> item if the season is right, then the zumzum accessories that will be lost or broken anyway. Push the occasion pieces — structured coats, formal <em>fantasia</em> — to a later order once you know how the sizing runs on this site.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/1151492G7mHV1lOGqp7s1LWAKKxbbWPgFe8Wp4e0IPU2fyz32zCoX10fM9XqPIAWfFjgFZLrESvlkyNpTDavm8pbvmryNLZyahRtUbuA6Q_c_c?url=https%3A%2F%2Fwww.afabula.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Shop Afabula</a></p>
+        </div>
+        <p>One last habit: keep a note of the sizes you actually receive, because the labels here follow Brazilian conventions rather than UK or US ones. Once you know which band fits, the bazar rail becomes a reliable place to buy rather than a gamble, and the fifty-percent accessories stop being the only safe purchase on the site.</p>
+        <p style="font-size:13px;color:#888;">Afabula 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1151492G7mHV1lOGqp7s1LWAKKxbbWPgFe8Wp4e0IPU2fyz32zCoX10fM9XqPIAWfFjgFZLrESvlkyNpTDavm8pbvmryNLZyahRtUbuA6Q_c_c?url=https%3A%2F%2Fwww.afabula.com.br%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

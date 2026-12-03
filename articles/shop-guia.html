@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hill's Science Diet: bag size is the whole price | FreshFinds</title>
+    <meta name="description" content="Adult Large Breed at $51.99, Puppy Large Breed at $78.99, cat food at $23.99: how bag size, autoship and lifestage change the real cost per pound.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 1 de agosto de 2026 | Categoria: Pet Supplies</div>
+    <h1>Hill's Science Diet: bag size is the whole price</h1>
+
+    <div class="article-body">
+        <p>Two bags on the Hill's shop page look like a small bag and a large bag. In fact they are $51.99 for fifteen pounds and $78.99 for twenty-seven and a half, which is $3.47 a pound against $2.87. The smaller-looking bag is not the cheaper food, and the gap is the same order of magnitude as the 35% first-autoship discount the page leads with. Before anything else on this site, divide the price by the weight on the label.</p>
+        <h2>The favourites row, priced per pound</h2>
+        <p>The customer favourites on the homepage span four sizes and three formats: a 4.5 lb puppy bag at <strong>$20.99</strong>, a 4 lb sensitive-stomach bag at <strong>$23.99</strong>, a 15 lb large-breed bag at <strong>$51.99</strong>, a 15.5 lb senior small-and-mini bag at <strong>$60.99</strong>, a 27.5 lb large-breed puppy bag at <strong>$78.99</strong>, twelve 13 oz cans at <strong>$44.28</strong>, and two cat bags at <strong>$23.99</strong> and <strong>$24.99</strong>. Two of those figures are for the same weight, and the cat bags are under four pounds each, which is where cost per pound stops being an abstraction.</p>
+        <table>
+            <thead><tr><th>Product</th><th>Format</th><th>Price shown</th><th>Per pound</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Puppy Large Breed (chicken & brown rice)</td><td>Dry, 27.5 lb</td><td>$78.99</td><td>about $2.87</td></tr>
+            <tr>
+            <td>Adult Large Breed (chicken & barley)</td><td>Dry, 15 lb</td><td>$51.99</td><td>about $3.47</td></tr>
+            <tr>
+            <td>Adult 11+ Small & Mini</td><td>Dry, 15.5 lb</td><td>$60.99</td><td>about $3.93</td></tr>
+            <tr>
+            <td>Adult Dog (beef & barley entree)</td><td>Canned, 13 oz x 12</td><td>$44.28</td><td>about $4.54</td></tr>
+            <tr>
+            <td>Puppy Small Bites</td><td>Dry, 4.5 lb</td><td>$20.99</td><td>about $4.66</td></tr>
+            <tr>
+            <td>Adult Sensitive Stomach & Skin, dog</td><td>Dry, 4 lb</td><td>$23.99</td><td>about $6.00</td></tr>
+            <tr>
+            <td>Adult Sensitive Stomach & Skin, cat</td><td>Dry, 3.5 lb</td><td>$23.99</td><td>about $6.85</td></tr>
+            <tr>
+            <td>Adult Perfect Weight, cat</td><td>Dry, 3 lb</td><td>$24.99</td><td>about $8.33</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/637asYvabNDb_aFC1iEJOrzumjaxOJtpqcdhNh28W5pUuNyugewsZR3gCRtGwRg3Ko_aWOF5WKTya3of2ddHcIWQfIbeNUBmfZakIe2z9zew_c_c?url=https%3A%2F%2Fshop.hillspet.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Shop</a>.</p>
+        <h2>Why the small bags cost so much more</h2>
+        <p>The pattern in that table is not a pricing error. Small bags carry the same bagging and logistics cost spread across less food, and the sensitive-stomach and weight-control formulas sit in small bags because they are bought by households with one animal. A 4 lb bag at $6.00 a pound is a normal price for a specialist formula in a small format, not a bad deal. The mistake is buying three small bags because the shelf you have fits small bags, and paying nearly twice the large-bag rate for the convenience.</p>
+        <h2>Lifestage first, then formula, then size</h2>
+        <p>The page separates <strong>Science Diet Dog</strong> and <strong>Science Diet Cat</strong>, splits each into dry and wet, and runs a separate lifestage page because age and size change the formula rather than the marketing. Large-breed puppies, senior small-and-mini dogs, sensitive stomachs and weight control all appear as distinct products for that reason. Choosing by lifestage and then by the specific issue gets you to two or three candidates; choosing by price gets you to the largest bag of whatever is on offer, which is how a senior small dog ends up on large-breed adult food.</p>
+        <h2>The 35% is a first-order discount, and it has a shape</h2>
+        <p>The banner offers <strong>35% off a first autoship order</strong> with <strong>AUTO35</strong>, and the product cards carry a separate, smaller <strong>5%</strong> autoship saving. Those are different numbers doing different jobs. The 35% applies once, to a qualifying first order; the 5% is the standing difference between a subscription and a one-off. On a <strong>$78.99</strong> bag, 35% is about <strong>$27.65</strong> and 5% is about <strong>$3.95</strong>. The first-order discount is worth taking on the largest bag you are confident about, not on a trial size you may not finish.</p>
+        <h2>Free shipping at $50 changes the bag maths</h2>
+        <p>Shipping is free on orders over <strong>$50</strong>, which means the <strong>$44.28</strong> canned case and the <strong>$20.99</strong> and <strong>$23.99</strong> bags do not clear the threshold alone. Two small bags do, and so does a bag plus a case of cans. If you are feeding a small dog or a cat, batching two bags is usually cheaper than paying shipping twice, and the food keeps as long as it is stored closed. The threshold is the one piece of the page that rewards planning rather than discount-hunting.</p>
+        <h2>Treats are not food, and the price says so</h2>
+        <p>The training treats on the page are <strong>$71.88</strong> for twelve 3 oz pouches, which works out at roughly <strong>$32</strong> a pound. No dry food on the page comes close, and none should: treats are fed by the piece, not by the bowl, so the per-pound figure is the wrong comparison. The right question is how many pieces a pouch holds and how fast you go through one during training. Buy them for a reason, and do not let a 5% autoship saving turn a training purchase into a subscription you forget.</p>
+        <h2>What the site will not decide for you</h2>
+        <p>Two links exist precisely because the catalogue cannot answer everything. <strong>Find the right food</strong> runs a recommendation path, and <strong>Prescription Diet</strong> is walled off behind a veterinary recommendation, with a vet locator and the Hill's to Home route for getting it. The <strong>Gut Microbiome Test</strong> from Animal Biome sits alongside them as a diagnostic rather than a food. If the problem is digestive and persistent, the test and the vet conversation come before another bag, not after three.</p>
+        <p>The shelter programme is the other half of the homepage: every purchase is described as helping feed a shelter pet, with <strong>16 million</strong> shelter pets helped since <strong>2002</strong>. That is a reason to prefer the shop once the food is chosen. It is not a reason to choose a formula, and the page itself keeps the two claims apart by putting the donation message in its own block rather than on the product cards.</p>
+        <ul>
+            <li>Divide price by bag weight before comparing any two products on the page.</li>
+            <li>Match the lifestage and the size class first; the formula follows from those.</li>
+            <li>Use the 35% first-autoship code on the largest bag you are sure about.</li>
+            <li>Batch orders past $50 so the small bags and the canned case ship free.</li>
+            <li>Treat the 5% autoship saving as a standing discount, not as a sale.</li>
+            <li>Take a persistent digestive problem to the vet and the microbiome test before another bag.</li>
+        </ul>
+        <blockquote><p>The price on the card is a bag price. The number that matters is what a pound of food costs, and how long the bag lasts.</p></blockquote>
+        <h2>The order to buy in</h2>
+        <p>Lifestage, then formula, then the largest bag your animal will finish before it goes stale, then autoship for the 5% and the 35% on the first order. Add cans only if the household actually eats them, and treat the treats and the microbiome test as separate purchases with their own logic.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/637asYvabNDb_aFC1iEJOrzumjaxOJtpqcdhNh28W5pUuNyugewsZR3gCRtGwRg3Ko_aWOF5WKTya3of2ddHcIWQfIbeNUBmfZakIe2z9zew_c_c?url=https%3A%2F%2Fshop.hillspet.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Hill's Science Diet</a></p>
+        </div>
+        <p>Prices and promotional codes change, and the per-pound figures above are arithmetic on the prices shown on the page rather than quoted rates. Check the bag size and the cart total before subscribing.</p>
+        <p style="font-size:13px;color:#888;">Shop 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/637asYvabNDb_aFC1iEJOrzumjaxOJtpqcdhNh28W5pUuNyugewsZR3gCRtGwRg3Ko_aWOF5WKTya3of2ddHcIWQfIbeNUBmfZakIe2z9zew_c_c?url=https%3A%2F%2Fshop.hillspet.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameSeal: juego, suscripción, tarjeta o recarga no son lo mismo | FreshFinds</title>
+    <meta name="description" content="En la misma tienda se venden cinco productos distintos. Qué recibes en cada caso, dónde se activa y qué dato hay que leer antes de pagar.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 11 de agosto de 2026 | Categoria: Software</div>
+    <h1>GameSeal: juego, suscripción, tarjeta o recarga no son lo mismo</h1>
+
+    <div class="article-body">
+        <p>Una clave no es un juego: es un permiso con condiciones. En GameSeal esas condiciones cambian según lo que compres, y la tienda mezcla en el mismo catálogo juegos completos, suscripciones, tarjetas regalo, recargas de saldo y software. Cada uno se activa en un sitio distinto, caduca de forma distinta y falla por motivos distintos. Antes de mirar el precio conviene saber en cuál de los cinco estás comprando, porque el error más caro no es pagar de más: es pagar por algo que no se puede canjear.</p>
+        <h2>Cinco productos bajo el mismo techo</h2>
+        <table>
+            <thead><tr><th>Qué compras</th><th>Qué recibes</th><th>Dónde se activa</th><th>Qué comprobar</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Juego completo</td><td>Una clave o un regalo para una plataforma concreta</td><td>Steam, PlayStation, Xbox, Nintendo o Microsoft Store</td><td>Plataforma y región del código</td></tr>
+            <tr>
+            <td>Suscripción</td><td>Tiempo de servicio, no una licencia permanente</td><td>La cuenta del servicio correspondiente</td><td>Duración y cuenta en la que se canjea</td></tr>
+            <tr>
+            <td>Tarjeta regalo</td><td>Saldo para una tienda o una plataforma</td><td>La tienda emisora del saldo</td><td>País de la tarjeta, no solo el idioma</td></tr>
+            <tr>
+            <td>Recarga o top-up</td><td>Saldo o moneda del juego</td><td>La ID de jugador que indiques</td><td>Que la ID sea la correcta y del servidor correcto</td></tr>
+            <tr>
+            <td>Software</td><td>Licencia de un programa concreto</td><td>Cuenta del fabricante o del servicio</td><td>Versión, tipo de licencia y equipo</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/69a0Q0UPcKqrM3v8sHAZv6P9Wl_bU3Jr0t6nZi6kE3v_btAiTsqYfM1wrmjgaIhywYKfRbVYdbSKi3xyWs_aPUArF7kTg4n60J7j_aiLl_bOiVg_c_c?url=https%3A%2F%2Fgameseal.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gameseal</a>.</p>
+        <p>La tabla no ordena por precio sino por riesgo. Un juego completo es el caso más sencillo: hay una clave, una plataforma y una región. Una recarga es el caso más delicado, porque una vez aplicada a una ID equivocada no hay forma de recuperarla. Y una suscripción no es una compra única, aunque se pague una sola vez.</p>
+        <h2>Juegos: la plataforma y la región van en el título</h2>
+        <p>La tienda escribe los datos decisivos en el nombre del artículo, no en una nota al pie. Un título como <strong>Minecraft: Java &amp; Bedrock Edition (PC) – Microsoft Store Key – Global</strong> contiene las tres cosas a la vez: la plataforma (Microsoft Store, no Steam), la región (Global) y la forma de entrega (una clave, no una cuenta). Quien solo lee «PC» se pierde dos tercios del dato. Por eso el filtro de plataforma de la tienda — Steam, PlayStation, Xbox, Nintendo, Microsoft Store, Battle.net — es el primero que hay que usar, y no el último.</p>
+        <h2>Suscripciones: pagas tiempo, no una licencia</h2>
+        <p>Las suscripciones, como las de Game Pass, se comportan de otra manera: no compras el juego, compras acceso durante un periodo. Eso significa que el código se canjea en una cuenta concreta, que la fecha de inicio cuenta desde el canje y no desde la compra, y que acumular dos códigos del mismo servicio puede no sumar el tiempo que esperas si la cuenta ya tenía un periodo activo. La pregunta útil antes de pagar no es cuántos meses entran, sino en qué cuenta y desde cuándo.</p>
+        <h2>Tarjetas regalo: el saldo también tiene país</h2>
+        <p>Una tarjeta regalo parece el producto más simple del catálogo y es donde más gente se equivoca, porque el saldo está atado a una tienda y a un país. La tienda agrupa tarjetas de Roblox, Apple, Amazon, Netflix, plataformas de juego y tarjetas de estilo de vida, además de una sección de criptomonedas. El dato que hay que leer no es el importe ni el idioma de la ficha: es el país de emisión. Una tarjeta de 49,99 € rebajada a 40,99 € sirve para una cuenta de ese país, no para cualquiera.</p>
+        <h2>Recargas: el único dato que no se puede corregir</h2>
+        <p>En una recarga no compras una licencia, compras saldo que se ingresa en una ID de jugador. Ahí la región importa menos y la identificación lo importa todo: un número cambiado, un servidor distinto o una cuenta que no es la del juego convierten la compra en una pérdida sin devolución posible. Antes de pagar, copia la ID desde el propio juego y no desde una captura antigua, y comprueba si el saldo se aplica a una cuenta global o a un servidor concreto.</p>
+        <h2>Software: licencia permanente o servicio mensual</h2>
+        <p>En la sección de software aparecen <strong>Microsoft Office 2024 LTSC Professional Plus</strong> y <strong>Standard</strong> como claves globales, junto a Windows y a otras herramientas de productividad. La diferencia que decide la compra no es el precio, es el modelo: una licencia LTSC se compra una vez y se queda en la versión que instales, mientras que una suscripción entrega actualizaciones de forma continua y se paga cada mes. Para un equipo fijo que debe seguir igual durante años, la licencia cerrada tiene sentido; para un portátil que se actualiza, el servicio.</p>
+        <h2>Dos precios y una entrega casi inmediata</h2>
+        <p>Casi todos los artículos muestran dos precios: el de lista y otro más bajo asociado a la suscripción SealPass, que se anuncia con hasta un 25 % de descuento y se puede cancelar cada mes. El cálculo es sencillo: un título de 69,99 € aparece a 41,31 € y a 38,83 € con la suscripción; otro de 29,99 € baja a 16,51 € y a 14,03 €. La diferencia ronda los dos euros y medio, así que la suscripción solo compensa si en el mismo mes compras más de un artículo. La entrega es digital y ronda los quince segundos: el código queda en la cuenta y se envía por correo.</p>
+        <h2>Errores que se repiten</h2>
+        <p>El primero es comprar una clave de Steam para un juego que en realidad se activa en Microsoft Store, porque el precio era mejor. El segundo es comprar una tarjeta regalo del país equivocado por ahorrarse unos euros. El tercero es comprar una cuenta en lugar de una clave: sale más barata y no es tuya, con todo lo que eso implica. El cuarto es aplicar una recarga a la ID de otro servidor. Ninguno de los cuatro se arregla después; los cuatro se evitan leyendo el título y la ficha antes de pagar.</p>
+        <ul>
+            <li>Filtra por plataforma antes que por precio.</li>
+            <li>Lee la región en el título y compruébala contra tu cuenta, no contra tu domicilio.</li>
+            <li>Distingue clave, regalo, cuenta y recarga: no cuestan lo mismo ni se recuperan igual.</li>
+            <li>En tarjetas regalo, comprueba el país de emisión.</li>
+            <li>En recargas, copia la ID desde el juego en ese momento.</li>
+            <li>Calcula el SealPass solo si vas a comprar más de un artículo ese mes.</li>
+        </ul>
+        <blockquote><p>El precio es el último dato que se lee. Antes están la plataforma, la región y la forma de entrega, y ninguno de los tres se puede cambiar después de pagar.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/69a0Q0UPcKqrM3v8sHAZv6P9Wl_bU3Jr0t6nZi6kE3v_btAiTsqYfM1wrmjgaIhywYKfRbVYdbSKi3xyWs_aPUArF7kTg4n60J7j_aiLl_bOiVg_c_c?url=https%3A%2F%2Fgameseal.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">Ir a GameSeal</a></p>
+        </div>
+        <p>Los precios citados son los que aparecían en la tienda en el momento de la consulta y cambian con las promociones y con el tipo de suscripción. Confirma la plataforma, la región y la forma de entrega en la ficha antes de pagar.</p>
+        <p style="font-size:13px;color:#888;">Gameseal 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/69a0Q0UPcKqrM3v8sHAZv6P9Wl_bU3Jr0t6nZi6kE3v_btAiTsqYfM1wrmjgaIhywYKfRbVYdbSKi3xyWs_aPUArF7kTg4n60J7j_aiLl_bOiVg_c_c?url=https%3A%2F%2Fgameseal.com%2Fes%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

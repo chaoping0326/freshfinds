@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>São Store: como escolher roupa por ocasião e por corpo | FreshFinds</title>
+    <meta name="description" content="Um método em quatro passos para comprar na São Store: definir a ocasião, escolher a modelagem pelo corpo, medir-se em casa e ler a política de troca.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 2 de novembro de 2026 | Categoria: Fashion</div>
+    <h1>São Store: como escolher roupa por ocasião e por corpo</h1>
+
+    <div class="article-body">
+        <p>A maior parte das peças de roupa que voltam para a loja não erra no gosto. Erra no contexto: é bonita, veste, mas não serve para o dia em que a pessoa ia usar. Numa vitrine grande de moda brasileira como a São Store, o caminho mais curto entre a página inicial e uma peça que fica no armário é decidir a ocasião antes de abrir a categoria e usar o próprio corpo como filtro, não a numeração.</p>
+        <h2>A ocasião define o tecido antes do modelo</h2>
+        <p>Trabalho, fim de semana, festa e praia pedem coisas diferentes do tecido, e essa diferença chega antes do corte. Uma peça que funciona num almoço de sábado não necessariamente aguenta um dia inteiro de escritório com ar-condicionado e deslocamento. Ao abrir a categoria, leia a composição e a descrição de caimento antes de olhar a foto: quando o texto fala em tecido fluido, espere algo que marca menos o corpo e pede atenção com lingerie; quando fala em estrutura, a peça tende a cobrar uma modelagem mais justa.</p>
+        <p>O clima entra nessa conta. Peça de verão precisa respirar, peça de inverno precisa aceitar camada por baixo. Quando a descrição não diz a espessura nem a gramatura, isso já é uma informação: vale procurar a mesma peça em outra cor ou outro corte dentro da mesma categoria, onde o texto costuma estar mais completo, ou considerar outro modelo.</p>
+        <h2>Corpo não é tamanho: escolha pela modelagem</h2>
+        <p>A conversa sobre corpo na compra online fica mais útil quando vira decisão de modelagem. Se o objetivo é alongar, o corte reto e a cintura alta fazem mais do que qualquer número na etiqueta. Se o objetivo é disfarçar a barriga, a diferença está na cintura marcada e no tecido com algum peso, não em subir um tamanho. Se o objetivo é valorizar ombro e colo, decote e alça fina resolvem com uma peça só.</p>
+        <p>Na prática, escolha duas modelagens que você já sabe que funcionam em você e compare a peça nova com elas, não com o manequim da foto. Altura também pesa: a mesma calça muda de comprimento conforme quem veste, e a descrição costuma informar se a barra foi pensada para salto ou para tênis. Se a informação não estiver lá, é sinal de que a peça vai precisar de ajuste.</p>
+        <h2>Meça-se em casa antes de escolher o tamanho</h2>
+        <p>Toda loja de moda publica uma tabela de medidas, e a São Store não é exceção. O erro comum é usar a numeração que você veste em outra marca, porque tabelas não são padronizadas entre lojas. Pegue uma fita, meça busto, cintura e quadril sobre a roupa íntima e compare com a tabela da própria loja. Quando a medida cai entre dois tamanhos, a decisão é pela peça: tecido com elastano costuma aceitar o menor; tecido sem elastano e modelagem reta pedem o maior.</p>
+        <p>A segunda medida que importa é o comprimento. Uma peça desenhada para 1,70 m chega em outro lugar do corpo de quem tem 1,60 m, e a foto da modelo não mostra isso. Anote também a medida de entreperna quando a peça for calça ou short: é o número que mais muda a percepção de caimento.</p>
+        <h2>Um quadro para decidir antes de abrir o carrinho</h2>
+        <table>
+            <thead><tr><th>Ocasião</th><th>O que priorizar</th><th>O que confirmar na página</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Trabalho</td><td>Corte reto, alfaiataria, cor neutra</td><td>Composição, se amassa, comprimento</td></tr>
+            <tr>
+            <td>Fim de semana</td><td>Algodão, malha, modelagem solta</td><td>Se encolhe, elasticidade da cintura</td></tr>
+            <tr>
+            <td>Festa</td><td>Brilho, decote, tecido com estrutura</td><td>Se tem forro e como fecha</td></tr>
+            <tr>
+            <td>Praia e calor</td><td>Tecido leve, secagem rápida</td><td>Transparência e presença de forro</td></tr>
+            <tr>
+            <td>Frio e camadas</td><td>Peça que aceita sobreposição</td><td>Espessura, gola, punho</td></tr>
+            <tr>
+            <td>Reposição</td><td>A mesma modelagem que já funciona</td><td>Se a tabela mudou desde a última compra</td></tr>
+            </tbody>
+        </table>
+        <p>Toda a coleção e os preços atuais: <a href="https://app.partnermatic.com/track/ae63ZhlXe_bLhURrRuU7HH2rdc4oQJXAJRjbwXapgg2Nfy5fwE38w_bWq_aEqAizQUVgV7kF0lesg9Dkbndl329vtiHGtb6Cf_bpNhuWhRofDg_c_c?url=https%3A%2F%2Fwww.saostore.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Comprar na São Store</a>.</p>
+        <p>O quadro não substitui a tabela de medidas. Ele só evita a comparação errada, entre peças que resolvem problemas diferentes.</p>
+        <h2>Troca e devolução: confirme antes de pagar</h2>
+        <p>A política de troca é a parte que quase ninguém lê e que decide se a compra foi boa. Antes de fechar o pedido, procure na página da loja as regras de troca e devolução: prazo, se a peça precisa estar com etiqueta, quem paga o frete da devolução e se a troca é por tamanho ou por crédito. Essas condições mudam de loja para loja e podem mudar com o tempo, então vale conferir a versão atual, não a que você lembra de uma compra anterior.</p>
+        <p>Na prática, isso significa três hábitos: guardar a embalagem até experimentar a peça, vestir com roupa íntima antes de tirar etiqueta e, quando a modelagem for nova para você, fazer o pedido com antecedência suficiente para uma segunda tentativa caber no prazo. Quem compra para uma data específica deve contar o prazo de troca como parte do prazo de entrega.</p>
+        <h2>O que costuma dar errado</h2>
+        <ul>
+            <li>Comprar pela foto da modelo sem ler a composição e o comprimento da peça.</li>
+            <li>Usar a numeração de outra marca em vez da tabela de medidas da loja.</li>
+            <li>Escolher tecido sem elastano no tamanho menor só porque o número é o de sempre.</li>
+            <li>Deixar para conferir a política de troca depois que a peça chegou.</li>
+            <li>Comprar duas peças parecidas para a mesma ocasião e nenhuma para o dia a dia.</li>
+            <li>Ignorar a cor: o mesmo modelo em tom claro mostra mais a modelagem e a marcação do corpo.</li>
+        </ul>
+        <blockquote><p>Comprar roupa online com acerto é menos sobre achar a peça perfeita e mais sobre eliminar as três ou quatro razões pelas quais ela voltaria.</p></blockquote>
+        <h2>A ordem que funciona</h2>
+        <p>O caminho é ocasião, modelagem, medida, política. Decida para que a peça serve, escolha o corte que conversa com o seu corpo, confirme na tabela de medidas se aquele tamanho é o seu e leia as condições de troca antes de pagar. Só então olhe cor e combinação, porque cor é o critério mais fácil de mudar e o que menos afeta se a peça vai ser usada. Valores e disponibilidade mudam, e a referência que vale é a que aparece na página do produto no dia do pedido.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/ae63ZhlXe_bLhURrRuU7HH2rdc4oQJXAJRjbwXapgg2Nfy5fwE38w_bWq_aEqAizQUVgV7kF0lesg9Dkbndl329vtiHGtb6Cf_bpNhuWhRofDg_c_c?url=https%3A%2F%2Fwww.saostore.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Comprar na São Store</a></p>
+        </div>
+        <p>Se você começar pela ocasião e terminar na tabela de medidas, a São Store deixa de ser uma vitrine grande demais e passa a ser uma loja em que você sabe exatamente onde olhar — e o que confirmar antes de apertar o botão.</p>
+        <p style="font-size:13px;color:#888;">São Store 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/ae63ZhlXe_bLhURrRuU7HH2rdc4oQJXAJRjbwXapgg2Nfy5fwE38w_bWq_aEqAizQUVgV7kF0lesg9Dkbndl329vtiHGtb6Cf_bpNhuWhRofDg_c_c?url=https%3A%2F%2Fwww.saostore.com.br%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

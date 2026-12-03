@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before You Pay for Market Research: Six Checks Worth Running First | FreshFinds</title>
+    <meta name="description" content="Paying for stock research? Six checks — dated archives, bad calls left visible, data versus opinion, free-tier limits, cadence fit, renewal date.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 19 de janeiro de 2026 | Categoria: Lifestyle</div>
+    <h1>Before You Pay for Market Research: Six Checks Worth Running First</h1>
+
+    <div class="article-body">
+        <p>A research subscription is the only purchase in a portfolio where the sales page and the product are the same document. You cannot test the analysis before paying for it, and by the time a track record is clear enough to judge, the renewal has usually already gone through. That asymmetry is the whole argument for a checklist. The six checks below are ordered by how much money they save, and none of them needs a paid account to run — only an afternoon and a browser tab.</p>
+        <h2>Start with the archive, not the homepage</h2>
+        <p>The homepage sells the present; the archive is the product. What you want is the ability to pull up a piece from twelve months ago and read what it argued, in the order it argued it, with no helpful retroactive editing. Look for a publication date printed on the article itself rather than only in a search snippet, for update notes that say what changed and when, and for whether a single thesis can be followed from first mention through the follow-ups. A platform that quietly rewrites old pieces so they look prescient is more expensive than one that leaves a bad call visible, because it destroys the only evidence you would use to judge the next call.</p>
+        <h2>Do the losers stay on the shelf?</h2>
+        <p>Every research business publishes its wins. The real question is what happens to the other forty per cent. A practical test: take a thesis you know went wrong — a name that fell after a bullish piece — and search the archive for the follow-up. If you find a dated admission, a revision, or at least a second article that engages with what broke, the analysis is being done in public. If the trail simply stops at the buy call, you are buying a highlight reel. The same test works on the free side of the paywall: one visible mea culpa is worth more than ten testimonials.</p>
+        <h2>What separates the numbers from the argument</h2>
+        <table>
+            <thead><tr><th>What to inspect</th><th>Good sign</th><th>Red flag</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Article date</td><td>On the article, with update notes</td><td>Only inside search results</td></tr>
+            <tr>
+            <td>Source of figures</td><td>Named filing, report or dataset</td><td>Unsourced percentages</td></tr>
+            <tr>
+            <td>Author identity</td><td>Named, with a stated method</td><td>Anonymous handle, no method</td></tr>
+            <tr>
+            <td>Bear case</td><td>Argued inside the same piece</td><td>A single hedging sentence</td></tr>
+            <tr>
+            <td>Paywall edge</td><td>Clear about what is locked</td><td>Every teaser ends mid-argument</td></tr>
+            <tr>
+            <td>Archive depth</td><td>Years of dated pieces, searchable</td><td>Only this quarter is visible</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/e526B1KRqCSrY0augLtUE4wovlhQD5cgpgfOnXrBxeuH0kywD_aSz0_aP2z14v5PkHHBI3K_bwfNB_bBa0Azgt3yoITIQlemjQMBBifo6DAoTg_c_c?url=https%3A%2F%2Fsubscriptions.seekingalpha.com%2Flp_alpha_picks_affi%2F" target="_blank" rel="sponsored nofollow noopener">Shop Subscriptions</a>.</p>
+        <p>Read the table as a filter, not a scorecard. A red flag in the first three rows is usually enough to stop, because an undated article with unsourced figures is not analysis you can act on, however confident the prose sounds. The last three rows are softer: every paywall has to end somewhere, and a short bear case is better than none at all.</p>
+        <h2>Work out what the free tier really unlocks</h2>
+        <p>Before paying, spend one full week using only what is free and keep a tally of the moments you actually hit a wall. Most people discover that the real need is narrow — a handful of names, one sector, the occasional document — and that a subscription solves a problem they do not have. The honest test is behavioural rather than editorial: if you did not open the site four times during the free week, the paid version will not change that habit. <strong>Access is not attention</strong>, and attention is the scarce input in a portfolio you manage yourself.</p>
+        <h2>Six questions to settle before the price</h2>
+        <ul>
+            <li>Can you save or cite what you read, or is the analysis trapped in a reader that cannot be quoted into your own notes?</li>
+            <li>Can you filter by date and by author, or only by whatever the homepage has decided to promote today?</li>
+            <li>Is opinion labelled as opinion, or does every piece end in a recommendation whether or not one is earned?</li>
+            <li>Are primary documents present — filings, tables, transcripts — or only commentary about them?</li>
+            <li>If you cancel, do you keep access to what you already saved, and for how long?</li>
+            <li>How many pieces does one author publish per week, so you can judge the depth behind the volume?</li>
+        </ul>
+        <p>Answer those six and the tier question usually answers itself. Two or three yeses point at the entry level. Five or six point at the professional tier, and anything below two suggests the free sections already cover the way you invest.</p>
+        <h2>Match the publishing cadence to your holding period</h2>
+        <p>A daily-commentary product is a poor fit for someone who rebalances twice a year, and a quarterly deep dive is useless to someone who wants to know what moved this morning. Fix your own cadence first — how often you genuinely make a decision — then check whether the publishing rhythm matches it. A mismatch is not a quality problem, it is a pacing problem, and it is the commonest reason a subscription starts to feel expensive: you are paying for a tempo you never use.</p>
+        <blockquote><p>The point of paying for research is not to read more. It is to have fewer, better-documented reasons for the trades you were going to make anyway.</p></blockquote>
+        <h2>Write the renewal date down before you pay</h2>
+        <p>Annual billing is cheaper per month and worse for evaluation, because a year is long enough to forget why you subscribed. If both terms exist, take the shorter one the first time and treat it as a trial with a receipt. Put the cancellation date in the calendar on the day you pay, and add one sentence beside it describing what would have to be true for you to renew. That sentence is the only performance review the subscription will ever get, and it is much harder to write wishfully in advance than in hindsight.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/e526B1KRqCSrY0augLtUE4wovlhQD5cgpgfOnXrBxeuH0kywD_aSz0_aP2z14v5PkHHBI3K_bwfNB_bBa0Azgt3yoITIQlemjQMBBifo6DAoTg_c_c?url=https%3A%2F%2Fsubscriptions.seekingalpha.com%2Flp_alpha_picks_affi%2F" target="_blank" rel="sponsored nofollow noopener">Explore Seeking Alpha</a></p>
+        </div>
+        <p>None of these checks tells you whether the analysis is any good — only you can decide that, and only after reading a dozen pieces closely. What they do is block the commonest mistake, which is buying access to a research product and then mistaking the volume of reading for the quality of the decisions. Plans and paywall rules change, so confirm the current terms on the page before you commit.</p>
+        <p style="font-size:13px;color:#888;">Subscriptions 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/e526B1KRqCSrY0augLtUE4wovlhQD5cgpgfOnXrBxeuH0kywD_aSz0_aP2z14v5PkHHBI3K_bwfNB_bBa0Azgt3yoITIQlemjQMBBifo6DAoTg_c_c?url=https%3A%2F%2Fsubscriptions.seekingalpha.com%2Flp_alpha_picks_affi%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

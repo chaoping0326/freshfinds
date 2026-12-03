@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doulton Filters: Matching the Grade to Your Household | FreshFinds</title>
+    <meta name="description" content="Pick a Doulton system by filter grade, not by shape: gravity, countertop, bottle and shower, the elements each one takes, and how to avoid stockpiling.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 10 de novembro de 2026 | Categoria: Water Filters</div>
+    <h1>Doulton Filters: Matching the Grade to Your Household</h1>
+
+    <div class="article-body">
+        <p>Most people shop for a water filter the way they shop for a kettle: choose the object, then take whatever cartridge comes inside it. Doulton rewards the opposite order. The element does the work — the housing is only a container holding it, and a gravity tank is not a better filter than a bench-top unit, just a different way of pushing water through the same idea. Start with the grade your household needs, and the shortlist builds itself. The homepage asks which filter you need before it shows hardware, for the same reason.</p>
+        <p>This is a company making ceramic filters since 1826, and the range is deliberately narrow: a countertop system, gravity systems under the British Berkefeld name, a bottle, a shower head, and the elements that keep them running.</p>
+        <h2>The Element Decides, the Housing Follows</h2>
+        <p>Two element names do most of the work. Doulton Biotect Ultra (2501) is what the countertop system is built around — the product name says "with Biotect Ultra" — so the 2501 is the part you re-order, listed at $80.00. British Berkefeld Ultra Sterasyl (8674) is the candle format used in the gravity tanks. <strong>They are not interchangeable,</strong> and the fastest way to waste $80 is to order the wrong one because the page title sounded familiar.</p>
+        <p>Before ordering a replacement, find your system in the table below and confirm which element it takes. On an inherited filter, the brand moulded into the housing and the candle's shape are your identifiers.</p>
+        <h2>Matching the Grade to the Household</h2>
+        <p>Find the row that describes your kitchen, not the row that describes your budget. The grade you need is set by how the water is used and who drinks it.</p>
+        <table>
+            <thead><tr><th>Household situation</th><th>System to look at</th><th>Element it runs</th><th>Why it fits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Renting, one kitchen tap, no plumbing work allowed</td><td>Doulton Countertop Water Filter System with Biotect Ultra</td><td>Biotect Ultra (2501), $80.00</td><td>Sits on the bench; nothing is cut into the pipework</td></tr>
+            <tr>
+            <td>Family home, no power at the point of use, water wanted during an outage</td><td>Gravity Systems</td><td>British Berkefeld Ultra Sterasyl (8674)</td><td>Gravity feed, so it keeps working without electricity</td></tr>
+            <tr>
+            <td>Student room, one person, a shared kitchen</td><td>Doulton Water Filter Bottle 790ml</td><td>Check the bottle listing for the element it uses</td><td>No counter space and no installation</td></tr>
+            <tr>
+            <td>Dry skin, dull hair, a bathroom you notice the water in</td><td>Doulton Shower Head with Filter</td><td>Filter built into the head</td><td>Treats the water where you feel the difference</td></tr>
+            <tr>
+            <td>Gravity system on a benchtop rather than the floor</td><td>Gravity system plus British Berkefeld Stainless Steel Stand, $71.00</td><td>Same candle as the tank it holds</td><td>Raises the tap high enough to fill a jug</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d7ae1dhZR6NeSFutcT43gwh_afcHvqDyLKWIzHGLX7HC8Trc3JdTb9n4_afCNCS0LhOgsPv0L9IA3NbArbFhc_bpIsgR_bxuqoHqc9LJ_bOPQhA_c_c?url=https%3A%2F%2Fdoulton.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Doulton</a>.</p>
+        <p>Notice how much of that table is about plumbing and power rather than water quality. That is honest: for a normal municipal supply, the difference between grades is smaller than the difference between a system you will refill and one you will not.</p>
+        <h2>Gravity: The Slow Route That Suits Some Homes</h2>
+        <p>A gravity system is a tank you fill and a tap you open. It is slow, it takes bench or floor space, and it is the only option here that keeps delivering water when the mains and the electricity are both out. The British Berkefeld stainless steel stand at $71.00 exists for a boring reason that matters daily: on a counter, a tall tank without one puts its tap too close to the surface for a litre bottle.</p>
+        <p>Gravity suits households that drink a lot of water at home and do not mind a routine: fill in the evening, draw through the next day. It suits a rental with no plumbing permission and a kitchen with no spare socket. It does not suit anyone who wants water one-handed while holding a child — flow rate is the price of having no pump.</p>
+        <h2>The Countertop Route</h2>
+        <p>The countertop system with Biotect Ultra is the middle path: it lives beside the sink, takes water through a diverter rather than a plumbed-in line, and gives filtered water at a normal flow rate. Check which fittings come in the box before you plan the installation, because a rented kitchen and an old tap can each turn ten minutes into an afternoon.</p>
+        <h2>Sizing the Filter to the Household</h2>
+        <p>Elements are graded by what they are asked to do and sized by how much water passes through them. A one-person flat will not exhaust the same element as a family of four, and replacing on a calendar rather than on use is the commonest way to overpay. Two habits keep the schedule honest: count the litres that leave the tap in a day, and watch the flow — when a ceramic element nears the end of its life, the water slows before anything else changes. Ceramic is also usually cleaned rather than discarded when flow drops, so follow the maker's instructions instead of replacing on reflex.</p>
+        <h2>The Two Small Additions</h2>
+        <p>The 790ml bottle and the filtered shower head solve problems a kitchen filter cannot reach. The bottle is for the desk, the gym and travel, and the cheapest way to find out whether you notice the difference in your water. The shower head is for the one room a kitchen system never helps.</p>
+        <h2>Running Cost and the Subscription Question</h2>
+        <p>Replacement filters are the real cost of ownership, and the site puts a Subscribe & Save offer of 20% on them in front of you. Fair for a household that replaces on a predictable rhythm; a bad deal for anyone who forgets, because an unneeded subscription is a cupboard of elements ageing past their life. The seasonal promotion — up to 25% during the Black Friday collection — is worth waiting for only if you are near a replacement.</p>
+        <h2>Before You Order</h2>
+        <ul>
+            <li>Confirm the element code your housing takes — 2501 for the Biotect Ultra countertop, 8674 for the gravity candle — before anything else.</li>
+            <li>Check the region and currency: prices appear in more than one currency across regional collections, so compare like with like.</li>
+            <li>Measure the space, including height above the tap. A gravity tank needs clearance for a jug.</li>
+            <li>Check what the countertop kit includes; a diverter that does not match your tap is the usual installation surprise.</li>
+            <li>Only take the filter subscription if you can name the month you will next need a replacement.</li>
+        </ul>
+        <h2>What Not to Buy</h2>
+        <p>Do not buy a gravity system for a household that will not refill it — an empty tank filters nothing, and slow flow is why people stop using them. Do not buy the largest configuration to future-proof a one-person flat; you are buying more water to store, not better water. And do not add the shower head or bottle as an afterthought: decide which of the three jobs — drinking, cooking, washing — you want to fix first.</p>
+        <blockquote><p>A filter is a schedule, not a purchase. The grade you choose is the grade you keep feeding.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Start with the element, not the appliance: 2501 for the countertop route, 8674 for gravity. Then choose the shape your kitchen can live with — bench-top for normal flow with no plumbing, gravity for independence from power and a reserve of water, the bottle for one person and no space, the shower head for the bathroom. Keep one spare element rather than three, and treat the 20% subscription as a tool for a household with a routine.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/d7ae1dhZR6NeSFutcT43gwh_afcHvqDyLKWIzHGLX7HC8Trc3JdTb9n4_afCNCS0LhOgsPv0L9IA3NbArbFhc_bpIsgR_bxuqoHqc9LJ_bOPQhA_c_c?url=https%3A%2F%2Fdoulton.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Doulton</a></p>
+        </div>
+        <p>Product names and prices were checked against the store listing, and the current price is always the one on the page. Promotions, currency and stock vary by region, so confirm the details for your market.</p>
+        <p style="font-size:13px;color:#888;">Doulton 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d7ae1dhZR6NeSFutcT43gwh_afcHvqDyLKWIzHGLX7HC8Trc3JdTb9n4_afCNCS0LhOgsPv0L9IA3NbArbFhc_bpIsgR_bxuqoHqc9LJ_bOPQhA_c_c?url=https%3A%2F%2Fdoulton.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

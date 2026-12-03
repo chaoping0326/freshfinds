@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITESHOP 香港潮流店：聯名球鞋與服裝的選碼邏輯，以及下單前要確認的配送與退換 | FreshFinds</title>
+    <meta name="description" content="逛 ITESHOP 官方網店的實用順序：目錄怎麼看、聯名球鞋與寬版服裝怎麼對尺碼、香港配送與退換有哪些項目要自己確認，以及第一次下單該先買哪一類。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 26 de outubro de 2026 | Categoria: Streetwear</div>
+    <h1>ITESHOP 香港潮流店：聯名球鞋與服裝的選碼邏輯，以及下單前要確認的配送與退換</h1>
+
+    <div class="article-body">
+        <p>潮流店的官方網店，逛法跟品牌官網不一樣。品牌官網只說一種語言，選品店的頁面裡卻同時躺著聯名球鞋、寬版上衣、帽款與配件，價格區間、尺碼邏輯、補貨節奏全都不一樣。第一次進 ITESHOP 這類香港潮流店的網店，最沒效率的做法是從首頁一路往下滑；比較省時間的順序是：先弄清楚目錄怎麼分類、尺碼表藏在哪裡，再決定這次要買鞋還是買衣服。</p>
+        <h2>先看懂目錄，再談選款</h2>
+        <p>選品店的目錄通常同時用三種維度切：品類（鞋、服裝、配件）、品牌、以及上新時間。三種維度互相重疊，同一雙聯名球鞋可能同時出現在「最新上架」、某個品牌頁、以及「鞋類」底下。逛的時候先開三個分頁——新品、鞋、服裝——把想看的先放進收藏或購物車，最後再回頭比一次，比在首頁橫向滑動有效得多。尺碼表通常不在首頁，而是在商品頁下方或頁尾的說明區；先找到它，再開始挑款。</p>
+        <h2>聯名球鞋：先看版型，再看配色</h2>
+        <p>聯名球鞋的價值通常不在配色，而在「改了什麼」：鞋型（低筒、中筒、高筒）、鞋楦寬窄、材質（麂皮、皮革、網布、漆皮），以及聯名方加入的識別細節。這四件事決定它好不好穿，也決定那個價差值不值得。實務上先問三個問題：這是男段、女段還是中性段？鞋楦偏窄還是偏寬？有沒有附額外鞋帶、特殊鞋盒或吊牌？最後一項不只是收藏問題，也直接影響退換——鞋盒常被視為包裝的一部分。</p>
+        <h2>衣服的尺碼：寬版不等於買大一號</h2>
+        <p>街頭品牌的尺碼大致有三套邏輯：日系偏小、歐美正常、寬版（boxy）刻意放大。只看 S、M、L 幾乎一定出錯，要改看三個平量數字：肩寬、胸寬、衣長。肩線落在肩峰是合身，落在上臂就是寬版；如果肩線已經掉到上臂，再買大一號的結果不是更寬鬆，而是整件衣服變成「借來的」——袖子蓋住手、衣長壓到臀下、印花位置也跟著往下跑。</p>
+        <table>
+            <thead><tr><th>品項</th><th>先量什麼</th><th>常見誤區</th><th>建議</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>聯名球鞋</td><td>腳長（cm）、腳背高度、鞋楦寬窄</td><td>拿其他品牌的尺碼直接換算</td><td>以該款鞋楦與品牌尺碼表為準，偏窄款可取半號</td></tr>
+            <tr>
+            <td>寬版 T 恤</td><td>肩寬、胸寬、衣長</td><td>覺得「寬版就要再大一號」</td><td>介於兩碼之間取小碼</td></tr>
+            <tr>
+            <td>外套／教練外套</td><td>肩寬、袖長、內搭厚度</td><td>只量胸寬</td><td>打算內搭帽 T 就往上一個尺碼</td></tr>
+            <tr>
+            <td>直筒褲／寬褲</td><td>腰圍、褲長、褲襠</td><td>只看腰圍標示</td><td>腰圍可改，褲長與褲襠不好改</td></tr>
+            <tr>
+            <td>帽款／包款</td><td>頭圍、容量、材質</td><td>忽略材質</td><td>材質決定挺度，也決定能不能水洗</td></tr>
+            </tbody>
+        </table>
+        <p>完整系列與即時價格： <a href="https://app.partnermatic.com/track/0638EpPrD_bQNWJBakMslvaAahpdaq4MzNug7ehCYAVKpr5nckp_bmrfbYm3Z7Zdc6_bu4xrgB7B2yucP9uDrBU4aUiHXA3SQCLlWJe_a7wpiw_c_c?url=https%3A%2F%2Fhk.iteshop.com" target="_blank" rel="sponsored nofollow noopener">前往 ITESHOP 選購</a>.</p>
+        <h2>聯名款值不值得：五個判斷點</h2>
+        <ul>
+            <li>改動幅度：只換配色，溢價通常有限；改鞋型、材質、結構才有討論空間。</li>
+            <li>發售量與補貨：限量且不再補貨的款式，斷碼最快，猶豫的成本最高。</li>
+            <li>跟你衣櫃的關係：能不能跟現有的三件單品搭起來；搭不起來，它就只是收藏。</li>
+            <li>保養成本：淺色麂皮、漆皮、網布的清潔難度差很多，這筆錢要算進去。</li>
+            <li>轉售心態：若打算轉售，先看香港本地二手市場的實際成交，而不是看標價。</li>
+        </ul>
+        <h2>香港配送與退換：要自己確認的六件事</h2>
+        <p>這一塊最容易吃虧，因為條款各店不同、也會改，別人的經驗不能直接套用。下單前在官網的配送與退換頁面逐項確認：一，本地配送的時效與截單時間；二，是否支援順豐站、智能櫃或門市自取，自取的保留期限是幾天；三，運費門檻，以及偏遠地區與離島的附加費；四，退換期限與起算日，是算收貨日還是出貨日；五，聯名款、特價品與貼身衣物是否排除在退換之外；六，瑕疵品的處理方式——換貨、退款還是折讓，退回運費由誰負擔。另有兩個細節常被忽略：吊牌與原包裝是否必須完整，鞋盒算不算包裝的一部分。條款以官網當下公告為準，不要靠舊文章或客服的口頭說明。</p>
+        <h2>什麼時候買、什麼時候等</h2>
+        <p>聯名首發：尺碼最全，但幾乎沒有折扣。季末：常規款折扣多，可是熱門尺碼早就斷了。補貨：通常只補常見尺碼，邊界尺碼（例如 42.5 與 43 之間）不一定會回來。所以如果目標是聯名鞋、尺碼又剛好落在邊界，首發就決定的成本，通常低於等折扣之後再去找尺碼的成本；如果目標是常規款的上衣或褲子，季末再買反而合理。</p>
+        <blockquote><p>選品店賣的不是品牌，而是它幫你篩掉的那一半。尺碼表看得懂，聯名款才買得準。</p></blockquote>
+        <h2>第一次下單的順序</h2>
+        <p>先買一件常規款，確認這家店的尺碼與版型跟你合不合；再買聯名款，因為聯名款的版型通常更特殊；最後才買高單價的外套與鞋。收到貨先別剪吊牌，穿著在家走十分鐘、搭一次你常穿的褲子，確認了再說。這個順序看起來慢，但比買錯之後處理退換快。</p>
+        <p>ITESHOP 這類香港潮流店的價值在選品與聯名，不在折扣。把目錄結構、尺碼表、配送與退換條款這三件事看完，再決定買哪一件；價格、庫存與活動以官網即時標示為準，配送與退換細則以官網公告為準。</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/0638EpPrD_bQNWJBakMslvaAahpdaq4MzNug7ehCYAVKpr5nckp_bmrfbYm3Z7Zdc6_bu4xrgB7B2yucP9uDrBU4aUiHXA3SQCLlWJe_a7wpiw_c_c?url=https%3A%2F%2Fhk.iteshop.com" target="_blank" rel="sponsored nofollow noopener">前往 ITESHOP 選購</a></p>
+        </div>
+        <p>尺碼表與條款會隨季節更新，下單前再確認一次，比事後處理省事。</p>
+        <p style="font-size:13px;color:#888;">ITESHOP 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/0638EpPrD_bQNWJBakMslvaAahpdaq4MzNug7ehCYAVKpr5nckp_bmrfbYm3Z7Zdc6_bu4xrgB7B2yucP9uDrBU4aUiHXA3SQCLlWJe_a7wpiw_c_c?url=https%3A%2F%2Fhk.iteshop.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

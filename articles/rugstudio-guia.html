@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RugStudio: choose the rug by shape, not by photo | FreshFinds</title>
+    <meta name="description" content="How to buy an area rug at RugStudio: shape and size first, what Jaipur Living, Karastan and Magnolia Home actually tell you, and where SAVE20 really applies">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 7 de maio de 2026 | Categoria: Lifestyle</div>
+    <h1>RugStudio: choose the rug by shape, not by photo</h1>
+
+    <div class="article-body">
+        <p>A rug has to agree with the room before it agrees with the sofa. Bought from a photograph, it usually fails on size: the pattern is right, the colour is close, and the rug still looks like a bath mat in the middle of a living room. RugStudio's front page hands you the fix without saying so. It sorts the catalogue by shape, groups the brands by design language, and puts a rug guide next to the shopping links. Read it in that order — shape, then brand, then discount.</p>
+        <h2>Shape first, because the floor decides</h2>
+        <p>The Shop By Shape entry point is the most useful link on the site. A rectangular rug is the default for seating areas and bedrooms, where it should sit under the front legs of the sofa or under the bed frame rather than floating in the open floor. A round rug solves a different problem: a bay window, a reading chair, a small dining table that looks adrift on bare boards. A runner belongs in a hallway or beside a bed, and it has a hard constraint most people ignore — a runner the width of the corridor leaves no floor border, and no floor border makes a narrow hall look narrower.</p>
+        <p>Before you open a product page, tape the outline on the floor. Painter's tape does the same job as newspaper and costs nothing, and it tells you three things a photograph cannot: whether the rug clears the door swing, whether the furniture still fits around it, and whether the size you assumed is one step too small. Most rug mistakes are one size down from the correct answer, because a rug that fills a room photographs badly and lives well.</p>
+        <h2>Three brand groups, three design registers</h2>
+        <p>The page sets out Jaipur Living, Magnolia Home by Joanna Gaines x Loloi and KARASTAN as separate brand groups, and the sensible way to use that split is to treat each as a design register rather than a quality ranking. What actually distinguishes a rug sits in the product detail: material, construction, pile height, pattern repeat. A flat, low-pile weave is easier to live with under a dining table; a denser pile is softer underfoot but traps crumbs and pet hair. None of that is settled by the brand name.</p>
+        <p>Where the groups help is shortlisting. Decorating around an existing sofa, start inside the group whose visual language already matches it, then narrow by size and material. Jumping between groups because one pattern caught your eye is how people end up with three rugs they like individually and none that fits the room.</p>
+        <h2>The fall savings and what SAVE20 does</h2>
+        <p>The Fall Savings section runs alongside a repeating line: save an extra 20% with code SAVE20. Those are two different offers, and the order you apply them matters. A code applied to an already reduced rug is usually the better deal, but only if the item is inside the promotion — a code that fails at checkout has cost you the price you saw while you were deciding. Add the rug you want to the basket, enter the code, and confirm the new total before you go back to browsing. If the code does not apply, the honest comparison is the sale price against the full price.</p>
+        <h2>What to measure, room by room</h2>
+        <table>
+            <thead><tr><th>Room</th><th>Shape</th><th>Measure</th><th>Mistake to avoid</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Living room</td><td>Rectangular</td><td>Sofa edge to the far wall; leg positions</td><td>A rug that stops at the coffee table</td></tr>
+            <tr>
+            <td>Dining room</td><td>Rectangular</td><td>Table plus chair pull-out on all sides</td><td>Chairs slipping off the edge</td></tr>
+            <tr>
+            <td>Bedroom</td><td>Rectangular or runner</td><td>Bed width plus side walkways</td><td>Too narrow to step onto</td></tr>
+            <tr>
+            <td>Hallway</td><td>Runner</td><td>Corridor width minus a floor border</td><td>Wall-to-wall coverage</td></tr>
+            <tr>
+            <td>Reading corner</td><td>Round</td><td>Chair plus footrest diameter</td><td>A circle that crowds the door</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/68dfb9RknOftMehdqqHxV_aK2Rx8cFuOpUqFc9t5e54hAZxO_boKhsZ8Yt4NmDd85_bjVn_ah8fuFDWHwhJVjy_bvVYcZ_a0kL9cPmuwypglcx_aA_c_c?url=https%3A%2F%2Frugstudio.com" target="_blank" rel="sponsored nofollow noopener">Shop Rugstudio</a>.</p>
+        <p>The table is deliberately conservative. Each row asks you to measure something you can walk over with a tape measure in two minutes, and each row names the failure that the measurement prevents. If a size on the site falls between two of your numbers, take the larger one for a living room and the smaller one for a hallway.</p>
+        <h2>The trade program, and who it is for</h2>
+        <p>RugStudio runs a trade program that offers personalized service and exclusive offers to trade professionals. It is worth the application only if rugs are a repeated purchase. A designer specifying several rooms gets a real benefit from a person who can check stock and hold a decision together across a project; a household buying one living-room rug gets little from it. Furnishing a whole flat in one go, though, the trade channel is the shortest route to consistent sizing.</p>
+        <h2>Use the guides before the discount</h2>
+        <p>The Rug Guides section is the part of the site that saves the most money, and the part most shoppers skip. A guide answers what a product page cannot: how a material behaves under a dining chair, how a pattern scales up from a sample size to a room size, and why a pale rug in a bright room reads differently from the same pale rug in a dark one. There is also a test the guides cannot perform for you — put the rug where it will lie, in the real light, and look at it from the doorway rather than from above.</p>
+        <h2>Shipping, and the $50 threshold</h2>
+        <p>Shipping is free on orders over $50, a threshold a single area rug clears comfortably, so delivery cost should not shape your choice. What should is the practical side of a large delivery: a room-size rug arrives rolled and heavy, needs somewhere to be opened, and takes a day or two to lie flat. Check the delivery details before you order a size you cannot carry upstairs alone.</p>
+        <h2>Five ways to get this wrong</h2>
+        <ul>
+            <li>Buying by pattern and choosing the size last.</li>
+            <li>Filling a hallway wall to wall with a runner that has no floor border.</li>
+            <li>Assuming a brand group guarantees a pile height or a material.</li>
+            <li>Building a basket around SAVE20 without checking it applies to the item.</li>
+            <li>Ordering a room-size rug with no plan for getting it inside and flat.</li>
+        </ul>
+        <blockquote><p>The rug that works is the one whose edges you measured before you saw the pattern.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/68dfb9RknOftMehdqqHxV_aK2Rx8cFuOpUqFc9t5e54hAZxO_boKhsZ8Yt4NmDd85_bjVn_ah8fuFDWHwhJVjy_bvVYcZ_a0kL9cPmuwypglcx_aA_c_c?url=https%3A%2F%2Frugstudio.com" target="_blank" rel="sponsored nofollow noopener">Shop rugs at RugStudio</a></p>
+        </div>
+        <p>Start with the tape measure, shortlist by shape, then read the material line on each product page. Prices, the Fall Savings selection and the SAVE20 conditions change through the season, so confirm the final total in the basket before you order.</p>
+        <p style="font-size:13px;color:#888;">Rugstudio 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/68dfb9RknOftMehdqqHxV_aK2Rx8cFuOpUqFc9t5e54hAZxO_boKhsZ8Yt4NmDd85_bjVn_ah8fuFDWHwhJVjy_bvVYcZ_a0kL9cPmuwypglcx_aA_c_c?url=https%3A%2F%2Frugstudio.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

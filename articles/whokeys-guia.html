@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhoKeys: elegir licencia por duración, PC y activación | FreshFinds</title>
+    <meta name="description" content="Perpetua, anual o mensual: cómo leer la duración, el número de PC y la diferencia entre clave CD y cuenta antes de comprar una licencia en WhoKeys.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 10 de marco de 2026 | Categoria: Software</div>
+    <h1>WhoKeys: elegir licencia por duración, PC y activación</h1>
+
+    <div class="article-body">
+        <p>En WhoKeys no se compra un programa: se compra un permiso para usarlo, y los permisos no valen lo mismo. La misma página reúne licencias perpetuas, suscripciones anuales, planes de un mes, claves CD y cuentas ya creadas. Quien compara solo la cifra más baja suele llevarse la licencia equivocada y lo descubre al activarla, cuando ya no hay margen para cambiarla. La decisión correcta empieza por tres preguntas: cuánto dura, en cuántos equipos y de qué forma llega.</p>
+        <h2>El programa no es la licencia</h2>
+        <p>Un mismo software puede aparecer en tres o cuatro formas distintas, y cada una tiene su propia regla. Una clave perpetua desbloquea la versión comprada y se queda contigo; una suscripción anual o mensual alquila el uso durante un periodo; una cuenta ya activa entrega credenciales en lugar de un código. En el catálogo conviven las tres: Ashampoo PDF Pro 5 llega como licencia lifetime, IObit Driver Booster 14 Pro como un año para un PC, y LightPDF AI, GitMind Pro o PicWish Pro como planes de un mes. Antes de comparar precios, decide cuál de esas formas necesitas.</p>
+        <h2>Perpetua, anual o mensual: la primera decisión</h2>
+        <p>La tabla resume las cuatro familias que aparecen en la tienda. La columna importante no es el precio, sino lo que ocurre cuando pasa el tiempo.</p>
+        <table>
+            <thead><tr><th>Tipo de licencia</th><th>Ejemplos del catálogo</th><th>Qué implica</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Perpetua (lifetime)</td><td>Ashampoo PDF Pro 5 Lifetime license; Ashampoo Photo Commander Pro 27</td><td>Se paga una vez y la versión queda tuya; las actualizaciones de versión futuras no suelen estar incluidas</td></tr>
+            <tr>
+            <td>Anual</td><td>IObit Driver Booster 14 Pro 1 year 1 PC; Filmora Individual Basic Annual Plan; MiniTool Partition Wizard Pro Annual Subscription; MeePDF 1 Year Plan; Reccloud AI Basic Annual Plan</td><td>Vale un año y hay que renovar: si no renuevas, el uso se interrumpe o vuelve a la versión básica</td></tr>
+            <tr>
+            <td>Mensual</td><td>LightPDF AI 1 Month; GitMind Pro 1 Month; PicWish Pro 1 Month</td><td>Sirve para un proyecto o un mes de trabajo: cuesta poco al principio y mucho si olvidas la fecha</td></tr>
+            <tr>
+            <td>Multidispositivo</td><td>Macxvideo AI 1 Year 3 Device; WinX DVD Ripper Platinum 1 Year 3 Device; Aiarty Image Matting 1 Year 3 PCs</td><td>El número de equipos forma parte del precio: léelo antes de pagar</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d3ccdgrxHdafgJDrUpwIUlF27y5sm2WgBNAkpvvyvWVU_b9Zri_b7FjC8wnxUNHv4pHzdONrrIKZgIwxCi5wmyma_aDODOmDdFrYkPL8KP5cg_c_c?url=https%3A%2F%2Fes.whokeys.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Whokeys</a>.</p>
+        <h2>Un PC o tres dispositivos: el detalle que más cuesta</h2>
+        <p>El sufijo de la ficha es la parte que menos se lee y la que más se nota después. <strong>1 PC</strong> significa un ordenador: la licencia se ata a esa máquina, y cambiarla o formatearla puede exigir una activación nueva. <strong>3 Device</strong> significa que puedes instalar en tres equipos, sean PC, tablet o móvil según el programa. <strong>Account Global 1 Device</strong>, como en Office 365, indica una cuenta con un solo dispositivo vinculado. Si tienes un portátil, pagar por tres dispositivos es dinero invertido en un permiso que no usarás; si trabajas entre casa y oficina, la cuenta cambia por completo.</p>
+        <h2>Clave CD o cuenta: dos cosas distintas</h2>
+        <p>En el catálogo aparecen MS Office 365 Account Global 1 Device, Office 2024 Professional Plus CD Key Global y Office 2024 Professional Plus LTSC CD Key. Parecen tres nombres del mismo producto y son tres objetos diferentes. La clave CD se introduce en el programa y activa la copia instalada en ese equipo; la cuenta llega con credenciales ya creadas y se usa tal cual, sin convertirla en tu cuenta personal. La sigla LTSC identifica una versión de soporte a largo plazo, pensada para quien no quiere cambios de funciones con el tiempo: es la elección de una oficina con equipos fijos, no la de quien quiere novedades cada año. Elige por lo que vas a hacer con el ordenador, no por el nombre que suene más reciente.</p>
+        <h2>La activación, paso a paso</h2>
+        <p>La activación es el momento en que la licencia se convierte en un programa que funciona, y conviene llegar preparado. Estos son los pasos que evitan la mayoría de los problemas:</p>
+        <ul>
+            <li>Comprueba si la entrega llega por correo o desde el área de cuenta del sitio.</li>
+            <li>Revisa idioma y región: Global no siempre significa interfaz en español.</li>
+            <li>Activa pronto: una clave guardada durante meses es más difícil de reclamar si falla.</li>
+            <li>Guarda la confirmación del pedido y el mensaje con el código, con fecha y hora.</li>
+            <li>Desinstala la versión de prueba antes de activar, para evitar conflictos.</li>
+            <li>Lee si el soporte está incluido y durante cuánto tiempo.</li>
+        </ul>
+        <h2>La ficha del producto, línea por línea</h2>
+        <p>La ficha está escrita de forma compacta y hay que leerla como un contrato, no como una descripción. Busca cuatro datos: la duración (lifetime, 1 year, 1 month), el número de dispositivos o PC, la forma de entrega (clave o cuenta) y la compatibilidad con el sistema operativo. Si falta uno de esos cuatro, el riesgo es tuyo: un plan anual sin fecha de caducidad escrita, o una cuenta sin indicación del número de dispositivos, son detalles que parecen secundarios y se vuelven centrales en la renovación. Ante la duda, mejor una licencia más pequeña pero clara que un paquete grande y ambiguo.</p>
+        <h2>Los errores que cuestan más que la licencia</h2>
+        <p>El primero es comprar la licencia más barata sin leer la duración: un plan mensual para un programa que usas a diario cuesta, en un año, más que una licencia perpetua. El segundo es comprar una perpetua para un software que vas a abandonar en seis meses: ahí el ahorro no existe. El tercero es olvidar la renovación, porque la suscripción caduca en silencio y el programa deja de funcionar en el peor momento. El cuarto es comprar una cuenta para un ordenador compartido en casa o en la oficina: las credenciales son una sola y los dispositivos no. En la página aparecen ofertas por unos 10 dólares: a ese precio suele comprarse un plan breve, no una licencia definitiva, y está bien si es lo que buscabas.</p>
+        <blockquote><p>Una licencia no es el programa: es el permiso para usarlo, y las condiciones importan más que el precio.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/d3ccdgrxHdafgJDrUpwIUlF27y5sm2WgBNAkpvvyvWVU_b9Zri_b7FjC8wnxUNHv4pHzdONrrIKZgIwxCi5wmyma_aDODOmDdFrYkPL8KP5cg_c_c?url=https%3A%2F%2Fes.whokeys.com%2F" target="_blank" rel="sponsored nofollow noopener">Ir a la tienda WhoKeys</a></p>
+        </div>
+        <p>Decide primero la forma —perpetua, anual o mensual—, después el número de dispositivos, luego si va ligada a una cuenta o a una máquina, y solo al final mira el precio. Una licencia de 1 PC instalada en dos ordenadores no es una ganga: es un problema que aparece en la primera actualización. Los precios y las condiciones cambian, así que revisa la ficha del producto antes de completar el pedido.</p>
+        <p style="font-size:13px;color:#888;">Whokeys 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d3ccdgrxHdafgJDrUpwIUlF27y5sm2WgBNAkpvvyvWVU_b9Zri_b7FjC8wnxUNHv4pHzdONrrIKZgIwxCi5wmyma_aDODOmDdFrYkPL8KP5cg_c_c?url=https%3A%2F%2Fes.whokeys.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

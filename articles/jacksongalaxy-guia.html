@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson Galaxy: Buy by Behaviour, Not by Bottle | FreshFinds</title>
+    <meta name="description" content="Three $29.95 solutions, one $16.99 wand toy and a $65 free-shipping line: how to buy from Jackson Galaxy in the order a cat household needs it.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 20 de julho de 2026 | Categoria: Lifestyle</div>
+    <h1>Jackson Galaxy: Buy by Behaviour, Not by Bottle</h1>
+
+    <div class="article-body">
+        <p>Three bottles on the Jackson Galaxy homepage share the same $29.95 price and none of them share a job. Bully Solution, Peacemaker and Stress Stopper are named for three different household failures — one cat terrorising another, two cats who cannot settle, and a cat who cannot settle at all — and the names are the only buying guidance the page gives you. Sort by which of those three describes your flat, and the range collapses to a single decision.</p>
+        <h2>Name the Behaviour Before You Open the Cart</h2>
+        <p>The useful question is not what a cat needs but what is failing. If one cat guards the litter tray and the others creep past it, that is bullying. If two cats share a room without fighting and still cannot relax, that is the peacemaking problem. If a single cat is hiding from a change — a move, a visitor, a new baby — the stress question is the one to answer first. Write the sentence down before you browse, because the page is organised by product and the problem is the only thing that will keep you honest.</p>
+        <h2>The Four Purchases, in Price Order</h2>
+        <table>
+            <thead><tr><th>Item</th><th>Price</th><th>What problem it addresses</th><th>Buy it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Gotcha! Cat Wand Toy</td><td>$16.99</td><td>Boredom and no outlet for hunting behaviour</td><td>First, and before any bottle</td></tr>
+            <tr>
+            <td>Stress Stopper</td><td>$29.95</td><td>A cat that cannot settle after a change</td><td>When the trigger is identifiable</td></tr>
+            <tr>
+            <td>Peacemaker</td><td>$29.95</td><td>Two cats who live together without relaxing</td><td>When the tension is between cats</td></tr>
+            <tr>
+            <td>Bully Solution</td><td>$29.95</td><td>One cat intimidating the others</td><td>When there is a clear aggressor</td></tr>
+            <tr>
+            <td>Convertible Clamshell Cat Bed</td><td>Not shown beside the name</td><td>No safe high-up resting place</td><td>Once the behaviour plan exists</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/79b4lbq9tFP8khxM4m0LXb8J8FouIVbfhyRoTOgyglXDzSuD6jKnsEqamn3YgF2_bx2jut5XZmWvuXYvgFgNcHSNdqQ7aUEySEQEiKEvpbA_c_c?url=https%3A%2F%2Fshop.jacksongalaxy.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jacksongalaxy</a>.</p>
+        <h2>Why the $16.99 Toy Comes First</h2>
+        <p>Behaviour work almost always starts with play, and the wand toy is the cheapest item on the page as well as the one with no downside: a tired cat is a calmer cat, and fifteen minutes of hunting play costs nothing to try. Buying a $29.95 solution for a cat that is simply bored is the most common wasted order here. Buy the wand, run the play session for a week, and only then decide whether the remaining problem is stress, tension or bullying.</p>
+        <h2>The $65 Shipping Line and the $5 Code</h2>
+        <p>Free shipping starts at $65, and the page is honest enough to tell you how far away you are. One $29.95 bottle leaves you $35 short; two bottles land at $59.90 and still miss the line by a few pounds of arithmetic. That gap is why the site nudges you toward bundles — and why the $5 off first order code is worth more than the difference in most combinations. Either add the toy you were going to buy anyway, or accept that a single bottle arrives with postage.</p>
+        <h2>What the Sets and the Bed Are For</h2>
+        <p>The Ultimate Peacemaker Set and the Convertible Clamshell Cat Bed are the two items aimed at the household rather than the cat, and they belong in a second order. The set bundles the peacemaking idea into one purchase, which is sensible once you already know that the problem is between cats. The clamshell bed answers a different question — vertical space and a place to retreat — and it is worth more than any bottle in a house where every cat is competing for the same windowsill.</p>
+        <h2>Multi-Cat Households Need Two Things</h2>
+        <p>Every product on this page assumes the environment is not the problem. In a two-cat flat that is often the wrong assumption: one litter tray per cat plus one, a second high resting place and separate feeding stations will do more than a bottle, and none of them are sold here. Buy the behaviour product, but buy the extra tray first. A solution that arrives into a resource shortage reads as a failure and gets returned.</p>
+        <h2>What to Skip on a First Order</h2>
+        <p>Skip any order that contains two of the three $29.95 bottles. They address different problems and stacking them means you have not identified the problem yet. Skip the bed if the cat already has a high place it uses. And skip the bundle until a single product has produced a change you can describe, because a bundle bought first tells you nothing about which part worked — which is the only information worth paying for.</p>
+        <h2>How Long Before You Judge a $29.95 Bottle</h2>
+        <p>Give it two weeks and keep a note. The framing on this site is behavioural — nurture their needs, expand their world — rather than chemical, so the change worth looking for is a change in the cat's routine: a tray used without hesitation, a windowsill reclaimed, a corridor walked instead of skirted. If nothing in the routine moves in a fortnight, the bottle is not the answer, and the next purchase should be a second high place or an hour with a behaviourist, not another bottle.</p>
+        <h2>Where to Start</h2>
+        <ul>
+            <li>Write one sentence describing the behaviour, and name which cat is doing it.</li>
+            <li>Buy the $16.99 wand toy and use it daily for a week before anything else.</li>
+            <li>Add one $29.95 bottle that matches the sentence you wrote, not two.</li>
+            <li>Cross the $65 line with the toy or a second bottle only if both were already on the list.</li>
+        </ul>
+        <blockquote><p>A behaviour product is a hypothesis. Buy one at a time so you find out whether it was right.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Play first, then one bottle matched to one named problem, then the household purchases — the bed, the second tray, the set. The three $29.95 products are cheap enough that buying all of them feels harmless, and that is exactly why it teaches you nothing. Do it in that order and each step tells you whether the next one is worth buying at all.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/79b4lbq9tFP8khxM4m0LXb8J8FouIVbfhyRoTOgyglXDzSuD6jKnsEqamn3YgF2_bx2jut5XZmWvuXYvgFgNcHSNdqQ7aUEySEQEiKEvpbA_c_c?url=https%3A%2F%2Fshop.jacksongalaxy.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Jackson Galaxy</a></p>
+        </div>
+        <p>Prices and product names above were taken from the store at the time of writing; bundles and shipping thresholds change, so confirm the current listing before ordering.</p>
+        <p style="font-size:13px;color:#888;">Jacksongalaxy 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/79b4lbq9tFP8khxM4m0LXb8J8FouIVbfhyRoTOgyglXDzSuD6jKnsEqamn3YgF2_bx2jut5XZmWvuXYvgFgNcHSNdqQ7aUEySEQEiKEvpbA_c_c?url=https%3A%2F%2Fshop.jacksongalaxy.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

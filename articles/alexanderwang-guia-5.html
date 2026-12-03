@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang : acheter la pièce qui en remplace deux | FreshFinds</title>
+    <meta name="description" content="Blazer court, robe-blazer, jean à boucles cristal : comment trier le catalogue Alexander Wang selon ce que chaque pièce remplace, et dans quel ordre acheter.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 28 de outubro de 2026 | Categoria: Lifestyle</div>
+    <h1>Alexander Wang : acheter la pièce qui en remplace deux</h1>
+
+    <div class="article-body">
+        <p>Dans cette boutique, la question utile n'est pas « quelle pièce ajouter » mais « quelle pièce en remplace deux ». Un blazer coupé court à <strong>$1,295</strong> fait le travail d'une veste de jour et d'une pièce de soirée ; une robe-blazer à <strong>$1,195</strong> supprime la question du haut. À l'inverse, le jean à <strong>$595</strong> et le molleton en denim à <strong>$695</strong> ne remplacent rien : ils prolongent la durée de vie de ce que vous possédez déjà. Trier le catalogue selon ce critère donne un ordre d'achat assez différent de celui que propose la page d'accueil, et surtout un ordre qui résiste au changement de saison.</p>
+        <h2>Les pièces qui remplacent vraiment un achat</h2>
+        <p>Le vestiaire tailleur est la seule partie du catalogue qui remplace réellement quelque chose. Le <strong>blazer court à boucles cristal</strong> se porte avec le <strong>pantalon tailleur à boucles cristal</strong> pour un ensemble de travail, ou seul sur une robe nuisette le soir : deux usages, un achat, et une coupe qui finit au-dessus de la hanche, ce qui remonte la taille visuelle et rend un pantalon large intentionnel plutôt qu'accidentel. La <strong>robe-blazer en tweed</strong> à <strong>$1,195</strong> joue la même carte avec une seule pièce — pas de haut à choisir, pas de superposition à réussir — et c'est la version la plus économe en décisions du matin.</p>
+        <p>Les deux bas complètent cette logique à moindre prix. La <strong>mini-jupe-short à boucles cristal</strong> à <strong>$795</strong> et la <strong>jupe-short à rayures</strong> à <strong>$525</strong> reprennent le même traitement de taille en version chaude : moins de tissu, donc un prix plus bas, mais la même proportion. Si vous hésitez sur la coupe, la jupe-short à <strong>$525</strong> répond à la question pour un tiers du prix du blazer, et elle se porte avec les mêmes hauts.</p>
+        <h2>Ce que chaque pièce remplace</h2>
+        <table>
+            <thead><tr><th>Pièce</th><th>Ce qu'elle remplace</th><th>Prix</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Blazer court à boucles cristal</td><td>Veste de jour + pièce de soirée</td><td>$1,295</td></tr>
+            <tr>
+            <td>Pantalon tailleur à boucles cristal</td><td>Pantalon de costume + pantalon habillé</td><td>$1,195</td></tr>
+            <tr>
+            <td>Robe-blazer en tweed</td><td>Veste + haut + jupe</td><td>$1,195</td></tr>
+            <tr>
+            <td>Mini-jupe-short à boucles cristal</td><td>Jupe + short</td><td>$795</td></tr>
+            <tr>
+            <td>Robe midi drapée asymétrique</td><td>Robe de soirée + châle</td><td>$695</td></tr>
+            <tr>
+            <td>Robe polo à jupe thermocollée</td><td>Robe + veste légère</td><td>$795</td></tr>
+            <tr>
+            <td>Jean relax à boucles cristal</td><td>Jean brut + pantalon décontracté</td><td>$595</td></tr>
+            <tr>
+            <td>Molleton oversize en denim brossé</td><td>Sweat + veste légère</td><td>$695</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9fc8OLqgxX16hiZqV_akn_bcOCTXJOyvTI6EDc7eQxxb93Fxgixrf5tWZvEQj04tp6TFbxeDE_aKnAHp2KNrFAyTren3N4saS0EtGG07J5Yew_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Ffr-fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <h2>Le jean et le molleton travaillent dans l'autre sens</h2>
+        <p>Les deux pièces les plus simples du catalogue ne remplacent rien, et c'est précisément leur rôle. Le <strong>jean relax à boucles cristal</strong> et le <strong>molleton oversize en denim brossé</strong> à <strong>$695</strong> portent le détail cristal dans la moitié décontractée du vestiaire, ce qui permet de sortir les pièces tailleur un mardi ordinaire au lieu de les réserver aux grands jours. Le jean est coupé pour passer sous le blazer court ; le molleton est volontairement oversize, ce qui transforme une silhouette large en décision plutôt qu'en erreur d'achat.</p>
+        <p>Ensemble, ces deux pièces coûtent à peu près le prix de la robe-blazer, et elles se portent plusieurs fois par semaine plutôt que quelques fois par saison. C'est la comparaison à faire avant de s'engager sur une pièce unique : non pas « quelle est la plus belle », mais « laquelle apparaît le plus souvent dans mes combinaisons ». Le <strong>cardigan col V en chenille texturée</strong> à <strong>$695</strong> appartient à la même famille — un layer qui rend le reste portable — et c'est souvent lui qui manque quand on possède déjà une belle veste.</p>
+        <h2>Le soir : drapé ou déjà stylisé</h2>
+        <p>Après le travail, la boutique propose deux réponses qui ne s'adressent pas au même tempérament. La <strong>robe midi drapée asymétrique</strong> à <strong>$695</strong> est la réponse souple : ourlet irrégulier, mouvement, aucune structure à entretenir. La <strong>robe-blazer en tweed</strong> est la réponse tailleur : une seule pièce, fermée comme une veste, aucun doute sur le haut. Et la <strong>robe bustier à foulard pré-stylisé</strong> à <strong>$850</strong> occupe la troisième position — le stylisme est déjà fait, il ne reste que les chaussures, ce qui est soit la chose la plus efficace du magasin, soit la moins personnelle, selon la façon dont vous vous habillez.</p>
+        <p>Le test est le même dans les trois cas : combien de paires de chaussures fonctionnent avec la pièce. Une robe qui ne marche qu'avec un seul escarpin n'est pas une pièce de soirée, c'est un costume. Une robe qui accepte des bottes, des sandales plates et un escarpin est un achat qui sert trois fois plus, et c'est exactement pour cela que la robe drapée à <strong>$695</strong> est la meilleure entrée dans le soir de cette boutique.</p>
+        <h2>Quatre vérifications avant de commander</h2>
+        <ul>
+            <li>Réglez le sélecteur de pays et de langue avant de regarder les prix : la devise, les conditions de livraison et le stock affiché en dépendent.</li>
+            <li>Achetez d'abord la pièce qui apparaît dans le plus de combinaisons — ici le jean à $595 ou la veste courte — pas celle qui se photographie le mieux.</li>
+            <li>Pour les pièces tailleur, vérifiez la longueur au-dessus de la hanche : c'est elle qui produit l'effet de taille remontée, pas la couleur.</li>
+            <li>Si le budget est fixé, partez des pièces que vous avez vues et descendez, au lieu de partir du prix le plus bas et de remonter.</li>
+        </ul>
+        <h2>Le prix plancher et la question de la région</h2>
+        <p>La page affiche des prix de <strong>$175</strong> à <strong>$1,295</strong> : l'entrée de gamme existe, mais elle n'est pas la partie du catalogue autour de laquelle le style est construit. C'est une information utile pour tester plutôt que pour équiper — une première pièce à <strong>$175</strong> permet de savoir si la coupe vous va avant d'engager <strong>$1,295</strong>. La boutique mentionne par ailleurs la livraison standard offerte sur les commandes américaines : si vous commandez depuis la France, réglez d'abord le sélecteur de pays et vérifiez les conditions qui s'appliquent réellement à votre adresse, plutôt que de supposer que la ligne américaine vous concerne.</p>
+        <blockquote><p>Une pièce qui en remplace deux coûte cher une fois ; une pièce qui n'en remplace aucune coûte cher à chaque fois qu'on veut la porter.</p></blockquote>
+        <h2>En résumé</h2>
+        <p>Commencez par le bas et la couche — le jean à <strong>$595</strong>, le molleton à <strong>$695</strong>, le cardigan à <strong>$695</strong> — puis montez vers les pièces tailleur, et gardez le soir pour la fin, quand vous savez déjà avec quoi la robe va vivre. Le détail cristal relie les trois étages : c'est lui qui permet d'acheter une pièce par saison sans que le vestiaire cesse de se répondre, et c'est la raison pour laquelle le premier achat compte plus que le troisième.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/9fc8OLqgxX16hiZqV_akn_bcOCTXJOyvTI6EDc7eQxxb93Fxgixrf5tWZvEQj04tp6TFbxeDE_aKnAHp2KNrFAyTren3N4saS0EtGG07J5Yew_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Ffr-fr%2F" target="_blank" rel="sponsored nofollow noopener">Voir la boutique Alexander Wang</a></p>
+        </div>
+        <p>Les noms de pièces et les prix proviennent de alexanderwang.com, ainsi que les sélecteurs de pays et de langue et la mention de livraison offerte sur les commandes américaines. Les prix régionaux et le stock changent : vérifiez la fiche en cours avant de commander.</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9fc8OLqgxX16hiZqV_akn_bcOCTXJOyvTI6EDc7eQxxb93Fxgixrf5tWZvEQj04tp6TFbxeDE_aKnAHp2KNrFAyTren3N4saS0EtGG07J5Yew_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Ffr-fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

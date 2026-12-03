@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floral Street: the maths behind $26.25 a bottle | FreshFinds</title>
+    <meta name="description" content="Floral Street lists eleven eau de parfums at $26.25 against a $35 reference, with free delivery over $60. How the 25% changes what you should order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 19 de agosto de 2026 | Categoria: Lifestyle</div>
+    <h1>Floral Street: the maths behind $26.25 a bottle</h1>
+
+    <div class="article-body">
+        <p>Eleven eau de parfums, one price: $26.25. That uniformity is the first thing worth understanding about Floral Street’s sale, because a shelf where everything costs the same is not a shelf where everything is worth the same. The second thing is arithmetic. The page shows $26.25 against a $35.00 reference, a perfume mist at $21.00 against $28.00, and another at $27.00 against $36.00 — and each of those pairs sits exactly 25% apart, which is the same 25% the site advertises sitewide. The prices you are looking at are the discounted ones, not the list prices, and that single fact changes how the delivery threshold should be read.</p>
+        <h2>What the numbers reveal before you smell anything</h2>
+        <p>A 25% reduction is easy to accept as good news and harder to use well. On a $35 bottle it takes $8.75 off, which is a real saving but not a reason to buy a fragrance you have not chosen. What it does change is the shape of a sensible order, because the discount is uniform: there is no cheaper bottle to retreat to if the one you want is out of stock, and no premium bottle that justifies breaking the budget. Every eau de parfum on the page costs the same $26.25, so the decision is entirely about which one, and the price gives you no help making it. That is unusual, and it is worth noticing rather than resenting.</p>
+        <h2>The $60 delivery line moves when the discount lands</h2>
+        <p>Free delivery applies over $60. At the reference price of $35, two bottles would clear that line at $70. At the sale price of $26.25, two bottles come to $52.50 — under the threshold — so the discount has quietly pushed the free-delivery point from two bottles to three. Three eau de parfums at $26.25 come to $78.75 and qualify; a bottle plus the $21 mist comes to $47.25 and does not; the $52 candle plus the $21 mist comes to $73 and does. If you are ordering two things and the basket sits just under $60, the delivery charge can erase most of the 25%, which makes the third item a cheaper decision than it looks.</p>
+        <table>
+            <thead><tr><th>Basket</th><th>At listed prices</th><th>Over $60?</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>One eau de parfum</td><td>$26.25</td><td>No</td></tr>
+            <tr>
+            <td>Two eau de parfums</td><td>$52.50</td><td>No</td></tr>
+            <tr>
+            <td>Three eau de parfums</td><td>$78.75</td><td>Yes</td></tr>
+            <tr>
+            <td>Eau de parfum + perfume mist</td><td>$47.25</td><td>No</td></tr>
+            <tr>
+            <td>Lady Emma candle + perfume mist</td><td>$73.00</td><td>Yes</td></tr>
+            <tr>
+            <td>Lady Emma candle + eau de parfum</td><td>$78.25</td><td>Yes</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/252caO5WHjAn8kuXxXtp29uppovF7dQ1Od_aM3YVusKl3lHW_a9_bulo6cBldDaoTo0ciPoj6qJq7lqiGDPFzyIoXmxmsKNhOW9vWfmYq14sw_c_c?url=https%3A%2F%2Ffloralstreet.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Floralstreet</a>.</p>
+        <h2>Choosing among eleven bottles you cannot smell</h2>
+        <p>The range is named with unusual literalness, and that is the most useful tool on the page. Wonderland Peony, Wild Vanilla Orchid, Electric Rhubarb, Black Lotus, Ylang Ylang Espresso, Sweet Almond Blossom, Chypre Sublime, Sunflower Pop, Arizona Bloom, Iris Goddess and Enchanted Masquerade for Bridgerton each announce their territory in the name — a flower, a note, a mood, or in one case a collaboration. None of that is a substitute for smelling the thing, but it is enough to eliminate half the range honestly: if you dislike sweet, the vanilla and almond names are telling you something, and if you dislike green sharpness, the rhubarb is too. Elimination is the only reliable method available at a distance.</p>
+        <h2>The mist is a different product, not a bargain</h2>
+        <p>At $21.00 the Wonderland Peony Perfume Mist is the cheapest way into the range, and the $5.25 gap to a $26.25 eau de parfum is small enough to make people assume they are buying the same thing for less. The names say otherwise: one is a perfume mist, the other an eau de parfum, which are different formats with different jobs. The mist is the one to take if you want something to spray over a jumper or through hair during the day; the eau de parfum is the one to take if you want a scent to last an evening.</p>
+        <h2>The candle is the reset button</h2>
+        <p>One item on the page breaks the pattern: the Lady Emma Candle at $52.00. In a range where everything else costs $21 or $26.25, a $52 object is either the centrepiece of a gift or the thing you buy when you have already chosen your perfume and want the same atmosphere in a room. It is also the most efficient way over the $60 line in a two-item basket, because a candle plus a mist reaches $73 while two perfumes do not reach $60.</p>
+        <h2>Gifting with the discovery sets</h2>
+        <p>The page carries headings for Discovery Sets and “Find the perfect gift”, which is the structural answer to the eleven-bottle problem: a set lets someone else do the choosing across several scents instead of committing to one. For a gift, that is a better shape than a full bottle, because the risk sits with the recipient’s taste rather than yours. What a set does not do is clear the delivery threshold on its own unless its price is over $60, so a set plus a mist is worth pricing before checkout rather than after.</p>
+        <ul>
+            <li>Check whether a price is the sale figure or the reference: the 25% is already in the listed figure.</li>
+            <li>Count to three before ordering two perfumes — the discount moved the free-delivery point.</li>
+            <li>Use the names to eliminate, not to select; you cannot smell a page.</li>
+            <li>Treat the mist as its own product, not as a small bottle of the parfum.</li>
+            <li>Use the candle to clear $60 when you only want two items.</li>
+            <li>For a gift, prefer a discovery set to a single bottle you have not smelled.</li>
+        </ul>
+        <blockquote><p>When eleven bottles cost the same, the price stops being a filter and the name has to do the work.</p></blockquote>
+        <h2>What to confirm before checkout</h2>
+        <p>Three details decide whether the order makes sense. The size of each bottle, since a $26.25 eau de parfum is excellent value at 50ml and ordinary at 10ml, and the listing is where that is stated. The bottle you are actually choosing, because several of the eleven share a price and a similar name pattern, which is how people end up with two of the same family. And whether the 25% is already applied or taken at checkout with a code — the arithmetic says applied, but the basket is where you will see it, and it is worth one glance before paying.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/252caO5WHjAn8kuXxXtp29uppovF7dQ1Od_aM3YVusKl3lHW_a9_bulo6cBldDaoTo0ciPoj6qJq7lqiGDPFzyIoXmxmsKNhOW9vWfmYq14sw_c_c?url=https%3A%2F%2Ffloralstreet.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Floral Street</a></p>
+        </div>
+        <p>The workable order: pick one eau de parfum by elimination from the names, add a second or a candle only if the basket needs to clear $60, and keep the mist for what a mist is for. The 25% is already in the figures — the only decision left is which of the eleven suits you.</p>
+        <p style="font-size:13px;color:#888;">Floralstreet 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/252caO5WHjAn8kuXxXtp29uppovF7dQ1Od_aM3YVusKl3lHW_a9_bulo6cBldDaoTo0ciPoj6qJq7lqiGDPFzyIoXmxmsKNhOW9vWfmYq14sw_c_c?url=https%3A%2F%2Ffloralstreet.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klook Food Bookings: Read the Meal Voucher Before You Pay | FreshFinds</title>
+    <meta name="description" content="A food voucher is not a restaurant booking. How to tell a set menu from a credit, check seating windows and avoid paying for courses the kitchen will not serve.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 7 de maio de 2026 | Categoria: Travel</div>
+    <h1>Klook Food Bookings: Read the Meal Voucher Before You Pay</h1>
+
+    <div class="article-body">
+        <p>Of everything sold on a travel platform, food is the purchase where the photograph is least useful. A plated dish says nothing about whether you have bought a set menu for two, a credit to spend freely across the kitchen, or a seat at a counter with a fixed sequence of courses. Klook's home page opens on "Your world of joy" and branches into "Things to do", "Nearby Hotels & Places to Stay" and "Explore more on Klook"; food experiences are scattered across those branches, and the voucher you walk away with decides what you can actually order when you sit down.</p>
+        <h2>A set menu and a credit are two different products</h2>
+        <p>A set menu is a fixed list: these courses, this size, this order, no substitutions worth arguing about at the table. A credit is money against the bill, and what it buys depends entirely on the menu standing in front of you that evening. Both are sold as "dining experiences" with similar photography, and they behave nothing alike. If you are a picky eater, the set menu is the riskier buy. If you want a long, slow table with wine and dessert, the credit is the better one. Read which of the two the listing is selling before anything else.</p>
+        <p>The wording usually gives it away. A set menu names the courses, or at least how many and the headline ingredient. A credit states an amount and what it can be spent on, and says whether drinks, service or a supplement come out of it. Where a listing says "value" without saying "what", assume the credit is narrower than it looks.</p>
+        <h2>Time matters more in food than in any other booking</h2>
+        <p>A museum ticket for the wrong time slot is irritating. A restaurant voucher for the wrong time slot is a wasted evening, because kitchens do not hold a table while you sort out the booking. Look for the seating window rather than a single clock time: many venues sell a two-hour sitting, and the last order may fall well before the end of it. Lunch and dinner are frequently different products with different prices, and a voucher bought for lunch may simply not be accepted after six in the evening. Check whether the date is fixed or can be moved, and whether the voucher is valid on the days the kitchen is closed.</p>
+        <h2>What to confirm on a food listing</h2>
+        <table>
+            <thead><tr><th>Product</th><th>Check in listing</th><th>Check at venue</th><th>Typical failure</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Set menu</td><td>Courses, drinks</td><td>Sitting, last order</td><td>Shortened menu</td></tr>
+            <tr>
+            <td>Spending credit</td><td>Amount, exclusions</td><td>Service and tax</td><td>Credit shrinks</td></tr>
+            <tr>
+            <td>Tasting menu</td><td>Seats, dietary lead</td><td>Arrival, duration</td><td>Late arrival</td></tr>
+            <tr>
+            <td>Cooking class</td><td>Meeting point, language</td><td>Start point</td><td>Wrong entrance</td></tr>
+            <tr>
+            <td>Food tour</td><td>Stops, portions</td><td>Route, end point</td><td>Samples, not a meal</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/b8cbT1zSG1t1bjpSPYNxNriKXN7r6BqJs0EdWliNXJpcn6N2pZrd_acWbiS_bmDyMI2K34aBGejqQiPvWF_axarUbqlCR9qiR_ahkmxef2m8ZQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>Drinks, service and the parts a voucher leaves out</h2>
+        <p>Most disappointment at the table comes from the line the voucher does not cover. Service charge, a cover charge, sparkling water, a glass of wine with the set menu, a coffee that is not in the course list. None of that is hidden, exactly, but it lives in a paragraph people skim. Read the exclusion list before you book and decide whether you are comfortable paying the rest at the table. A voucher that covers the food but not the service is fine if you expect it. It is a nasty surprise if you do not.</p>
+        <h2>Two people, four people, eight: group size changes the maths</h2>
+        <p>Food vouchers are usually priced and portioned per person, but restaurants seat groups under different rules. A set menu may need the whole table to take it, or may only be available for parties of two or more. A credit may be limited to one voucher per table. If you are booking for four, check whether you need four vouchers or one booking for four, because the two are not interchangeable and the venue will not always fix it on the night. Larger groups also get the tighter sitting, and the tighter sitting is where a slow kitchen turns into a rushed meal.</p>
+        <h2>Say the allergy when you book, not when you sit</h2>
+        <p>A dietary requirement is a kitchen decision, and kitchens decide in advance. A vegetarian substitution is usually easy; a serious allergy, a coeliac requirement or a no-shellfish rule needs to reach the venue before the day, so the menu can be adjusted. Look for a notes field on the booking and use it, then read the confirmation to see whether the note survived. If a listing offers no way to state a requirement, that silence is information: the experience is built around a fixed menu and you should pick another.</p>
+        <h2>"At least 10% off" and a $5 listing are not your bill</h2>
+        <p>Discount banners on the site, including one reading "At least 10% off", are marketing for the catalogue rather than a promise about your table. Small figures appear in listings too, a $5 entry among them, and they almost always refer to an add-on, a child portion or one element of a larger product. The figure that counts is the one attached to the option you select, for the date and the number of diners you select. Compare option against option, and compare the same meal booked direct.</p>
+        <h2>A short check before you pay for a table</h2>
+        <ul>
+            <li>Whether the product is a set menu or a spending credit, in plain words.</li>
+            <li>The seating window, the last order, and whether lunch and dinner are separate products.</li>
+            <li>What the price excludes: service, water, drinks, supplements.</li>
+            <li>How many vouchers the table needs, and whether one voucher per table is the rule.</li>
+            <li>A notes field for allergies, and proof that the note reached the venue.</li>
+            <li>The cancellation cut-off and whether the date can be moved.</li>
+            <li>The total at checkout, not the discount banner or a headline figure.</li>
+        </ul>
+        <h2>Where food fits in a day of bookings</h2>
+        <p>"Things to do" sets the day's shape, and a meal is the anchor in the middle of it. Book the table first when the restaurant is the reason for the trip, then build the afternoon around the sitting. "Explore more on Klook" is useful for browsing what a city offers beyond the obvious, but browsing is not booking: each idea still has to pass the four questions — what is included, when, where, and what the voucher looks like.</p>
+        <blockquote><p>The menu is the promise. The voucher is what the kitchen will actually serve you.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/b8cbT1zSG1t1bjpSPYNxNriKXN7r6BqJs0EdWliNXJpcn6N2pZrd_acWbiS_bmDyMI2K34aBGejqQiPvWF_axarUbqlCR9qiR_ahkmxef2m8ZQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Find food experiences on Klook</a></p>
+        </div>
+        <p>Prices and available sittings change by date and by venue, so the listing is the only place where the current figure applies. <strong>Confirm what the voucher covers, confirm the sitting, and the meal takes care of itself.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/b8cbT1zSG1t1bjpSPYNxNriKXN7r6BqJs0EdWliNXJpcn6N2pZrd_acWbiS_bmDyMI2K34aBGejqQiPvWF_axarUbqlCR9qiR_ahkmxef2m8ZQ_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

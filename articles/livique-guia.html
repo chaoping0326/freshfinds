@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Livique: Möbel kaufen, bevor die Aktion endet | FreshFinds</title>
+    <meta name="description" content="30 Prozent auf alles, bis zu 70 Prozent im Flyer, Lieferzeiten von 1 bis 4 Wochen. Wie Sie bei Livique Mass nehmen, richtig bestellen und Fehlkäufe vermeiden.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 20 de junho de 2026 | Categoria: Lifestyle</div>
+    <h1>Livique: Möbel kaufen, bevor die Aktion endet</h1>
+
+    <div class="article-body">
+        <p>Bei Livique entscheidet nicht der Rabatt über den Erfolg einer Bestellung, sondern die Lieferzeit. Auf derselben Seite stehen Artikel, die in ein bis zwei Werktagen beim Kunden sind, und andere, für die vier Wochen angegeben werden. Wer das vor dem Klick auf den Warenkorb prüft, plant anders, bestellt anders und ärgert sich seltener. Der Rest ist Massarbeit mit dem Zollstock.</p>
+        <h2>Die Aktion richtig lesen</h2>
+        <p>Während der Black Friday Weeks wirbt der Shop mit <strong>30 Prozent auf alles</strong> und zusätzlich mit <strong>bis zu 70 Prozent auf über 1000 Artikel</strong> aus dem Flyer. Das sind zwei verschiedene Versprechen. Die 30 Prozent gelten breit, die 70 Prozent gelten für eine begrenzte Auswahl, die im gedruckten Flyer steht. Wer nur die Prozentzahl liest, sucht später nach einem Sofa, das nie im Angebot war. Wer den Flyer aufschlägt, findet die Ausreisser, und genau dort liegen die Preise, die den Unterschied machen.</p>
+        <h2>Was die Preise im Vergleich sagen</h2>
+        <table>
+            <thead><tr><th>Artikel</th><th>Masse</th><th>Preis</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Sessel Eden, Stoff orange</td><td>B 53 × T 58 × H 92 cm</td><td>CHF 49.95 statt 169.95</td></tr>
+            <tr>
+            <td>Bett Josh, Fichte schwarz</td><td>140 × 200 cm</td><td>CHF 249.95 statt 649.-</td></tr>
+            <tr>
+            <td>Kleiderschrank Jutzler, 4 Türen</td><td>H 220 × B 202.5 × T 58.5 cm</td><td>CHF 599.- statt 999.-</td></tr>
+            <tr>
+            <td>Sofa Melon, Stoff Sand</td><td>B 312 × T 154 cm</td><td>CHF 1'199.- statt 1'999.-</td></tr>
+            <tr>
+            <td>Esstisch Nussbaum, Massivholz</td><td>B 200 × T 90 cm</td><td>CHF 999.- statt 1'799.-</td></tr>
+            <tr>
+            <td>Matratze Prestige Diamond Platinum</td><td>90 × 200 cm, Härtegrad H3</td><td>CHF 999.- statt 1'699.-</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9986zVpc8kk_bGpXnpO0lYZI1RySW8FoYbVlos5LuCsdK_b9fLnK5MxNViD444N_a22h5ENJwAUCYMGWwCeNYNBuj2tz8kBIAxWsX_ata_amS8Q_c_c?url=https%3A%2F%2Fwww.livique.ch" target="_blank" rel="sponsored nofollow noopener">Shop Livique</a>.</p>
+        <h2>Erst messen, dann bestellen</h2>
+        <p>Jede Produktseite nennt die Masse in der Reihenfolge Breite, Tiefe, Höhe, und das ist keine Formalie. Ein Sofa mit 312 Zentimetern Breite und 154 Zentimetern Tiefe braucht nicht nur eine freie Wand, sondern auch einen Weg dorthin: Treppenhaus, Türbreite, Lift. Prüfen Sie beides, bevor Sie den Rabatt als Argument nehmen. Bei Betten zählt zusätzlich die Matratzengrösse, bei Schränken die Höhe im Verhältnis zur Raumhöhe, denn ein 220 Zentimeter hoher Schrank lässt sich nicht mehr aufrichten, wenn die Decke niedriger ist.</p>
+        <h2>Die Lieferzeit ist das eigentliche Kriterium</h2>
+        <p>Der Shop gibt pro Artikel ein Fenster an: <strong>1 bis 2 Werktage</strong>, <strong>3 bis 5 Werktage</strong>, <strong>innerhalb von 7 Tagen</strong>, <strong>innerhalb von 2 Wochen</strong> oder <strong>innerhalb von 4 Wochen</strong>. Wenn Sie umziehen und in der ersten Woche schlafen müssen, ist ein Bett mit vier Wochen Lieferzeit die falsche Bestellung, egal wie günstig es ist. Bestellen Sie in diesem Fall zuerst das Bett mit kurzem Fenster und den Rest danach. Und prüfen Sie die Verfügbarkeit im Laden: Der Shop bietet diese Abfrage bei jedem Artikel an.</p>
+        <p>Praktische Reihenfolge für eine Bestellung:</p>
+        <ul>
+            <li>Raum ausmessen und die Türbreite notieren, nicht nur die Wandlänge.</li>
+            <li>Lieferfenster pro Artikel vergleichen, bevor Sie den Warenkorb füllen.</li>
+            <li>Prüfen, ob der Artikel konfigurierbar ist: Grösse, Bezug oder Variante ändern Preis und Termin.</li>
+            <li>Verfügbarkeit im nächsten Laden abfragen, wenn es schnell gehen muss.</li>
+            <li>Bei Matratzen den Härtegrad mit dem eigenen Gewicht abgleichen, nicht mit dem Etikett.</li>
+        </ul>
+        <h2>Konfigurierbare Möbel: der unterschätzte Teil</h2>
+        <p>Livique bietet bei Sofas und Boxspringbetten an, Grösse und Bezug anzupassen, und dieser Punkt ist wichtiger als er klingt. Ein Standardschnitt passt selten in ein Altbauzimmer mit 280 Zentimetern Wand. Wer konfiguriert, zahlt mehr und wartet länger, bekommt aber ein Möbelstück, das nicht an der Heizung klemmt. Umgekehrt gilt: Wenn die Standardgrösse passt und das Lager sie hat, ist die schnelle Variante fast immer die bessere Entscheidung, weil sich der Aufpreis nicht in Alltag übersetzt.</p>
+        <h2>Matratzen und Betten ohne Fehlkauf</h2>
+        <p>Bei den Matratzen steht der Härtegrad im Namen, etwa H3 mit der Bezeichnung Medium. Das ist eine Orientierung, keine Garantie. Wer schwerer ist oder auf der Seite schläft, braucht oft die festere Variante; wer leicht ist, liegt auf H3 manchmal zu hart. Prüfen Sie, ob die Matratze eine Standardgrösse hat, die auch in ein vorhandenes Bett passt, und ob das Bettgestell dieselbe Grösse führt. Ein Boxspringbett mit 180 × 200 Zentimetern und eine Matratze mit 90 × 200 Zentimetern sind zwei verschiedene Einkäufe, nicht einer.</p>
+        <h2>Der Rest des Sortiments</h2>
+        <p>Neben Sofa, Bett und Schrank führt der Shop Esstische, Stühle, Hocker, Sideboards, Kommoden, Nachttische, Kinderzimmer und Büromöbel, dazu Textilien und Accessoires. Diese kleineren Positionen sind der günstige Einstieg: ein Nachttisch Milo aus Eichenholz, ein Hocker für 49.95 Franken, ein Beistelltisch aus Aluminium. Wer ein Zimmer neu einrichtet, sollte mit diesen Teilen anfangen, weil sie den Stil festlegen und in ein bis zwei Werktagen da sind, während das Sofa noch unterwegs ist.</p>
+        <blockquote><p>Wer die Lieferzeit vor dem Preis liest, bestellt seltener zweimal.</p></blockquote>
+        <h2>Was Sie sich sparen können</h2>
+        <p>Sparen Sie sich den Kauf eines zweiten Sofas in einer Trendfarbe, wenn das erste noch nicht steht. Sparen Sie sich Matratzen ohne Härtegradangabe, weil Sie dann raten. Und sparen Sie sich die Annahme, dass ein Rabatt von 70 Prozent auf ein Möbelstück bedeutet, dass es billig ist: Der Streichpreis entscheidet, was Sie tatsächlich zahlen. Vergleichen Sie den Endpreis mit dem, was ein vergleichbares Möbel kostet, und lassen Sie den Prozentwert erst danach wirken.</p>
+        <p>Der praktische Ablauf bleibt unspektakulär: Flyer öffnen, drei Kandidaten notieren, Masse prüfen, Lieferfenster vergleichen, dann bestellen. Die Aktion läuft zeitlich begrenzt, die Wohnung bleibt aber gleich gross, und ein Möbelstück, das nicht durch die Tür passt, ist auch mit dreissig Prozent Rabatt zu teuer. Prüfen Sie die Verfügbarkeit im Laden, wenn der Termin eng ist, und nehmen Sie bei Sofa und Bett die konfigurierbare Variante nur dann, wenn die Standardgrösse wirklich nicht passt.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/9986zVpc8kk_bGpXnpO0lYZI1RySW8FoYbVlos5LuCsdK_b9fLnK5MxNViD444N_a22h5ENJwAUCYMGWwCeNYNBuj2tz8kBIAxWsX_ata_amS8Q_c_c?url=https%3A%2F%2Fwww.livique.ch" target="_blank" rel="sponsored nofollow noopener">Zum Livique-Shop</a></p>
+        </div>
+        <p>Preise und Lieferzeiten ändern sich mit der Aktion, die Masse nicht. Notieren Sie Breite, Tiefe und Höhe Ihres Zimmers, lesen Sie bei jedem Artikel das Lieferfenster und entscheiden Sie dann, was zuerst kommen muss. Alles andere ist eine Frage des Flyers, nicht der Vernunft.</p>
+        <p style="font-size:13px;color:#888;">Livique 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9986zVpc8kk_bGpXnpO0lYZI1RySW8FoYbVlos5LuCsdK_b9fLnK5MxNViD444N_a22h5ENJwAUCYMGWwCeNYNBuj2tz8kBIAxWsX_ata_amS8Q_c_c?url=https%3A%2F%2Fwww.livique.ch" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

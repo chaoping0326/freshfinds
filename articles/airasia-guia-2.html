@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AirAsia MOVE: the order to book flights, hotels and add-ons | FreshFinds</title>
+    <meta name="description" content="A booking order for AirAsia MOVE: the four search fields, which product tile to use, the 7kg cabin rule, the free change, the promo-code box and the fees page.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 1 de novembro de 2026 | Categoria: Travel</div>
+    <h1>AirAsia MOVE: the order to book flights, hotels and add-ons</h1>
+
+    <div class="article-body">
+        <p>AirAsia MOVE opens with a search form rather than a sale banner, and most of what goes wrong on a low-cost itinerary starts there: the wrong date pair, the wrong passenger count, the wrong cabin, the wrong product tile. The page is a sequence, not a catalogue. The skill worth having is doing the steps in an order that keeps the fare you found.</p>
+        <h2>Four fields, then the Search button</h2>
+        <p>One way or round trip is the first fork. A return is priced as one transaction and two one-ways as two, and the difference shows up in the total rather than in the headline. From and To follow, with the travel date beside them. The fourth field is the one people skip: guest and cabin class, which defaults to one guest in economy. That default is not neutral, because baggage and seat selection attach per passenger, so a second traveller changes the cost of the extras as well as the seat.</p>
+        <p>The hotel form is separate and shorter: destination or property name, dates, and rooms and guests, defaulting to one room and two adults. A link underneath it, select different hotel dates, exists for the case where the flight and the stay do not line up — common when one leg lands after midnight. Read it as permission to run two searches instead of forcing the trip into one.</p>
+        <h2>Choose the tile before you choose the fare</h2>
+        <p>Under the search sits a row of product tiles, and picking the wrong one is how a simple trip turns into three bookings. The list is short and every tile does exactly one job.</p>
+        <ul>
+            <li><strong>Flights</strong> — the plain search, one way or return.</li>
+            <li><strong>SNAP (Flight+Hotel)</strong> — one transaction covering the flight and the room.</li>
+            <li><strong>Hotels</strong> — accommodation only, for a trip that already has a ticket.</li>
+            <li><strong>Ride</strong> — airport transfer, marked <em>airport only</em>.</li>
+            <li><strong>Check in and add-ons</strong> — where bags and meals are added after booking.</li>
+        </ul>
+        <p>The rule is mechanical. No ticket and no room yet: use SNAP. Ticket bought and only a bed missing: use Hotels, so you can filter area and dates freely. Ground transport to or from an airport only: use Ride. The same row also carries eSIM, insurance, duty-free pre-order, events and deals. Those are separate purchases with separate terms, and not one of them is required in order to fly.</p>
+        <h2>The notices that cost money at the counter</h2>
+        <p>The notices strip is the part of the page most people scroll past, and it is the part that explains the bill at the airport.</p>
+        <table>
+            <thead><tr><th>Notice</th><th>What the page states</th><th>What it means for you</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cabin baggage</td><td>No cabin baggage over 7kg</td><td>Weigh at home; excess weight is charged at the airport</td></tr>
+            <tr>
+            <td>One-time change</td><td>One flight change with no extra charges</td><td>Ask before a second change; the free one happens once</td></tr>
+            <tr>
+            <td>ZONEUP</td><td>Seat upgrade at your own price</td><td>Price it at check-in as well as at booking</td></tr>
+            <tr>
+            <td>Travel requirements</td><td>Domestic and international rules at the Support page</td><td>Read before you fly, not at the terminal</td></tr>
+            <tr>
+            <td>Fees and charges</td><td>Fare structure and charges published in the footer</td><td>Treat the search fare as a starting figure</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9fa1jQB9I_bYdKeTcQpmrkty6jq220qg1pR92H89gHkf_bHk7KbeRQNMhRvtKeH4qDG0ppAyAoWw_bPOiYVoMhwL0MRsfDMsowEInwxo8SCbA_c_c?url=https%3A%2F%2Fwww.airasia.com%2Fen%2Fgb" target="_blank" rel="sponsored nofollow noopener">Shop Airasia</a>.</p>
+        <h2>Where the promo code belongs</h2>
+        <p>Directly under the flight search sits a small link: <em>I have AirAsia Flight Promo Code</em>. That is the entrance to promotional fares, and its position is deliberate — it comes after the search fields so the base fare appears first. Type the code before you run the search, because a code entered after prices are displayed frequently changes nothing. The promotions link in the top navigation and the deals tile lead to the same kind of content: the offer is real, but it applies to particular routes and dates, so the honest test is the fare that comes back, not the banner.</p>
+        <p>For a group, the footer carries a separate booking channel, which beats repeating the same search six times.</p>
+        <h2>Fees, currency and the number you think you are paying</h2>
+        <p>The footer is where the real price lives: our fares, fees and charges, payment channels, tax invoice. A fare in a search result is not the amount you pay, since bags, seat selection and the payment method can each add to it. The currency selector in the top corner changes every figure on the page, so set it once and leave it alone — otherwise you end up comparing a fare in one currency with an extra in another. Before committing, look at the same booking in the currency you will actually be charged in.</p>
+        <h2>Check-in, terminals and documents</h2>
+        <p>The top menu holds check-in, flight status and support. Online check-in opens before the airport does, and mobile check-in keeps the boarding pass on the phone. For an airport you do not know, the airports and terminals page names the terminal, which is more useful than a general map. Flight status is the page to open on the day; travel requirements is the page to open the week before, because the rules it lists are the ones staff will apply at the gate.</p>
+        <blockquote><p>The fare is a starting figure, not a total. The extras decide what you actually pay.</p></blockquote>
+        <h2>What I would not add in the same breath</h2>
+        <p>Two extras get bought in a hurry. Travel insurance is worth it for a bag you would hate to lose or a trip in storm season, and redundant if the card you paid with already covers it. A seat upgrade is worth it on a long leg and pointless on a one-hour hop. A pre-ordered eSIM matters if you land late and need data at once; duty-free makes sense only when you know the price at home. None of these is a mistake by itself — the mistake is adding them because the tile was there.</p>
+        <p>The one extra I would never skip is cabin baggage. The 7kg limit is enforced, and paying for weight at the airport almost always costs more than buying the allowance during booking. Weigh the bag you intend to carry before you start, not at the counter, and the decision is made once instead of twice.</p>
+        <h2>A booking order that holds</h2>
+        <p>Fix the direction and the passenger count first, then pick the tile — flights, SNAP or hotels — then read the notices, then check fees and currency, then add only the extras you had decided on before you saw the price. That order keeps the number you were quoted, and it leaves nothing to work out at the airport except where to check in.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/9fa1jQB9I_bYdKeTcQpmrkty6jq220qg1pR92H89gHkf_bHk7KbeRQNMhRvtKeH4qDG0ppAyAoWw_bPOiYVoMhwL0MRsfDMsowEInwxo8SCbA_c_c?url=https%3A%2F%2Fwww.airasia.com%2Fen%2Fgb" target="_blank" rel="sponsored nofollow noopener">Book on AirAsia MOVE</a></p>
+        </div>
+        <p>Fares, dates and add-on prices move with the route and the season, so the figure that counts is the one on the page when you pay. The structure does not move: search fields, tile, notices, fees, extras. Get that sequence right and a low-cost booking stops being a gamble on the final total.</p>
+        <p style="font-size:13px;color:#888;">Airasia 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9fa1jQB9I_bYdKeTcQpmrkty6jq220qg1pR92H89gHkf_bHk7KbeRQNMhRvtKeH4qDG0ppAyAoWw_bPOiYVoMhwL0MRsfDMsowEInwxo8SCbA_c_c?url=https%3A%2F%2Fwww.airasia.com%2Fen%2Fgb" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

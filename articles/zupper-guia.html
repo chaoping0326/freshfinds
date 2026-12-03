@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zupper: escolher por necessidade — voo, pacote nacional ou internacional | FreshFinds</title>
+    <meta name="description" content="Passagem, pacote ou destino: como separar as três necessidades antes de clicar em Ver oferta na Zupper, o que conferir em cada formato e onde a conta muda.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 3 de novembro de 2026 | Categoria: Travel</div>
+    <h1>Zupper: escolher por necessidade — voo, pacote nacional ou internacional</h1>
+
+    <div class="article-body">
+        <p>Quase todo erro de compra em viagem acontece no mesmo ponto: a pessoa escolhe o destino pela foto e só depois descobre o que precisava contratar. A Zupper se apresenta como passagens aéreas com o lema <em>Brasil na alma, mundo na mala</em>, e a vitrine mistura três coisas diferentes — o voo, o pacote fechado e o destino. São três necessidades distintas, e separá-las antes de clicar em Ver oferta é o que evita pagar por um formato que não serve para a sua viagem.</p>
+        <h2>Três necessidades, três formatos</h2>
+        <p>A primeira pergunta não é para onde, é o que você já tem resolvido. Se a hospedagem está decidida — casa de parente, apartamento alugado, trabalho que paga o hotel —, o que falta é um trecho aéreo. Se nada está decidido, o pacote faz esse trabalho por você. E se você ainda está escolhendo entre praia e cidade, o que falta não é compra, é comparação.</p>
+        <table>
+            <thead><tr><th>Sua situação</th><th>Formato que resolve</th><th>O que conferir antes de pagar</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Hospedagem já resolvida</td><td>Passagem aérea</td><td>Data, aeroporto de origem e o que está incluído na tarifa</td></tr>
+            <tr>
+            <td>Quero a viagem montada</td><td>Pacote nacional</td><td>O que entra na oferta além do trecho e por quantas noites</td></tr>
+            <tr>
+            <td>Quero sair do Brasil</td><td>Pacote internacional</td><td>Documento em dia e antecedência mínima para o embarque</td></tr>
+            <tr>
+            <td>Ainda escolho o destino</td><td>Comparação entre ofertas</td><td>Custo total da viagem, não o número do card</td></tr>
+            <tr>
+            <td>Quero resolver no celular</td><td>Novo aplicativo Zupper</td><td>Se a oferta do aplicativo é a mesma que aparece na web</td></tr>
+            </tbody>
+        </table>
+        <p>Toda a coleção e os preços atuais: <a href="https://app.partnermatic.com/track/1811qfP2bfQ_a3UZcDL5llsDcVQQuuhS59HUMd1gLfSB6Zy7hxacYmo0p5iTfT1NyvuJuADJBVfDF9hshyb_bseSY4v52EVr_an5zUOGITVdw_c_c?url=https%3A%2F%2Fwww.zupper.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Ver ofertas na Zupper</a>.</p>
+        <h2>Passagem: o formato que exige data antes de destino</h2>
+        <p>Comprar só o voo é a decisão mais técnica das três, porque o preço depende de variáveis que mudam de um dia para o outro: a data de ida, a de volta, o aeroporto de origem e a antecedência. Antes de abrir a busca, defina três datas possíveis e um limite de gasto. Quem entra na tela de resultados sem esse limite acaba escolhendo pela primeira opção da lista.</p>
+        <p>Vale também olhar o aeroporto de origem com atenção. Uma cidade grande costuma ter mais de um, e a diferença de deslocamento até o aeroporto pode compensar ou não a economia no trecho. Some o transfer ao valor e compare o total, não só o bilhete.</p>
+        <h2>Pacote: quando ele resolve o que a passagem não resolve</h2>
+        <p>No pacote, o destino já vem definido pela vitrine. A home publica ofertas para Recife, Maceió, Natal, São Luís, Rio de Janeiro, Salvador e Florianópolis, cada uma com o seu botão de Ver oferta. Isso reduz o trabalho de pesquisa a uma pergunta: o que exatamente está incluído nessa oferta, e por quanto tempo.</p>
+        <p>Pacote nacional e pacote internacional não são o mesmo produto com outro nome. A viagem doméstica costuma ser decidida em semanas; a internacional pede documento em dia e uma antecedência maior, porque passaporte vencido e visto são problemas que não se resolvem no check-in. Se a sua viagem é internacional, trate o documento como primeira etapa, e não como detalhe.</p>
+        <h2>Cidade, praia ou Nordeste: o destino muda a conta</h2>
+        <p>As ofertas nacionais se dividem em três famílias, e cada uma cobra de um jeito. Recife, Maceió, Natal, Salvador e São Luís são sol e praia: o custo está na temporada e no deslocamento dentro do destino. Rio de Janeiro é cidade e praia no mesmo lugar, o que dá mais uso por dia e mais gasto por dia. Florianópolis é ilha: distância entre bairros e praias pesa no orçamento, e vale escolher a região antes do hotel.</p>
+        <p>Em qualquer uma delas, a comparação honesta inclui o que não está no card: alimentação, transporte local e passeios. Um destino com diária mais barata e deslocamento caro pode custar mais no fim.</p>
+        <h2>A faixa de preço da home e o que ela não diz</h2>
+        <p>As ofertas publicadas na home aparecem entre <strong>R$ 937</strong> e <strong>R$ 1.928</strong>. É uma faixa de vitrine: cada valor corresponde a uma oferta com data, origem e duração próprias, e por isso não serve como orçamento até você abrir o card e ver as condições daquela viagem. Trate o número como ponto de partida da pesquisa, nunca como o preço final da sua viagem.</p>
+        <p>Quando abrir a oferta, confira três coisas: o período exato, quantas pessoas aquela condição cobre e o que fica de fora. Só depois de responder a essas três o valor na tela vira informação útil.</p>
+        <h2>Black November: o desconto que muda o cálculo</h2>
+        <p>A home anuncia o <strong>Black November Zupper</strong>, e promoção de viagem tem uma lógica própria: o desconto costuma vir acompanhado de uma data fixa. Antes de comemorar o valor riscado, compare a oferta promocional com a mesma viagem em datas flexíveis. Se a data da promoção não serve para você, o desconto é falso — ele só reduz o preço de uma viagem que você não faria.</p>
+        <h2>Aplicativo e perguntas frequentes antes de pagar</h2>
+        <p>A loja mantém o Novo aplicativo Zupper e uma área de perguntas frequentes com as principais dúvidas dos viajantes. Vale passar por ela antes do pagamento, porque as respostas sobre bagagem, alteração e cancelamento mudam a sua decisão mais do que o preço. É melhor descobrir ali, com a oferta aberta, do que no aeroporto.</p>
+        <h2>Roteiro de decisão em seis passos</h2>
+        <ul>
+            <li>Defina o que já está resolvido: só o voo, a viagem inteira ou nenhuma das duas coisas.</li>
+            <li>Escolha o formato: passagem, pacote nacional, pacote internacional.</li>
+            <li>Para voo, fixe três datas e um teto de gasto antes de abrir a busca.</li>
+            <li>Abra a oferta e leia o que está incluído, o período e para quantas pessoas.</li>
+            <li>No pacote internacional, resolva o documento antes de pensar em preço.</li>
+            <li>Some transporte e alimentação ao valor da tela e compare o total.</li>
+        </ul>
+        <h2>Resumo em cinco linhas</h2>
+        <p>Comece pelo que falta, não pelo destino. Se o hotel está resolvido, compre o voo. Se nada está resolvido, o pacote economiza pesquisa. Se a data é rígida, promoção de data fixa não ajuda. E confira sempre o que entra na oferta: preço sem bagagem e sem hospedagem não é preço de viagem.</p>
+        <blockquote><p>A pergunta certa não é qual destino está mais barato, e sim qual formato entrega a viagem que você realmente vai fazer.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/1811qfP2bfQ_a3UZcDL5llsDcVQQuuhS59HUMd1gLfSB6Zy7hxacYmo0p5iTfT1NyvuJuADJBVfDF9hshyb_bseSY4v52EVr_an5zUOGITVdw_c_c?url=https%3A%2F%2Fwww.zupper.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Ver ofertas na Zupper</a></p>
+        </div>
+        <p>Preços, datas e condições das ofertas mudam ao longo do dia, então confirme os valores e o que está incluído na tela da oferta antes de concluir a compra.</p>
+        <p style="font-size:13px;color:#888;">Zupper 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1811qfP2bfQ_a3UZcDL5llsDcVQQuuhS59HUMd1gLfSB6Zy7hxacYmo0p5iTfT1NyvuJuADJBVfDF9hshyb_bseSY4v52EVr_an5zUOGITVdw_c_c?url=https%3A%2F%2Fwww.zupper.com.br%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

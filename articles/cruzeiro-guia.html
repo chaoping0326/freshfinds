@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja oficial do Cruzeiro: como comprar camisa e produtos sem errar | FreshFinds</title>
+    <meta name="description" content="Roteiro para comprar na loja oficial do Cruzeiro: conferir o canal, escolher a versão da camisa, medir o tamanho e confirmar frete, prazo e troca.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 5 de novembro de 2026 | Categoria: Football</div>
+    <h1>Loja oficial do Cruzeiro: como comprar camisa e produtos sem errar</h1>
+
+    <div class="article-body">
+        <p>Camisa de clube é uma compra de convicção: o torcedor já sabe o que quer antes de abrir o site. O que dá errado é a sequência de decisões depois disso — versão errada, tamanho errado, prazo que não combina com a data. A loja oficial do Cruzeiro resolve a parte mais difícil, que é a autenticidade. O resto depende da ordem em que você decide.</p>
+        <h2>Primeiro: confirme que o canal é o oficial</h2>
+        <p>Antes de escolher produto, confirme de onde a loja é operada. O caminho mais seguro é chegar ao site pelos canais oficiais do clube, não por um anúncio ou por um resultado patrocinado no topo da busca. Listagens de marketplace usam foto oficial, nome do clube e descrição parecida; o que muda é a nota fiscal, a garantia de troca e a procedência.</p>
+        <p>Duas verificações resolvem quase tudo: o domínio na barra de endereço e a nota fiscal na finalização. Sem nota, a compra é de terceiro, mesmo que a página pareça oficial. Guarde o e-mail de confirmação e o número do pedido até a peça chegar.</p>
+        <h2>Camisa de torcedor ou camisa de jogo</h2>
+        <p>Se a loja oferecer mais de uma versão, a diferença que importa não é a etiqueta, é o caimento. A versão de torcedor costuma ser a de uso diário: modelagem mais folgada, tecido pensado para lavar muitas vezes. A de jogo costuma ser mais justa no tronco e no ombro. São duas compras diferentes, e a segunda não substitui a primeira.</p>
+        <p>Leia a descrição de cada versão antes de escolher: o nome comercial muda de temporada para temporada, e a mesma palavra pode indicar modelagens diferentes. Se a descrição não disser se o corte é justo ou amplo, procure a tabela de medidas. Quem usa a camisa em jogo, arquibancada e churrasco no mesmo mês deve começar pela versão de uso diário.</p>
+        <h2>Tamanho: onde a compra dá errado</h2>
+        <p>Tamanho é a causa mais comum de troca, e quase sempre por um motivo bobo: a pessoa compra o número que usa em camisa social. Tórax e comprimento variam muito entre fornecedores, então a única referência confiável é a tabela da página do produto.</p>
+        <p>O método é simples. Meça o tórax na altura do peito e meça também uma camisa que já serve bem, de costura a costura, com a peça deitada na mesa. Compare os dois números com a tabela. Entre dois tamanhos, decida pelo uso: para camisa de jogo, o menor, porque o corte já é justo; para uso diário, o maior.</p>
+        <ul>
+            <li>Meça tórax e comprimento, não só o tórax.</li>
+            <li>Confira se a tabela está em centímetros.</li>
+            <li>Verifique se a peça é unissex — veste diferente de masculina.</li>
+            <li>Considere a retração na primeira lavagem e siga a etiqueta.</li>
+            <li>Entre dois tamanhos, escolha pelo uso, não pela expectativa.</li>
+        </ul>
+        <h2>Personalização: nome e número antes de pagar</h2>
+        <p>Se a loja oferecer personalização, essa decisão vem antes do frete. Confira a grafia letra por letra, o limite de caracteres e a fonte disponível, porque o pedido personalizado costuma ser produzido sob encomenda. Confirme na própria página se a peça personalizada aceita troca.</p>
+        <p>A personalização também mexe no prazo: o prazo adicional entra na conta antes de você escolher o frete, e não depois. Na dúvida, compre uma peça sem personalização primeiro — ela serve de teste de tamanho e modelagem para a segunda.</p>
+        <h2>Frete, prazo e CEP</h2>
+        <p>O frete e o prazo aparecem calculados no checkout, depois do CEP. Use o CEP de quem vai receber, não o da sua casa, se a entrega for em outro endereço: prazo de transportadora muda de bairro para bairro. Leia o prazo em dias úteis e conte a partir da confirmação do pagamento, não da data do pedido.</p>
+        <p>Duas perguntas resolvem a maior parte dos problemas: quem assina o recebimento e em que horário essa pessoa está no endereço. Se não houver ninguém durante o dia, confira se a loja oferece outra modalidade ou ponto de retirada. Compre com folga quando a peça for presente — feriado no meio do caminho não é exceção.</p>
+        <h2>Uma ordem de compra em cinco passos</h2>
+        <table>
+            <thead><tr><th>Passo</th><th>O que decidir</th><th>O que conferir na página</th><th>Por que vem antes</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Canal</td><td>Se o site é oficial</td><td>Domínio, nota fiscal, dados da empresa</td><td>Define se há garantia e troca</td></tr>
+            <tr>
+            <td>2. Versão</td><td>Torcedor ou jogo</td><td>Descrição do caimento e do tecido</td><td>Muda a modelagem e o uso</td></tr>
+            <tr>
+            <td>3. Tamanho</td><td>Qual número pedir</td><td>Tabela de medidas em centímetros</td><td>É a causa mais comum de troca</td></tr>
+            <tr>
+            <td>4. Personalização</td><td>Nome e número</td><td>Regra de troca e prazo adicional</td><td>Peça sob encomenda não volta ao estoque</td></tr>
+            <tr>
+            <td>5. Frete</td><td>Modalidade e endereço</td><td>Prazo em dias úteis e quem recebe</td><td>Evita comprar em cima da data</td></tr>
+            </tbody>
+        </table>
+        <p>Toda a loja e os preços atuais: <a href="https://app.partnermatic.com/track/4980wY2csHFP_aqlLYT1KYzVX5hHVHa0SWkzt0kTl_afIsw5M3JCXCXRsOCaIzUu9DCj9JLpijlThUoYnd3QLtxLVU217w7H6g9adoigadDA_c_c?url=https%3A%2F%2Floja.cruzeiro.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Comprar na Loja do Cruzeiro</a>.</p>
+        <h2>O que conferir quando a caixa chega</h2>
+        <p>Abra a embalagem antes de arrancar etiqueta e plástico, e faça a conferência com a nota fiscal na mão. Confira o tamanho na etiqueta interna, o escudo e a estampa em relação à foto, e a costura nas mangas e no colarinho. Em produto personalizado, confira nome e número antes de tudo.</p>
+        <p>Se houver divergência, fotografe a peça ainda na embalagem, com a etiqueta visível, e abra a solicitação dentro do prazo informado pela loja. O prazo de troca costuma ser contado da entrega, então não deixe a peça parada no armário.</p>
+        <h2>O que deixar para a segunda compra</h2>
+        <ul>
+            <li>A segunda camisa em outra versão, antes de saber se o tamanho da primeira está certo.</li>
+            <li>Itens sazonais comprados por impulso, sem checar se combinam com o que você já tem.</li>
+            <li>Camisa infantil sem medir a criança: tamanho infantil varia mais que adulto.</li>
+            <li>Acessórios em quantidade, quando o objetivo real é uma peça de uso semanal.</li>
+            <li>Qualquer item personalizado antes de confirmar a modelagem em uma peça comum.</li>
+        </ul>
+        <blockquote><p>A pergunta não é qual camisa é mais bonita na foto, e sim qual delas você vai vestir trinta vezes.</p></blockquote>
+        <h2>Resumo em cinco linhas</h2>
+        <p>Chegue à loja pelos canais oficiais e confirme nota fiscal antes de escolher produto. Decida a versão pelo uso, não pela etiqueta. Meça o tórax e compare com a tabela do produto, aceitando que entre dois tamanhos a resposta depende da finalidade. Personalize só depois de saber que a modelagem serve. E calcule o frete com o CEP de quem recebe antes de contar com a peça em uma data.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/4980wY2csHFP_aqlLYT1KYzVX5hHVHa0SWkzt0kTl_afIsw5M3JCXCXRsOCaIzUu9DCj9JLpijlThUoYnd3QLtxLVU217w7H6g9adoigadDA_c_c?url=https%3A%2F%2Floja.cruzeiro.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Ver a loja oficial do Cruzeiro</a></p>
+        </div>
+        <p>Comprar na loja oficial não elimina a dúvida de tamanho nem a espera do frete, mas elimina a dúvida sobre o que você está recebendo. Resolvida essa parte, o resto é sequência: canal, versão, tamanho, personalização e entrega — nessa ordem, e não na ordem do impulso.</p>
+        <p style="font-size:13px;color:#888;">Cruzeiro 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/4980wY2csHFP_aqlLYT1KYzVX5hHVHa0SWkzt0kTl_afIsw5M3JCXCXRsOCaIzUu9DCj9JLpijlThUoYnd3QLtxLVU217w7H6g9adoigadDA_c_c?url=https%3A%2F%2Floja.cruzeiro.com.br%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

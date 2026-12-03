@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATG Tickets: Booking West End and Touring Shows Without Guesswork | FreshFinds</title>
+    <meta name="description" content="How to book with ATG Tickets: genre filters, West End runs versus tours, pantomime timing, booking fees, and the seat extras worth paying for.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 16 de outubro de 2026 | Categoria: Entertainment</div>
+    <h1>ATG Tickets: Booking West End and Touring Shows Without Guesswork</h1>
+
+    <div class="article-body">
+        <p>The first thing worth knowing about ATG Tickets is that it sells directly for the venues it operates, and the site says so in one line: buy direct from venues, with transparent booking fees and no late-stage surprises. That sentence is the whole commercial argument. Everything else on the page — genres, tours, pantomimes, lounges — is a matter of choosing the right night.</p>
+        <h2>Genre first, show second</h2>
+        <p>The site's own navigation starts with mood rather than title, and it is the faster route in. Musicals, plays, comedy, concerts, dance, pantomime, family, opera, events, talks and film are all separate rails. If you are booking for a group, the genre rail is more useful than the poster rail, because it filters by what people will tolerate rather than by what is being promoted this week.</p>
+        <ul>
+            <li><strong>Musicals</strong> — the deepest rail, from long West End runs to touring productions.</li>
+            <li><strong>Plays</strong> — straight theatre, including limited runs that close quickly.</li>
+            <li><strong>Pantomime</strong> — seasonal, regional, and the best value for families.</li>
+            <li><strong>Family</strong> — the rail to use when the audience includes children.</li>
+            <li><strong>Comedy, dance, opera, talks, film</strong> — smaller rails, often single nights.</li>
+        </ul>
+        <h2>West End runs versus tours</h2>
+        <p>The distinction that catches people out is between a show with a long London run and a tour that visits several venues. A tour is not a lesser production, but it is a different booking: the dates are shorter, the venue changes, and availability is concentrated into a few weeks. The newly added titles illustrate the pattern — Hairspray is touring 12 venues, Mrs. Doubtfire 7 venues, Starlight Express 6 venues and MAMMA MIA! 3 venues, each across a defined window rather than an open-ended run.</p>
+        <p>Compare that with the West End list, where Disney's The Lion King at the Lyceum, Wicked at the Apollo Victoria and Cabaret at the Kit Kat Club are all selling months ahead with open-ended closing dates. If you want a specific date and a specific seat, the long runs are easier. If you want the show near home, the tour is the only option and the window is narrow.</p>
+        <h2>The calendar, in one table</h2>
+        <table>
+            <thead><tr><th>Production</th><th>Venue</th><th>Window</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>MAMMA MIA!</td><td>Tour, 3 venues</td><td>8 Dec 2026 – 4 Sep 2027</td></tr>
+            <tr>
+            <td>Starlight Express</td><td>Tour, 6 venues</td><td>26 May 2027 – 1 Jan 2028</td></tr>
+            <tr>
+            <td>Mrs. Doubtfire The Musical</td><td>Tour, 7 venues</td><td>12 Jan – 30 Dec 2027</td></tr>
+            <tr>
+            <td>Hairspray The Musical</td><td>Tour, 12 venues</td><td>2 Jul 2027 – 29 Jan 2028</td></tr>
+            <tr>
+            <td>Aladdin (Pantomime)</td><td>King's Theatre, Glasgow</td><td>21 Nov 2026 – 3 Jan 2027</td></tr>
+            <tr>
+            <td>Dick Whittington (Pantomime)</td><td>Opera House Manchester</td><td>5 Dec 2026 – 3 Jan 2027</td></tr>
+            <tr>
+            <td>Sleeping Beauty (Pantomime)</td><td>Bristol Hippodrome</td><td>4 Dec 2026 – 3 Jan 2027</td></tr>
+            <tr>
+            <td>Sleeping Beauty (Pantomime)</td><td>Milton Keynes Theatre</td><td>5 Dec 2026 – 10 Jan 2027</td></tr>
+            <tr>
+            <td>Disney's The Lion King</td><td>Lyceum Theatre</td><td>Until 25 Jul 2027</td></tr>
+            <tr>
+            <td>Wicked</td><td>Apollo Victoria Theatre</td><td>Until 29 May 2027</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/05bf_aYE_brdtYn99k1pAl3w6zn0t3F5J8pbobpqav5jl0mEgrvTI31ohHI7uFfJGDb6RtKlzm3x2OLBfGCirmX6Ro7meVyFsYLQo2VSulwQ_c_c?url=https%3A%2F%2Fwww.atgtickets.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Atgtickets</a>.</p>
+        <h2>Pantomime is a timing decision</h2>
+        <p>Pantomimes are the most predictable part of the calendar and the easiest to get wrong. They open in late November or early December and close in the first week of January, which means the good dates sell out during the school holidays and the cheap dates sit in the last week of the run. The site currently promotes selected pantomimes with £30 tickets, and there is a family ticket offer page alongside it. If you are taking children, the £30 seats are usually the back of the stalls or the upper circle, which for pantomime is fine — the production is designed to be seen from a distance.</p>
+        <p>Book the week before Christmas or the first week of January if you want availability rather than atmosphere. Book the week between Christmas and New Year if you want the full audience reaction, and accept that you will pay for it.</p>
+        <blockquote><p>Buy direct from venues with ATG Tickets. Transparent booking fees, no late stage surprises.</p></blockquote>
+        <h2>Fees, offers and what the discount really covers</h2>
+        <p>Two offers are visible at the time of writing: 20% off selected performances in a Black Friday promotion, and the £30 pantomime tickets. Both carry asterisks, and the asterisk is the important part — selected performances means specific days and often specific price bands, not the whole run. Check the offer page rather than assuming the discount applies to the date you want.</p>
+        <p>On fees, the site's claim is transparency rather than absence. Booking fees exist; they are simply disclosed. The practical approach is to price the same seats through to checkout before comparing with a reseller, because a headline ticket price that excludes a fee is not a comparison. The site also carries a Trustpilot rating of 4.6 out of 5 from more than 56,000 reviews, which is high for ticketing and worth weighing against a cheaper unknown.</p>
+        <h2>The extras: which are worth it</h2>
+        <p>Three upsells appear on most show pages, and only one is reliably worth the money. The Ambassador Lounge gives you a place to sit before the show and during the interval, which matters at older venues with cramped foyers and short bars. Delivered at Seat means drinks and snacks come to you, useful if you are with someone who cannot stand for long. Drinks, Bites & Delights lets you pre-order before the day, which is convenience rather than value.</p>
+        <p>For a first visit, skip all three and see whether the venue actually needs them. For a birthday, an anniversary or a show at a theatre with one small bar, the lounge changes the evening more than a better seat does.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/05bf_aYE_brdtYn99k1pAl3w6zn0t3F5J8pbobpqav5jl0mEgrvTI31ohHI7uFfJGDb6RtKlzm3x2OLBfGCirmX6Ro7meVyFsYLQo2VSulwQ_c_c?url=https%3A%2F%2Fwww.atgtickets.com%2F" target="_blank" rel="sponsored nofollow noopener">Book with ATG Tickets</a></p>
+        </div>
+        <p>A workable method: pick the genre, decide whether you want a London run or a tour near you, check the closing dates in the table above, then price the seats through to checkout so the fee is included. Confirm the offer terms before you commit, and book pantomimes early if the date is fixed — the run is short and the good weeks go first.</p>
+        <p style="font-size:13px;color:#888;">Atgtickets 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/05bf_aYE_brdtYn99k1pAl3w6zn0t3F5J8pbobpqav5jl0mEgrvTI31ohHI7uFfJGDb6RtKlzm3x2OLBfGCirmX6Ro7meVyFsYLQo2VSulwQ_c_c?url=https%3A%2F%2Fwww.atgtickets.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

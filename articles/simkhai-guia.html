@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simkhai: Where the Money Goes Between a $595 Dress and a $1,295 Gown | FreshFinds</title>
+    <meta name="description" content="Simkhai pieces run from a $325 mini skirt to a $1,995 calf hair jacket. A price-by-price guide to embellishment, knit and velvet before you commit.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 5 de janeiro de 2026 | Categoria: Lifestyle</div>
+    <h1>Simkhai: Where the Money Goes Between a $595 Dress and a $1,295 Gown</h1>
+
+    <div class="article-body">
+        <p>Simkhai's price list is unusually legible for a designer label: Louise Mini Skirt at $325, Naelle Top at $445, Fiora Mini Dress at $595, Ora Satin Gown at $895, Zirelle Embellished Gown at $1,295, Frederika Calf Hair Jacket at $1,995. Read in that order, it is not a random spread — it is four separate premiums stacked on top of one another. Knowing which premium you are paying for is the difference between buying a dress you wear eight times and buying one you wear once.</p>
+        <h2>Four premiums, in the order they cost</h2>
+        <p>The first premium is construction: a skirt or a top at the bottom of the range buys fabric and a cut, no more. The second is length — a gown carries more cloth and more pattern work than a mini, part of the $595 to $895 step. The third is embellishment, the expensive one. The fourth is material rarity, which is where calf hair lands and why the Frederika jacket sits at $1,995.</p>
+        <h2>Embellishment is the premium you can measure</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Price</th><th>What the extra buys</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Louise Mini Skirt</td><td>$325</td><td>Cut and fabric only</td></tr>
+            <tr>
+            <td>Naelle Top</td><td>$445</td><td>A separate that anchors a look</td></tr>
+            <tr>
+            <td>Viana Mini Skirt</td><td>$445</td><td>Same tier, more constructed</td></tr>
+            <tr>
+            <td>Linnea Compact Knit Mini Dress</td><td>$545</td><td>Knit, no embellishment</td></tr>
+            <tr>
+            <td>Fiora Mini Dress</td><td>$595</td><td>Entry dress silhouette</td></tr>
+            <tr>
+            <td>Orelia Compact Knit Midi Dress</td><td>$695</td><td>More length, same knit</td></tr>
+            <tr>
+            <td>Burke Draped Velvet Midi Dress</td><td>$745</td><td>Velvet, no beading</td></tr>
+            <tr>
+            <td>Renza Embellished Mini Dress</td><td>$875</td><td>Beading, short</td></tr>
+            <tr>
+            <td>Ora Satin Gown</td><td>$895</td><td>Satin, no beading</td></tr>
+            <tr>
+            <td>Ismera Mini Calf Hair Skirt</td><td>$895</td><td>Material premium</td></tr>
+            <tr>
+            <td>Calene Satin Crepe Blazer Gown</td><td>$995</td><td>Tailoring plus length</td></tr>
+            <tr>
+            <td>Mariselle Draped Velvet Gown</td><td>$995</td><td>Velvet, gown length</td></tr>
+            <tr>
+            <td>Zirelle Embellished Gown</td><td>$1,295</td><td>Beading plus length</td></tr>
+            <tr>
+            <td>Frederika Calf Hair Jacket</td><td>$1,995</td><td>Rarity</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/c5d6w0jL3xAHYTm2VOT5_aLf_aOpdX47_bNLwHnwLiOSusx6CDoPLA7KcNEi7fJ_bNU4s4Dlxm0aUUf1q47_acTOPBjeiwURm7NSfL6zopqwaxA_c_c?url=https%3A%2F%2Fsimkhai.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Simkhai</a>.</p>
+        <p>The two clean comparisons sit in that table. An embellished mini at $875 is $280 more than the plain Fiora mini at $595, and an embellished gown at $1,295 is $400 more than the satin gown at $895. <strong>That is the price of the beading</strong>, stated as a difference rather than a claim. If you want the look for one evening, $280 is a fair price for an effect; if you want a dress that will be worn in five different rooms, the plain version is the better purchase and the saving pays for the shoes.</p>
+        <h2>Knit is quietly the best value in the catalogue</h2>
+        <p>Linnea at $545 and Orelia at $695 are the same compact knit in two lengths, $150 apart. That is the smallest step in the range, and it buys the piece most likely to be worn on a Tuesday rather than to an event. Knit holds shape through a working day, travels without a steamer and layers under a coat in a way satin never does. If you are buying one piece and not going to a wedding, this is the row to look at.</p>
+        <h2>Velvet is a winter decision, satin is not</h2>
+        <p>Burke at $745 and Mariselle at $995 are both draped velvet, and velvet is unforgiving about when it gets worn: it reads as evening, crushes in a wardrobe and dislikes a warm room. Satin — Ora at $895 — is more forgiving across seasons, which is why it is the safer gown at a lower price. Buy velvet if the event is between November and February and you know it; buy satin if you are not sure.</p>
+        <h2>The separates route costs less and gets worn more</h2>
+        <p>Louise at $325 and Naelle at $445 together cost $770, less than the embellished mini dress and about the same as the velvet midi. Two separates that pair with other things beat one dress that pairs with nothing. The exception is the calf hair family: Ismera at $895 and Frederika at $1,995 are statement pieces that will not integrate with a normal wardrobe, so buy them as the outfit rather than as components.</p>
+        <h2>Six checks before the basket</h2>
+        <ul>
+            <li>Confirm the length in centimetres against a dress you already own: midi and mini are not standardised across labels.</li>
+            <li>Check whether the embellished piece is hand-finished, because beading that is glued behaves differently in a wash.</li>
+            <li>Ask whether the satin is lined, since an unlined satin gown photographs better than it wears.</li>
+            <li>Check the calf hair care note before buying, because the material is not a material you can repair at home.</li>
+            <li>Look at whether the size runs true across the knit and the woven pieces, which are often cut differently.</li>
+            <li>Decide your event date first, so a seasonal piece is not bought for a season you cannot use.</li>
+        </ul>
+        <h2>How the welcome offer actually applies</h2>
+        <p>Signing up is presented as 10% off a first order, and the site's own explanation of the welcome offer is worth reading closely: the offer and any credit are applied to your items first, and you then pay the remainder with credit or by card to earn credit back. That ordering matters, because it means the welcome discount and the credit are not stacked on the whole total — they are consumed in sequence. If you are planning a single large purchase, run the arithmetic on the order of application before you commit, and do not assume the 10% applies to the final figure.</p>
+        <h2>What to skip</h2>
+        <p>Skip the embellished gown if the event is not seated and long, because $1,295 of beading worn standing up in a crowd is a night of maintenance. Skip the calf hair unless you already have the outfit it belongs to. And skip two versions of the same silhouette in different colours.</p>
+        <blockquote><p>The price difference between two dresses is the cheapest part of the decision. The expensive part is which one you will still want to wear next winter.</p></blockquote>
+        <h2>The edits, and what they signal</h2>
+        <p>The collections on the page — Animal Instinct, Objects of Desire, Festive Dressing and Men's New Arrivals — are the label's own answer to the same question. Festive Dressing is where the gowns and the velvet belong; Objects of Desire is where the statement material sits; Animal Instinct is the print story. Shopping the edit rather than the whole catalogue is faster, but check the pieces you like against the price table above, because an edit groups by mood and not by cost.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/c5d6w0jL3xAHYTm2VOT5_aLf_aOpdX47_bNLwHnwLiOSusx6CDoPLA7KcNEi7fJ_bNU4s4Dlxm0aUUf1q47_acTOPBjeiwURm7NSfL6zopqwaxA_c_c?url=https%3A%2F%2Fsimkhai.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Simkhai</a></p>
+        </div>
+        <p>All prices are those shown on the Simkhai product listings at the time of checking, in US dollars, and the welcome-offer mechanics are summarised from the site's own terms. Prices, edits and stock move with the season, so the figure on the product page applies.</p>
+        <p style="font-size:13px;color:#888;">Simkhai 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/c5d6w0jL3xAHYTm2VOT5_aLf_aOpdX47_bNLwHnwLiOSusx6CDoPLA7KcNEi7fJ_bNU4s4Dlxm0aUUf1q47_acTOPBjeiwURm7NSfL6zopqwaxA_c_c?url=https%3A%2F%2Fsimkhai.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

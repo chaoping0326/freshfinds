@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ignition for bookkeepers: price first, proposal second | FreshFinds</title>
+    <meta name="description" content="Most proposal problems are pricing problems in disguise. How to set up pricing, proposals and payments in Ignition, in the order that gets invoices paid.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 10 de junho de 2026 | Categoria: Lifestyle</div>
+    <h1>Ignition for bookkeepers: price first, proposal second</h1>
+
+    <div class="article-body">
+        <p>Most bookkeeping and advisory firms do not have a proposal problem. They have a pricing problem that arrives disguised as a proposal problem. The symptom is familiar: a client says yes and you feel relief rather than satisfaction, or a proposal sits unanswered for three weeks while you quietly hope it dies. Both are signals that the price was set by feel, and that the document meant to explain it had nothing to explain. Fix the order of the work — price, then proposal, then collection — and the rest of the workflow gets simpler.</p>
+        <h2>The order that works</h2>
+        <p>Ignition is built around the sequence from prospect to paid, with pricing, proposals, e-signature and payments in one line. That matters less as a feature list than as a constraint on how you work: you cannot skip the pricing step and hope the proposal carries it. Decide the number before you open the proposal, and the document becomes a short explanation instead of a negotiation.</p>
+        <table>
+            <thead><tr><th>Step</th><th>What it locks in</th><th>What breaks without it</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Price the service</td><td>A number you can defend in one sentence</td><td>Every proposal turns into a bespoke quote</td></tr>
+            <tr>
+            <td>Build the proposal</td><td>Scope, inclusions and the fee in one place</td><td>Clients compare on price alone, because scope is missing</td></tr>
+            <tr>
+            <td>Send for signature</td><td>A dated record of what was agreed</td><td>Work starts before anything is signed</td></tr>
+            <tr>
+            <td>Collect payment</td><td>A payment schedule attached to the engagement</td><td>Chasing becomes a monthly manual task</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/db3c6anDRI7hTTsKYeDrEl6fNuq10INEW_avgD5X89O6Md84FKXTW9Ev1cSmtUcIrLXaR2XRYOOovPojKOooulUevCbjJgl1ce_bkNXuKIzQ_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ignitionapp</a>.</p>
+        <p>Read the middle column as a chain. If the price is vague, the proposal has to hedge; if the proposal hedges, the signature is delayed; if the signature is delayed, the payment schedule starts late. Almost every slow month in a service firm traces back to the first row of that table.</p>
+        <h2>A proposal is a pricing document</h2>
+        <p>The reason proposals get rewritten endlessly is that they carry two jobs at once: they describe what the client gets, and they justify what it costs. Those two jobs belong together, but only if the scope is written in the client's language rather than the firm's. "Monthly bookkeeping" describes an activity. "Books closed by the tenth, reconciled, with a monthly summary call" describes an outcome, and an outcome can be priced without argument. When the scope is written as outcomes, the fee stops looking arbitrary, and the option to raise it later stops feeling like a confrontation.</p>
+        <p>The same logic applies to tiers. If you offer three levels, make the middle one the one you want most clients to choose, and make the difference between levels something the client can feel — response time, reporting depth, the number of calls. A tier that differs only in price is not a tier, it is a test of how much the client likes you.</p>
+        <h2>Getting paid is a workflow</h2>
+        <p>Payment is where most firms still work manually, and where the software earns its place. A payment schedule attached to the engagement at signature turns collection from a monthly memory exercise into a default. The practical rule: never sign an engagement without a collection date attached to it. A proposal signed in March with no schedule attached will be invoiced in April, chased in May, and discounted in June.</p>
+        <h2>What 8,500 businesses actually tells you</h2>
+        <p>The site notes that more than 8,500 service-based businesses use the product, and it names a feature called Price Insights. Neither the number nor the feature makes your pricing correct. What they do tell you is that the workflow is not exotic: your peers are running proposals and payment schedules in the same shape, which makes peer pricing comparable and your own hesitation less special. Use it as a reference point, not as an answer.</p>
+        <h2>Set this up in week one</h2>
+        <ul>
+            <li>One service catalogue with your three most common engagements, each with a fixed fee and a written scope — no hourly fallback hidden in the notes.</li>
+            <li>A proposal template whose first page states the outcome and the fee, and whose second page lists what is not included.</li>
+            <li>A payment schedule attached to every engagement, with the first instalment due at signature rather than after the first month.</li>
+            <li>One pipeline board that shows proposal status honestly, including the ones you are waiting on rather than the ones you have won.</li>
+            <li>A single place where the signed proposal and the payment record live together, so the March conversation can be answered in April.</li>
+        </ul>
+        <h2>Automate follow-up, not judgement</h2>
+        <p>The two things genuinely worth automating are the boring ones: reminders on unsigned proposals, and reminders on unpaid instalments. Both are predictable, both are easy to forget, and neither requires taste. What is not worth automating is the conversation about scope. An automatic nudge after four days is helpful; an automatic proposal generated from a price list without looking at the client's books is how firms end up delivering work they never priced.</p>
+        <blockquote><p>"Ignition allowed us to more than double our revenue. It's replaced and sped up the proposal and sales process and we can scale the number of proposals we send out."</p></blockquote>
+        <p>That quote is instructive for what it does not say. It does not claim the software found the clients or set the prices. It says the process got faster and the volume became manageable — which is what a workflow tool can honestly promise, and what a firm should expect from it.</p>
+        <h2>What it costs to start</h2>
+        <p>The page advertises getting started as simple and free, and the price shown is 0 dollars, so the honest way to evaluate it is to build one real proposal rather than a demo. Take a client you already know, price the work in the tool, send it, and see whether the document reads the way you would explain it on a call. If it does, the rest of the setup is copying the pattern; if it does not, the problem is the scope wording, and no tool will fix that.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/db3c6anDRI7hTTsKYeDrEl6fNuq10INEW_avgD5X89O6Md84FKXTW9Ev1cSmtUcIrLXaR2XRYOOovPojKOooulUevCbjJgl1ce_bkNXuKIzQ_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">Start free with Ignition</a></p>
+        </div>
+        <p>Then set a review date, eight weeks out, and look at three numbers: how many proposals went out, how many were signed, and how many instalments arrived without a manual chase. Those three numbers describe the health of the practice better than any dashboard built to impress you.</p>
+        <p style="font-size:13px;color:#888;">Ignitionapp 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/db3c6anDRI7hTTsKYeDrEl6fNuq10INEW_avgD5X89O6Md84FKXTW9Ev1cSmtUcIrLXaR2XRYOOovPojKOooulUevCbjJgl1ce_bkNXuKIzQ_c_c?url=https%3A%2F%2Fwww.ignitionapp.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

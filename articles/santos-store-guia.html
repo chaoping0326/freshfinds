@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santos Store: tamanho e política de troca antes de encher o carrinho | FreshFinds</title>
+    <meta name="description" content="Um roteiro de compra em três etapas — cenário, tamanho e regra de troca — para escolher roupa na Santos Store sem depender de sorte e sem devolver depois.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 5 de novembro de 2026 | Categoria: Fashion</div>
+    <h1>Santos Store: tamanho e política de troca antes de encher o carrinho</h1>
+
+    <div class="article-body">
+        <p>Quase toda devolução de roupa comprada online nasce de uma pergunta que ficou sem resposta antes do pagamento. Não é o preço, não é a cor: é o tamanho e o que acontece se ele não servir. A Santos Store é uma loja brasileira de moda, e como qualquer vitrine online ela só mostra o que a foto permite mostrar. Por isso, o caminho mais curto entre a peça vista na tela e a peça usada no corpo tem três etapas na ordem certa: o cenário, o tamanho e a regra de troca.</p>
+        <h2>Comece pelo cenário, não pela vitrine</h2>
+        <p>Antes de abrir a categoria, escreva três usos concretos para os próximos três meses. Trabalho, fim de semana, uma ocasião específica — aniversário, viagem, formatura. Cada uso pede um tipo de tecido, um comprimento e um grau de formalidade, e é isso que elimina metade da vitrine sem esforço. Uma peça que resolve três cenários vale mais do que três peças que resolvem um cenário cada.</p>
+        <p>O segundo filtro é a manutenção. Peça que exige lavagem delicada, que amassa no carro ou que desbota na primeira lavagem é uma peça que você vai usar menos do que imaginou. Se a composição do tecido não estiver clara no anúncio, vale procurar a informação antes de decidir — a ficha do produto costuma trazer composição e instruções de cuidado.</p>
+        <h2>Tamanho: meça o corpo, não a etiqueta</h2>
+        <p>Tamanho de roupa não é uma verdade universal. A mesma etiqueta M convive com modelagens diferentes na mesma loja, e a única forma de acertar é medir o próprio corpo com fita métrica e comparar com a tabela publicada na página do produto. Faça isso uma vez, anote os números e guarde: a próxima compra passa a levar dois minutos em vez de duas dúvidas.</p>
+        <ul>
+            <li>Busto ou tórax: passe a fita pelas costas e pela parte mais cheia da frente, sem apertar.</li>
+            <li>Cintura: meça na parte mais estreita do tronco, sem prender a respiração.</li>
+            <li>Quadril: na parte mais larga, com os pés juntos e a fita paralela ao chão.</li>
+            <li>Comprimento: de um ombro até o ponto onde você quer que a peça termine, comparando com uma peça parecida que já funciona.</li>
+            <li>Entre dois tamanhos: escolha o maior quando o tecido não tiver elasticidade, e o menor quando a modelagem for ampla.</li>
+        </ul>
+        <h2>A tabela de medidas só vale se você medir do jeito certo</h2>
+        <p>A tabela descreve a peça, não o corpo. Ela costuma trazer medidas como largura do busto, cintura e comprimento total, tomadas com a peça deitada. Isso significa que a comparação útil é entre a sua medida e a medida da peça, e não entre a sua medida e o número que você usa em outra marca. Se o anúncio trouxer a modelagem da modelo e o tamanho que ela veste, use isso como referência de caimento, nunca como prova de que o seu tamanho é aquele.</p>
+        <h2>O que a foto esconde</h2>
+        <p>Foto de moda é feita com luz, clipe e postura. Três coisas mudam o resultado no corpo real: a espessura do tecido — que decide se a peça marca ou disfarça —, o forro, que separa uma peça de festa de uma peça de trabalho, e o comprimento real, que costuma ser mais curto ou mais longo do que a imagem sugere. Vale ler a descrição linha por linha e comparar com uma peça parecida que você já tem e veste bem.</p>
+        <h2>A política de troca é parte da decisão de compra</h2>
+        <p>Antes de pagar, abra a página de trocas e devoluções da própria loja e responda a quatro perguntas: qual é o prazo, quem paga o frete da troca, o que é preciso devolver junto com a peça — etiqueta, embalagem, nota — e quais itens ficam fora da regra. As respostas estão na página da loja e podem mudar; confira na data da compra, não na lembrança de uma compra antiga.</p>
+        <table>
+            <thead><tr><th>Etapa</th><th>Pergunta a responder</th><th>Por que ela trava a compra</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cenário</td><td>Para qual compromisso real essa peça vai?</td><td>Peça sem destino vira peça parada</td></tr>
+            <tr>
+            <td>Medida</td><td>Meus números batem com a tabela do anúncio?</td><td>A tabela vence o palpite e o tamanho habitual</td></tr>
+            <tr>
+            <td>Modelagem</td><td>O tecido marca, amassa ou cede?</td><td>É o que decide se a peça é usada toda semana</td></tr>
+            <tr>
+            <td>Troca</td><td>Qual é o prazo e quem paga o frete?</td><td>Muda o custo real de errar o tamanho</td></tr>
+            <tr>
+            <td>Frete</td><td>O prazo de entrega chega antes da data que importa?</td><td>Compra que chega depois não serve</td></tr>
+            <tr>
+            <td>Saldo</td><td>A peça em promoção tem troca?</td><td>Preço menor com troca restrita é risco</td></tr>
+            <tr>
+            <td>Registro</td><td>Guardei número do pedido e etiqueta?</td><td>Sem isso, a troca trava no atendimento</td></tr>
+            </tbody>
+        </table>
+        <p>Toda a coleção e os preços atuais: <a href="https://app.partnermatic.com/track/525fu_adWhfSs_agqrgNqg1CXbG_b1XluEkgkLAhU2oGmmyg293skeexIpbyE8cWzmCbbkjnY28RvYZoGQ9RUrIbmAq48NmaqkYQzew4bsagw_c_c?url=https%3A%2F%2Fwww.santosstore.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Comprar na Santos Store</a>.</p>
+        <h2>Frete, prazo e a data que importa</h2>
+        <p>Se a peça tem data — uma festa, uma viagem, um primeiro dia —, o prazo de entrega é parte do produto. Confira o prazo informado para o seu CEP, some alguns dias de folga e só então decida. Comprar com pressa costuma custar duas vezes: uma no frete mais caro e outra na troca que não chega a tempo. E confira o endereço antes de finalizar, porque endereço errado é o motivo mais banal de uma entrega perdida.</p>
+        <h2>Um checklist antes de pagar</h2>
+        <ul>
+            <li>O uso está definido e a peça combina com pelo menos três coisas que você já tem.</li>
+            <li>Você mediu o corpo e comparou com a tabela do anúncio, não com o seu tamanho habitual.</li>
+            <li>A composição e o cuidado estão claros, e você aceita a manutenção que eles exigem.</li>
+            <li>A política de troca foi lida hoje, com prazo e regra de frete.</li>
+            <li>O prazo de entrega cabe na data que importa, com folga.</li>
+            <li>O carrinho tem uma peça por decisão, não três cores da mesma dúvida.</li>
+        </ul>
+        <h2>Resumo em cinco linhas</h2>
+        <p>Defina o cenário e corte a vitrine pela metade. Meça o corpo uma vez e anote. Compare com a tabela da peça, não com a etiqueta que você usa em outra loja. Leia a política de troca na data da compra. E deixe o preço decidir por último, quando o tamanho e a troca já estiverem resolvidos.</p>
+        <blockquote><p>Tamanho errado não é azar: é uma etapa que ninguém conferiu antes de pagar.</p></blockquote>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/525fu_adWhfSs_agqrgNqg1CXbG_b1XluEkgkLAhU2oGmmyg293skeexIpbyE8cWzmCbbkjnY28RvYZoGQ9RUrIbmAq48NmaqkYQzew4bsagw_c_c?url=https%3A%2F%2Fwww.santosstore.com.br%2F" target="_blank" rel="sponsored nofollow noopener">Comprar na Santos Store</a></p>
+        </div>
+        <p>Tamanhos, cores, prazos e regras de troca mudam com o tempo, então confirme as condições na página do produto e na página de trocas antes de finalizar o pedido.</p>
+        <p style="font-size:13px;color:#888;">Santos Store 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/525fu_adWhfSs_agqrgNqg1CXbG_b1XluEkgkLAhU2oGmmyg293skeexIpbyE8cWzmCbbkjnY28RvYZoGQ9RUrIbmAq48NmaqkYQzew4bsagw_c_c?url=https%3A%2F%2Fwww.santosstore.com.br%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blade & Rose: Three Pairs Clear the Threshold | FreshFinds</title>
+    <meta name="description" content="Blade & Rose sells children's leggings at $20 across licensed and illustrated prints. How to build a rotation, why three pairs beat one outfit, and what to add.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 2 de outubro de 2026 | Categoria: Lifestyle</div>
+    <h1>Blade & Rose: Three Pairs Clear the Threshold</h1>
+
+    <div class="article-body">
+        <p>Children do not wear outfits, they wear rotations. The same four or five garments get reached for every week and everything else sits folded, which is why a drawer full of single statement pieces so often goes unworn. Blade & Rose is built around that reality rather than against it: the leggings are all <strong>$20</strong>, they come in enough prints to keep a child interested, and the free-shipping line sits at <strong>$50</strong>, which is three pairs. The store is effectively telling you how it wants to be bought.</p>
+        <h2>The Legging Is the Unit</h2>
+        <p>Almost the whole range is organised around one garment at one price. <strong>Gruffalo Outdoor Adventure Leggings</strong>, <strong>Bonnie Highland Cow Leggings</strong>, <strong>Hamish Highland Cow Leggings</strong>, <strong>Kenzie the Puffin Leggings</strong>, <strong>Peter Rabbit Neutral Leggings</strong> and <strong>Batman Get Ready Leggings</strong> are all <strong>$20.00</strong>, and the <strong>Neutral Highland Cow Leggings</strong> sits in the same bestselling group. That flat pricing is the most useful thing about the shop: it means you can build a rotation without doing arithmetic per item, and it means the only real decision is which prints, in what order.</p>
+        <p>The neutral options are worth pointing out separately. A licensed print is chosen by the child and a neutral print is chosen by the adult, and a rotation needs both, because the neutral pair is the one that goes with everything and the licensed pair is the one that gets the child dressed without an argument. A drawer with three licensed pairs and no neutral is a drawer that fails on the mornings when nothing matches.</p>
+        <h2>Licences Do a Job Parents Cannot</h2>
+        <p>The licensed prints are not just decoration. <strong>Gruffalo</strong>, <strong>Peter Rabbit</strong>, <strong>Batman</strong> and the <strong>Harry Potter Hedwig</strong> design each let a child choose their own clothes, which is the single most reliable way to end a dressing disagreement. The illustrated characters — Bonnie and Hamish the Highland Cows, Kenzie the Puffin — do the same job for children who are attached to animals rather than to films. If you are buying for a child you do not know well, the licensed pair is the safer gift, because the character does the work of knowing their taste.</p>
+        <h2>Three Pairs Beat One Outfit</h2>
+        <p>The maths here is unusually clear. One pair at <strong>$20</strong> leaves you <strong>$30</strong> short of free shipping and gives a child one option. Three pairs at <strong>$60</strong> clear the <strong>$50</strong> line and give a week's rotation, which is the amount of clothing that actually changes how often you do laundry. Compare that with the <strong>Preston the Bear Outfit (3PC)</strong>: a three-piece outfit is one look, and if the child outgrows or dislikes any part of it, the whole thing stops being worn. Three separate pairs are three independent chances to be worn.</p>
+        <table>
+            <thead><tr><th>Buy</th><th>What you get</th><th>Price</th><th>Why it works</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>One pair</td><td>One look</td><td>$20</td><td>A test purchase</td></tr>
+            <tr>
+            <td>Three pairs</td><td>A weekly rotation, free shipping</td><td>$60</td><td>Clears the $50 line</td></tr>
+            <tr>
+            <td>Two pairs plus socks</td><td>Rotation plus a small add-on</td><td>$40 plus socks</td><td>Fills the gap cheaply</td></tr>
+            <tr>
+            <td>3PC outfit</td><td>One complete look</td><td>On page</td><td>Gifting, not rotation</td></tr>
+            <tr>
+            <td>Top plus leggings</td><td>Two-thirds of an outfit</td><td>On page</td><td>Best with a neutral pair</td></tr>
+            <tr>
+            <td>Bib or socks</td><td>An add-on</td><td>On page</td><td>Useful gap filler</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d352lj0ohqkIKq90lw4n8B4Jj1qwoKR2k2R_a_bL9UJLROcwnTsD58lZyNcRrDwAJnHKyjTQG9WlQZvQQczqebglbNj3OAzvf1kQE0miVlPg_c_c?url=https%3A%2F%2Fbladeandrose.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Bladeandrose</a>.</p>
+        <h2>Sizing and the Growth Problem</h2>
+        <p>Children's clothing fails at the waist and the ankle before it fails anywhere else, and leggings are the garment that copes with both. That is the argument for buying the size the child is growing into rather than the size they measure today: a legging that is slightly long can be cuffed and a waist that is slightly loose still stays up, whereas a top that is too big simply looks wrong. The <strong>easy returns and exchanges</strong> policy makes the guess cheaper, so the sensible move is to order the size up and return it if it is clearly a season away.</p>
+        <h2>Tops, Bibs and the Small Add-Ons</h2>
+        <p>The rest of the range exists to complete the leggings rather than to compete with them. A top — the <strong>Jemima Puddle-Duck Top</strong> or the <strong>Zog Top</strong> — turns a pair into an outfit, and a bib such as <strong>Maple the Dino Bib</strong> or a pair of <strong>Zog Socks</strong> is the kind of small item that closes the gap to the shipping threshold without adding something the child will not wear. The <strong>Collections</strong> section is where these are grouped by theme, which is the fastest way to match a top to a print you have already bought.</p>
+        <h2>Building the Drawer</h2>
+        <ul>
+            <li>Start with three pairs at $20 each: one neutral, one animal, one licensed character.</li>
+            <li>Stop at three unless a fourth print is clearly a favourite, since three already clears free shipping.</li>
+            <li>Add a top only for the pairs the child reaches for most, not for all of them.</li>
+            <li>Use socks or a bib to close a small gap to the $50 line instead of a fourth pair.</li>
+            <li>Buy the size up and use the returns policy rather than guessing between two sizes.</li>
+        </ul>
+        <blockquote><p>A child needs three pairs of leggings and one character they chose. Everything else in the drawer is a nice extra.</p></blockquote>
+        <h2>Where the Store Is Thin</h2>
+        <p>This is a leggings-led range and it is honest about it. The tops, bibs and outfits are supporting pieces rather than a full wardrobe, so anyone looking for coats, shoes or a complete outfit from one place will need to shop elsewhere for the rest. What the range does well is repeat one garment across many prints at a single price, which is exactly what a parent rebuilding a drawer actually needs. Treat it as the leggings shop, not the children's clothing shop, and it is hard to go wrong.</p>
+        <h2>The Order to Buy In</h2>
+        <p>Pick three prints — one neutral, one animal, one licence — and order them together so the <strong>$50</strong> threshold is met without a filler. Wear them for a month before buying anything else, because that is when you learn which prints the child actually reaches for and whether the sizing guess was right. The second order, if there is one, is a top or a bib for the pair that gets worn most, and a fourth pair in the size up.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/d352lj0ohqkIKq90lw4n8B4Jj1qwoKR2k2R_a_bL9UJLROcwnTsD58lZyNcRrDwAJnHKyjTQG9WlQZvQQczqebglbNj3OAzvf1kQE0miVlPg_c_c?url=https%3A%2F%2Fbladeandrose.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Blade & Rose</a></p>
+        </div>
+        <p>Three pairs at $20 each is the whole strategy: it clears free shipping, covers a week, and tells you which prints earn a place in the next order. Start there rather than with a single outfit.</p>
+        <p style="font-size:13px;color:#888;">Bladeandrose 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d352lj0ohqkIKq90lw4n8B4Jj1qwoKR2k2R_a_bL9UJLROcwnTsD58lZyNcRrDwAJnHKyjTQG9WlQZvQQczqebglbNj3OAzvf1kQE0miVlPg_c_c?url=https%3A%2F%2Fbladeandrose.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

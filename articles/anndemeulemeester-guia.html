@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ann Demeulemeester: Start at the Jacket, Finish at the Jewelry | FreshFinds</title>
+    <meta name="description" content="Four shelves, one order. Why the jacket anchors the wardrobe, what layers under the ready-to-wear, how footwear sets the line, and why jewelry comes last.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 16 de outubro de 2026 | Categoria: Lifestyle</div>
+    <h1>Ann Demeulemeester: Start at the Jacket, Finish at the Jewelry</h1>
+
+    <div class="article-body">
+        <p>Ignore the Highlights shelf for a moment. On the Ann Demeulemeester women's page it is the first thing the eye lands on and the least useful place to start, because Highlights mixes jackets, jewelry and ready-to-wear into one editorial edit. An edit is a suggestion about how pieces combine. It is not an order in which to buy them, and buying it as one is how a wardrobe ends up with a beautiful necklace and nothing to wear it over.</p>
+        <h2>Four Shelves, One Wardrobe</h2>
+        <p>The shop is organised into jackets, women's ready-to-wear, footwear and jewelry. That is not four shops; it is four decisions in a fixed sequence. The jacket decides the shoulder and the length. The ready-to-wear decides what sits underneath. The footwear decides where the hem lands. The jewelry decides how much is enough. Get the sequence wrong and each piece fights the others, which is why a single jacket can look wrong over four different outfits and right over the fifth.</p>
+        <h2>The Jacket Is the Anchor</h2>
+        <p>A tailored jacket is the most expensive thing to get wrong and the most useful thing to get right, because it sets the silhouette every other layer answers to. Three things matter more than the label size: the shoulder seam, which should end where your shoulder ends and not beyond it; the length, which decides whether a skirt reads short or long; and the amount of room through the body, which decides whether a knit can live under it. Try a jacket over the thickest thing you own, because a jacket that only works over a shirt is a jacket for two months of the year.</p>
+        <h2>Ready to Wear: What Goes Under</h2>
+        <p>The ready-to-wear shelf exists to serve the jacket, and the useful question is not which dress is prettiest but which pieces keep their line when a jacket is added. Thin layers do that; volume does not. A close-fitting knit, a straight trouser, a slip dress with no structure at the waist - those are the pieces that let a jacket do its work. Buy one layer that fits under the jacket and one that stands alone in warm weather, and the shelf stops feeling like a list of separate outfits.</p>
+        <h2>Footwear Decides the Line</h2>
+        <p>The footwear shelf is where a wardrobe becomes coherent or stops being coherent, because the shoe changes the hem by two or three centimetres in the eye even when nothing else has moved. A heavy boot pulls a long jacket toward the street; a flat, low shoe keeps it formal; a pointed shape extends the line of a straight trouser. Decide the shoe before the hem is altered, not after, since a tailor can only take a trouser up, never back down.</p>
+        <h2>Jewelry Last, and Why</h2>
+        <p>Jewelry is the shelf people reach for first because it is the cheapest way into a designer wardrobe and the easiest thing to buy on impulse. It is also the shelf with the least effect on whether an outfit works. One piece that repeats in your week beats five that each need their own occasion: a narrow chain, a signet, a single earring. Buy it after the jacket and the shoe, when you can see what the outfit is missing rather than what would photograph well.</p>
+        <h2>What Each Shelf Actually Changes</h2>
+        <table>
+            <thead><tr><th>Shelf</th><th>What it changes</th><th>Buy it first if</th><th>Leave it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Jackets</td><td>Shoulder, length, formality</td><td>You have nothing that holds a line</td><td>You already own a dark tailored jacket</td></tr>
+            <tr>
+            <td>Ready to wear</td><td>What sits under the jacket</td><td>You layer the same three pieces weekly</td><td>You have nothing to layer over</td></tr>
+            <tr>
+            <td>Footwear</td><td>Where the hem lands</td><td>You are altering a trouser</td><td>You have not chosen the jacket</td></tr>
+            <tr>
+            <td>Jewelry</td><td>How much is enough</td><td>One piece would finish five outfits</td><td>You are buying to enter the brand</td></tr>
+            <tr>
+            <td>Highlights</td><td>Nothing on its own</td><td>You already own the four others</td><td>You are still choosing</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/baa1M8PwbLYZKqXJNvKLgfdqvTCM5bLOkQ09E9nduupNxZnAb5DTdw95vBx4b1D0upXVYjoZSCpNbkjrmyPorFvNao_byzpRY_a6Uf58XnQQ_c_c?url=https%3A%2F%2Fwww.anndemeulemeester.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Anndemeulemeester</a>.</p>
+        <p>Read the table from the top. If two rows are already true for you, skip them and start at the third. That is the whole method: the shelf you can answer is not the shelf you should buy from.</p>
+        <h2>Sizing, Alteration and the Length Question</h2>
+        <p>Tailoring is not a size correction; it is part of the purchase. A jacket that fits the shoulder and is slightly wide through the body can be taken in, and a trouser that fits the waist can be shortened. A jacket that is too narrow in the shoulder cannot be fixed, and a trouser that is too tight through the seat will not be rescued by a hem. So buy for the part that cannot be altered and alter the part that can, then budget for the alteration in the same decision as the price.</p>
+        <ul>
+            <li>Check the shoulder seam before anything else; it cannot be moved.</li>
+            <li>Sit down in the jacket and see whether the hem rises past the waist.</li>
+            <li>Try the trouser with the shoe you intend to wear, not in bare feet.</li>
+            <li>Ask what an alteration will cost before you commit to the hem.</li>
+            <li>Buy the neutral layer first, the statement layer second.</li>
+        </ul>
+        <h2>What Not to Buy</h2>
+        <p>Do not buy a second jacket in the same weight and colour as the first, however good the first one is. Do not buy a statement piece before the base layer that supports it exists. And do not buy jewelry as a substitute for the jacket you actually wanted: the necklace will be worn twice and the jacket would have been worn weekly, which is the difference between a purchase and a souvenir.</p>
+        <blockquote><p>The jacket sets the shoulder, the shoe sets the hem, and everything else is a decision about how much.</p></blockquote>
+        <h2>The Order</h2>
+        <p>Jacket, then the layer under it, then the shoe, then the jewelry, then the editorial pieces on Highlights. That order costs nothing and saves the most, because each purchase is made with the previous one already in the wardrobe. Prices, sizes and stock are listed per piece on each product page, and the tailored pieces in particular run out in the middle sizes first.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/baa1M8PwbLYZKqXJNvKLgfdqvTCM5bLOkQ09E9nduupNxZnAb5DTdw95vBx4b1D0upXVYjoZSCpNbkjrmyPorFvNao_byzpRY_a6Uf58XnQQ_c_c?url=https%3A%2F%2Fwww.anndemeulemeester.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Ann Demeulemeester</a></p>
+        </div>
+        <p>Fit varies between jackets and between seasons, and alterations are the buyer's own arrangement - check the product page for sizing and the current price before you plan a wardrobe around one piece.</p>
+        <p style="font-size:13px;color:#888;">Anndemeulemeester 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/baa1M8PwbLYZKqXJNvKLgfdqvTCM5bLOkQ09E9nduupNxZnAb5DTdw95vBx4b1D0upXVYjoZSCpNbkjrmyPorFvNao_byzpRY_a6Uf58XnQQ_c_c?url=https%3A%2F%2Fwww.anndemeulemeester.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

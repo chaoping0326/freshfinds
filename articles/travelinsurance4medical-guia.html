@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Insurance With a Medical Condition: Choosing Cover | FreshFinds</title>
+    <meta name="description" content="Single trip or annual, screening, and the Defaqto rating explained: how to compare medical travel insurance before you pay for cover you cannot use.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 24 de marco de 2026 | Categoria: Travel</div>
+    <h1>Travel Insurance With a Medical Condition: Choosing Cover</h1>
+
+    <div class="article-body">
+        <p>Most travel insurance is sold on price. Medical travel insurance is sold on a screening questionnaire, and the answers you give there decide whether the policy you just compared is the policy you actually bought. That is the first thing to understand about this market: the headline premium is a number produced by a list of conditions, not a shelf price. Travel Insurance 4 Medical builds its whole site around that step, so the useful way to shop it is to decide what kind of trip you are taking before you ask for a number.</p>
+        <h2>Decide the Shape of the Trip First</h2>
+        <p>The site separates cover into single trip, annual, medical, backpacker, winter sports and cruise. Each one answers a different question, and buying the wrong shape is the most common expensive mistake — an annual policy for one holiday costs more than a single trip, and a single trip policy cannot cover a second holiday you book later. The distinction that matters most is trip count, not destination. If you take two or three trips a year, the annual policy pays for itself; if you take one, it does not.</p>
+        <h2>Six Policies, Six Different Jobs</h2>
+        <table>
+            <thead><tr><th>Policy</th><th>What the page says it covers</th><th>Choose it when</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Single trip</td><td>One-off trip, travel lovers aged up to 79</td><td>You have one holiday booked</td></tr>
+            <tr>
+            <td>Annual</td><td>Multiple holidays, up to 31 days per trip</td><td>You travel more than once a year</td></tr>
+            <tr>
+            <td>Medical</td><td>Hundreds of different conditions</td><td>A declared condition is the reason you are shopping</td></tr>
+            <tr>
+            <td>Backpacker</td><td>Specialist cover for a long trip</td><td>The trip is measured in months, not nights</td></tr>
+            <tr>
+            <td>Winter sports</td><td>Specialist policies for the piste</td><td>Skiing or snowboarding is the point of the trip</td></tr>
+            <tr>
+            <td>Cruise</td><td>Missed ports, cabin confinement and more</td><td>You are sailing, not flying to a resort</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/6ff4zTHxiyrpd5yyX8jnEF2Fezi3PF0NavdNLcxje0NYlCf5IJnDM_a1cbNKF6zDy33sRD1qRpngChe0QiMFM4nVH2gFrdY0cW_a_aZVHcQ8A_c_c?url=https%3A%2F%2Fwww.travelinsurance4medical.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Travelinsurance4medical</a>.</p>
+        <p>The cruise row is the one people skip and later regret: missed ports and cabin confinement are not standard clauses on a beach policy, so they have to be bought deliberately.</p>
+        <h2>What Screening Actually Asks</h2>
+        <p>The screening system asks how a condition is managed, not just what it is called. That is a more sensible question than a tick-box list, because two people with the same diagnosis can be in very different places. Answer it precisely. A vague answer produces either a higher premium than you need or, worse, a policy that does not match your circumstances. Cover for the loss or theft of prescribed medication is described on the page, which is a detail worth checking against your own trip: medication in a checked bag is the classic claim that goes wrong, and a policy that covers the loss of it still expects you to have packed it sensibly. The same goes for the 24/7 emergency medical assistance helpline — it is a line to call before you pay a hospital bill, not after, so save the number before you fly.</p>
+        <h2>What to Have Ready Before You Quote</h2>
+        <ul>
+            <li>The exact name of each condition and how it is currently managed, including medication names.</li>
+            <li>Travel dates and the number of days per trip, since annual cover caps days per trip at 31.</li>
+            <li>The age of every traveller, because the single trip product stops at 79.</li>
+            <li>Whether the trip involves winter sports or a cruise, which are separate products.</li>
+            <li>Whether you need prescribed medication covered for loss or theft.</li>
+            <li>A note of the quote reference, so a phone call can pick up where the website stopped.</li>
+        </ul>
+        <h2>The Ratings, and What They Do Not Tell You</h2>
+        <p>The page carries a Defaqto five-star rating for its Superior policies and an Insurance Choice Awards finalist badge for 2025, plus a Trustpilot score of 4.8 from 22,302 reviews. Those are useful signals about claims handling and policy depth, and they are not signals about price. A five-star policy can still be the wrong policy if the excess or the medical warranty does not fit your trip. Read the rating as a floor, then read the policy wording for the parts that decide a claim.</p>
+        <h2>Who Is Behind the Quote</h2>
+        <p>The parent company is Rothwell & Towler, a family business since 1973, and the page states that it was influential in creating the first travel insurance policy for people living with HIV. That history is why the screening exists in the form it does. There is a UK call centre on 0345 90 80 121, open 09:00 to 17:00 Monday to Friday, and a quote can be completed online or by phone in under ten minutes. For a condition that does not fit a dropdown, the phone is the faster route.</p>
+        <blockquote><p>Compare the wording, not the badge: the rating tells you the policy is serious, not that it fits your trip.</p></blockquote>
+        <h2>Two Situations the Site Handles Differently</h2>
+        <p>If the government has advised against travel to your destination, the page says cover may still be possible through its Battleface partnership — worth reading before you assume the trip is uninsurable. If you cannot find suitable cover at all, the site points to the Money & Pensions Service directory of medical travel insurance specialists on 0800 138 7777. Neither route is a substitute for a quote, but both are better than travelling uninsured because one questionnaire said no.</p>
+        <h2>The Order to Do This In</h2>
+        <p>Write down the trip shape, list the conditions and their management, then get one quote online and, if the condition is complicated, one by phone. Compare the two on total cost including excess, not on the monthly-looking figure. Check the medical warranty, the medication clause and the cruise or winter sports add-on before paying. If the quote throws up an exclusion you do not understand, ask about it before you pay, because an exclusion is far cheaper to discuss at a desk than to discover in a hospital abroad. Premiums are produced by the quote rather than listed on the page, so the same trip can price differently depending on how the screening is answered — which is the whole reason to answer it carefully.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/6ff4zTHxiyrpd5yyX8jnEF2Fezi3PF0NavdNLcxje0NYlCf5IJnDM_a1cbNKF6zDy33sRD1qRpngChe0QiMFM4nVH2gFrdY0cW_a_aZVHcQ8A_c_c?url=https%3A%2F%2Fwww.travelinsurance4medical.co.uk" target="_blank" rel="sponsored nofollow noopener">Get a quote from Travel Insurance 4 Medical</a></p>
+        </div>
+        <p>Policy features, limits and eligibility are stated on the site and in the policy wording, and they can change, so confirm the current terms before you buy.</p>
+        <p style="font-size:13px;color:#888;">Travelinsurance4medical 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/6ff4zTHxiyrpd5yyX8jnEF2Fezi3PF0NavdNLcxje0NYlCf5IJnDM_a1cbNKF6zDy33sRD1qRpngChe0QiMFM4nVH2gFrdY0cW_a_aZVHcQ8A_c_c?url=https%3A%2F%2Fwww.travelinsurance4medical.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

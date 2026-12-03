@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brixton: Build the Week Around One Jacket | FreshFinds</title>
+    <meta name="description" content="The 76 Mechanics jacket, the flannel, the fleece and the caps, priced: how to build three outfits that share pieces, and what to skip at the till.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 23 de agosto de 2026 | Categoria: Lifestyle</div>
+    <h1>Brixton: Build the Week Around One Jacket</h1>
+
+    <div class="article-body">
+        <p>The Brixton range is small enough that the shopping problem is not choice but order. There is one serious jacket at 139 dollars, a technical shirt at 79, a flannel and a fleece at 89 each, a handful of tops between 30 and 45, and three caps spread from 30 to 65. Bought at random that is a pile. Bought in the right order it is a week of outfits that share pieces. The difference is deciding which single item the rest of the wardrobe has to work with, and at this price spread the honest answer is the 76 Mechanics Jacket.</p>
+        <h2>One Jacket, Then Everything Else</h2>
+        <p>Start with the 76 Mechanics Jacket in Washed Navy at 139 dollars. It is the most expensive thing in the range and it is the piece that sets the palette: washed navy goes with off-white, sand, heather grey and the browns in the Journey line without arguing with any of them. Once that is fixed, every other purchase has a test to pass — does it work under or over the jacket? An item that fails that test may still be good, but it belongs to a different wardrobe and should wait.</p>
+        <h2>Three Builds, One Palette</h2>
+        <p>The table below is the whole range rearranged into three outfits. Each one is priced as listed on the site, and the point of the exercise is that the pieces cross over: the Crest II tee appears under both jackets, the Trails Waffle Knit works under all three, and the caps finish any of them.</p>
+        <table>
+            <thead><tr><th>Build</th><th>Pieces</th><th>Total</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Workday, cold start</td><td>76 Mechanics Jacket 139 + Crest II T-Shirt 30</td><td>169</td></tr>
+            <tr>
+            <td>Workday, layered</td><td>76 Mechanics Shirt 79 + Grade T-Shirt 30</td><td>109</td></tr>
+            <tr>
+            <td>Weekend, mild</td><td>Trademark Zip Flannel 89 + Trails Waffle Knit 45</td><td>134</td></tr>
+            <tr>
+            <td>Weekend, warmer</td><td>Journey Lightweight Shirt 79 + Straton T-Shirt 30</td><td>109</td></tr>
+            <tr>
+            <td>Cold morning</td><td>Bowery Arctic Stretch Fleece 89 + Belgrade Sweater 89</td><td>178</td></tr>
+            <tr>
+            <td>Finish</td><td>Century Barrel Snap Cap 65, or a 30 dollar cap</td><td>30 to 65</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/1843vVTXG_ayeFPm8_a9j6L411oWj3eMd9IjQxFtfwY0fNcGJ2PfpIY1GpG5aSSIpcgzjDULsvNIOnNC2HXETJLwa1V6me6VGRwVDFYdNl8Q_c_c?url=https%3A%2F%2Fwww.brixton.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Brixton</a>.</p>
+        <p>Two of those builds clear the 150 dollar free-gift threshold on their own, which is worth knowing before you start adding items to reach it. The threshold is a reason to buy the build you wanted, not a reason to invent a fourth outfit out of things you were not going to wear.</p>
+        <h2>The Mechanics Line Is the Backbone</h2>
+        <p>The 76 Mechanics Shirt at 79 dollars, in Navy with an Off White Hickory stripe, is the piece that makes the jacket look deliberate rather than thrown on. Worn under the jacket it gives the same washed navy a stripe to sit against; worn alone it is a shirt that reads as workwear without costume. The mistake is treating it as a substitute for the jacket — it is not warm enough to be the outer layer in a cold month, and the two together are the reason the line exists. If the budget only covers one, buy the jacket and take the shirt next season.</p>
+        <h2>Hats Are a Fit Problem, Not a Style Problem</h2>
+        <p>Three caps, three prices: Wish Me Luck at 30, Horsepower at 35, Century Barrel at 65. The site separates brimmed hats from the snapbacks for a reason — the brim is the part that either suits your head or does not, and no amount of correct branding fixes a brim that sits wrong. If you have never worn a flat-brimmed cap, the 65 dollar Century Barrel is an expensive place to find out. Start with the 30 dollar cap in a colour that already exists in your wardrobe, and only move up once you know the shape works.</p>
+        <h2>Four Tops, Three of Them the Same Price</h2>
+        <p>Crest II at 30 in Java, Straton at 30 in White, Grade at 30 in Navy, and Woodburn at 35 with a tailored pocket in Navy. Three of them cost the same, which makes the choice a question of what your drawer is missing rather than what you can afford. Most people own too many white tees and too few in a warm brown, so the Java Crest II is usually the more useful 30 dollars. The Woodburn's pocket is the only real design difference in the group; if you already have plain tees you like, that pocket is the reason to spend the extra five.</p>
+        <h2>What to Leave on the Page</h2>
+        <p>Skip the duplicate: a second flannel when the Trademark Zip Flannel at 89 already covers the grey layer, a second fleece when the Bowery Arctic Stretch Fleece at 89 does the same job in a different colour, and any cap bought to match a piece you have not worn yet. Skip the sale-driven add-on too — adding a 30 dollar tee to reach a threshold turns a considered 109 dollar build into a 139 dollar one you did not plan, and the free gift is rarely worth the difference.</p>
+        <ul>
+            <li>Fix the palette with the 76 Mechanics Jacket before anything else.</li>
+            <li>Check each item against the jacket: under it, over it, or not at all.</li>
+            <li>Let one build clear the 150 dollar threshold rather than adding filler.</li>
+            <li>Buy the cheapest cap first and move up only if the brim works.</li>
+            <li>Buy the tee colour your drawer actually lacks, not the third white one.</li>
+        </ul>
+        <blockquote><p>Buy the jacket that works five days a week, and let the rest of the wardrobe pass its test.</p></blockquote>
+        <h2>The Order to Buy In</h2>
+        <p>Jacket first at 139, then the shirt at 79 if you want the layered version, then one top at 30, then a cap at 30, and only then the fleece or the flannel for the colder half of the year. Done in that order, every purchase works with the ones before it, and nothing sits in a drawer waiting for the piece that would have made it usable.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/1843vVTXG_ayeFPm8_a9j6L411oWj3eMd9IjQxFtfwY0fNcGJ2PfpIY1GpG5aSSIpcgzjDULsvNIOnNC2HXETJLwa1V6me6VGRwVDFYdNl8Q_c_c?url=https%3A%2F%2Fwww.brixton.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Brixton</a></p>
+        </div>
+        <p>All prices above are the dollars listed on the site at the time of writing; colours, sizes and stock change, and the free-gift threshold and its terms are set out on the offer page, so confirm both before you check out.</p>
+        <p style="font-size:13px;color:#888;">Brixton 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1843vVTXG_ayeFPm8_a9j6L411oWj3eMd9IjQxFtfwY0fNcGJ2PfpIY1GpG5aSSIpcgzjDULsvNIOnNC2HXETJLwa1V6me6VGRwVDFYdNl8Q_c_c?url=https%3A%2F%2Fwww.brixton.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

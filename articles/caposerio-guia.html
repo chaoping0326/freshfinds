@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caposerio: cinque giacche nere, una sola scelta | FreshFinds</title>
+    <meta name="description" content="Da Colmar a Woolrich, cinque giacche nere in nylon con prezzi da 230 a 1.100 euro: come scegliere la propria, abbinare gli stivali e cosa non comprare.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 17 de agosto de 2026 | Categoria: Lifestyle</div>
+    <h1>Caposerio: cinque giacche nere, una sola scelta</h1>
+
+    <div class="article-body">
+        <p>In un guardaroba invernale la giacca è la decisione che pesa più di tutte, perché è quella che si vede addosso ogni giorno e quella che deve reggere il clima vero, non quello delle fotografie. Su Caposerio la selezione nera mette una accanto all'altra cinque giacche in nylon con prezzi che vanno da 230 a 1.100 euro, più una giacca in pelle e un cappotto in lana, seta e cashmere. Sono oggetti che sembrano simili e non lo sono: capire in quale ordine comprarli evita di ritrovarsi con due giacche che fanno lo stesso lavoro.</p>
+        <h2>Partire dal cappotto, non dalla giacca</h2>
+        <p>Il cappotto Cles di Max Mara Studio in lana, seta e cashmere è il pezzo che definisce la stagione: è quello che si indossa sopra tutto, dalle riunioni alla cena, e che decide se il resto del guardaroba può essere sportivo o deve essere formale. Se il cappotto c'è già, la giacca in nylon diventa il secondo strato per i giorni di pioggia e per il finesettimana. Se il cappotto manca, comprarlo prima della giacca è l'ordine che rende utilizzabile tutto il resto: una giacca tecnica sotto un cappotto lungo funziona, un cappotto comprato dopo una giacca tecnica spesso resta nell'armadio. Il prezzo del cappotto è indicato nella pagina del prodotto.</p>
+        <h2>La scala dei prezzi delle giacche nere</h2>
+        <p>Le cinque giacche tecniche non sono cinque gradini della stessa scala: sono risposte a esigenze diverse, e il prezzo lo dice solo in parte. La tabella le mette in fila dal prezzo più basso al più alto, con il ruolo che ciascuna può avere in un guardaroba.</p>
+        <table>
+            <thead><tr><th>Giacca</th><th>Prezzo</th><th>A cosa serve davvero</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Deluxe in nylon, Colmar</td><td>230 €</td><td>Il primo strato tecnico, senza pretese</td></tr>
+            <tr>
+            <td>A-shape in nylon, Herno</td><td>330 €</td><td>La linea più costruita, per il lavoro</td></tr>
+            <tr>
+            <td>Argyle Degradé, Fay</td><td>380 €</td><td>Il motivo al posto del colore pieno</td></tr>
+            <tr>
+            <td>Siphelle Hybrid, K-Way</td><td>429 €</td><td>Nylon elasticizzato, per muoversi</td></tr>
+            <tr>
+            <td>Luxury Artc, Woolrich</td><td>1.100 €</td><td>La più calda e la più impegnativa</td></tr>
+            <tr>
+            <td>Guya in nappa, The Jackie Leathers</td><td>865 €</td><td>Pelle: un'altra stagione, un altro uso</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/54b1ItgxbovrKrVWb96GSb0yV0wCUwV9aUhD2yxoKygj8mx33wbUPIlcjkP6xS4b2DjVSpsEir1BL16zkcrVAyYu2YKu3Y5AMEqCR_bBZcA_c_c?url=https%3A%2F%2Fwww.caposerio.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Caposerio</a>.</p>
+        <p>Il salto da 230 a 330 euro è piccolo rispetto a quello che separa la fascia media dalla Woolrich, e questo è il punto: chi compra la Colmar e poi la Herno ha speso 560 euro per due giacche che coprono lo stesso mese. Chi compra la Herno e aggiunge la Woolrich ha due giacche che coprono mesi diversi. La giacca in pelle di The Jackie Leathers, a 865 euro, non è una variante delle altre: è un capo da mezza stagione che con il nylon non si sostituisce.</p>
+        <h2>Gli stivali decidono l'inverno</h2>
+        <p>Due paia di stivali neri, entrambi in pelle: gli Jadon di Dr. Martens a 630 euro con la suola platform, e gli stivali di Via Roma 15 a 450 euro. Il criterio non è il prezzo ma il selciato che frequenti. La platform alza il piede dall'acqua e dal fango, ed è la scelta per chi cammina in città tutto l'anno; lo stivale di Via Roma 15 è più basso e più facile da portare con un cappotto lungo. Comprarli entrambi ha senso solo se hai davvero due inverni dentro lo stesso inverno, uno con la pioggia e uno con le cene.</p>
+        <h2>La borsa non è un accessorio neutro</h2>
+        <p>La Bios Baguette di Themoirè in Lurex morbido costa 900 euro ed è il pezzo più difficile da collocare, perché una borsa morbida e luminosa non sta con tutto. Va decisa dopo le scarpe, non prima: la borsa deve stare nella mano che non tiene l'ombrello, e la sua dimensione deve essere compatibile con il cappotto che hai scelto. Se il guardaroba è appena stato costruito intorno a una giacca tecnica, una baguette in Lurex è l'elemento che lo sposta su un altro registro, e va comprata sapendo di spostarlo.</p>
+        <h2>Cosa non comprare</h2>
+        <p>Tre acquisti che si pentono quasi sempre: la seconda giacca in nylon nera dello stesso peso della prima, il piumino più costoso comprato come status quando la differenza si sente solo sotto zero, e la borsa comprata prima delle scarpe. Un quarto, più sottile: il vestito in viscosa di Elisabetta Franchi a 799 euro è un capo da occasione, e comprarlo insieme a un cappotto nuovo significa pagare due volte lo stesso inverno. Se l'occasione non è in calendario, il vestito può aspettare.</p>
+        <ul>
+            <li>Decidi prima se manca il cappotto o la giacca tecnica.</li>
+            <li>Confronta le giacche per peso e per mese d'uso, non per prezzo.</li>
+            <li>Scegli fra i due stivali in base al selciato che cammini.</li>
+            <li>Compra la borsa dopo le scarpe e dopo il cappotto.</li>
+            <li>Lascia il vestito da occasione a quando l'occasione esiste.</li>
+        </ul>
+        <blockquote><p>Due giacche che coprono lo stesso mese costano più di una giacca che copre tutto l'inverno.</p></blockquote>
+        <h2>Anche il guardaroba maschile passa di qui</h2>
+        <p>Nella stessa selezione ci sono due pezzi maschili che vale la pena guardare: il top a coste di Emporio Armani a 125 euro e il tight in popeline tecnico di Fay a 289 euro. Il primo è il capo che risolve il problema del maglione sotto la giacca, il secondo è la versione sartoriale della stessa idea. Se stai costruendo il guardaroba di coppia, sono i due articoli che permettono di comprare nello stesso posto senza comprare la stessa cosa, ed è la ragione per cui il negozio funziona meglio di una boutique monomarca quando le taglie e gli stili sono due.</p>
+        <h2>In sintesi</h2>
+        <p>Prima il cappotto, poi una sola giacca tecnica scelta per il mese che ti serve, poi gli stivali in base al selciato, infine la borsa. La scala dei prezzi delle giacche nere va da 230 a 1.100 euro e non è una classifica: la Colmar e la Herno si sovrappongono, la Woolrich aggiunge il freddo vero, la pelle è un altro discorso. Con questo ordine ogni acquisto resta utilizzabile e nessuno deve giustificare quello precedente.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/54b1ItgxbovrKrVWb96GSb0yV0wCUwV9aUhD2yxoKygj8mx33wbUPIlcjkP6xS4b2DjVSpsEir1BL16zkcrVAyYu2YKu3Y5AMEqCR_bBZcA_c_c?url=https%3A%2F%2Fwww.caposerio.com%2F" target="_blank" rel="sponsored nofollow noopener">Vai a Caposerio</a></p>
+        </div>
+        <p>I prezzi indicati sono quelli pubblicati nelle pagine prodotto al momento della scrittura; disponibilità, taglie e prezzo del cappotto Cles vanno verificati sulla pagina, insieme alle condizioni di spedizione e reso del negozio.</p>
+        <p style="font-size:13px;color:#888;">Caposerio 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/54b1ItgxbovrKrVWb96GSb0yV0wCUwV9aUhD2yxoKygj8mx33wbUPIlcjkP6xS4b2DjVSpsEir1BL16zkcrVAyYu2YKu3Y5AMEqCR_bBZcA_c_c?url=https%3A%2F%2Fwww.caposerio.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

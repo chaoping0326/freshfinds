@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonni24: Duschkabine zuerst, Heizkörper danach | FreshFinds</title>
+    <meta name="description" content="Zehn Prozent ab 199 €, Duschkabinen ab $124 und ein Blog voller Planungsfragen: wie man bei Sonni24 die Badrenovierung in der richtigen Reihenfolge bestellt.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 15 de abril de 2026 | Categoria: Home Tech</div>
+    <h1>Sonni24: Duschkabine zuerst, Heizkörper danach</h1>
+
+    <div class="article-body">
+        <p>Zehn Prozent auf den ersten Einkauf, aber erst ab 199 €: Der Rabattcode NEU10 steht ganz oben auf der Startseite von Sonni24, und er verrät, wie der Shop gedacht ist. Ein einzelner Duschkopf oder eine Duschrinne für 53 Dollar löst den Code nicht aus. Wer das Bad wirklich renoviert, kommt ohnehin über die Grenze – und genau für diese Bestellung ist der Gutschein gerechnet. Die Frage ist nur, in welcher Reihenfolge die Teile gekauft werden sollten.</p>
+        <h2>Erst messen, dann Kategorie</h2>
+        <p>Der teuerste Fehler bei einer Duschkabine ist die falsche Breite. Die Startseite zeigt Spannen von 70 bis 120 Zentimetern und von 80 bis 140 Zentimetern, und innerhalb dieser Spannen wird der Preis nach Größe gestaffelt. Wer die Nische vorher ausmisst, kann die Preisspanne also selbst eingrenzen, bevor er die Produktseite öffnet. Wer erst nach dem schönsten Modell sucht und dann misst, landet entweder bei einem Aufpreis für die passende Breite oder bei einem Rückversand. Zwei Zentimeter Toleranz sind bei einer Duschwand keine Kleinigkeit.</p>
+        <h2>Die Produktgruppen und ihre Preise</h2>
+        <table>
+            <thead><tr><th>Produkt auf der Startseite</th><th>Preis</th><th>Wofür</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Walk-In-Duschwand, Nano-Klarglas 8 mm, 70–120 cm</td><td>ab $168, regulär $265</td><td>begehbare Dusche ohne Tür, Glas an einer Seite</td></tr>
+            <tr>
+            <td>Begehbare Dusche, 10 mm, schwarz, 80–140 cm</td><td>ab $191, regulär $213</td><td>dunkler Rahmen, größere Nische</td></tr>
+            <tr>
+            <td>Duschkabine Eckeinstieg mit Schiebetür, 70–120 cm</td><td>ab $269, regulär $325</td><td>Ecke mit wenig Platz, Tür statt offener Zugang</td></tr>
+            <tr>
+            <td>Walk-In, Milchglas 8/10 mm, 70–140 cm</td><td>ab $180, regulär $197</td><td>Sichtschutz, ohne die Dusche zu schließen</td></tr>
+            <tr>
+            <td>SMC-Duschwanne, 80–160 cm, rutschfest</td><td>ab $124, regulär $146</td><td>neue Wanne statt Fliesen im Duschbereich</td></tr>
+            <tr>
+            <td>Duschrinne 110 cm, Ablauf 360 Grad drehbar</td><td>ab $53, regulär $73</td><td>bodengleicher Ablauf, befliesbar</td></tr>
+            <tr>
+            <td>LED-Spiegelschrank, dreitürig, Touchschalter</td><td>$303, regulär $403</td><td>Licht und Stauraum über dem Waschbecken</td></tr>
+            <tr>
+            <td>Flachheizkörper 1800 × 616 mm, Anthrazit</td><td>ab $224, regulär $235</td><td>Heizung mit wenig Tiefe an der Wand</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/3176X_btXgy5sf5jfAo2eXLFvZVO7rkZVq1fwYHWidzcCkNSyIjHYu5yPN21kFNf9o0PxDOoOAEVL6OUb9VgmfhWiQmszg1bML2tQ_b1B_bmA_c_c?url=https%3A%2F%2Fsonni24.de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Sonni24</a>.</p>
+        <h2>Was „ab“ und Streichpreis bedeuten</h2>
+        <p>Die Startseite zeigt Dollarpreise. Fast jede Kachel trägt ein „ab“, und das ist keine Dekoration: Der genannte Betrag gilt für die kleinste Ausführung, größere Breiten kosten mehr. Der durchgestrichene Preis daneben ist der reguläre Preis desselben Produkts, nicht der eines anderen. Für die Kaufentscheidung heißt das, immer zwei Zahlen zu lesen: den Preis der Ausführung, die tatsächlich in die Nische passt, und den regulären Preis als Maßstab für den Rabatt. Wer nur den kleinsten „ab“-Betrag sieht, plant am Ende mit einem Preis, der für die eigene Breite nicht gilt.</p>
+        <h2>Der Blog beantwortet die Fragen, die die Startseite offenlässt</h2>
+        <p>Sonni24 führt einen eigenen Ratgeber, und die Themen darin sind erstaunlich konkret: welche Duschkabine am leichtesten zu reinigen ist, ob rahmenlos, teilgerahmt oder gerahmt besser passt, warum Wasser aus einer Walk-in-Dusche spritzt, wie man eine Duschkabine mit Schiebetür einbaut, wie man einen Duschkopf entkalkt. Dazu kommen Beiträge zu Heizkörpern: Typ 22 oder Typ 33 an der Wärmepumpe, welche Größe und wie viel Watt nötig sind, warum ein Heizkörper nicht warm wird, wie man vertikale Badheizkörper dimensioniert. Wer vor dem Kauf zwei oder drei dieser Beiträge liest, spart sich die Nachfrage beim Kundenservice. Und wer die eigene Nische schon gemessen hat, erkennt beim Lesen sofort, welche der beschriebenen Lösungen überhaupt in Frage kommt – und welche nur für größere Bäder gedacht ist.</p>
+        <h2>Heizkörper: Leistung vor Optik</h2>
+        <p>Der Flachheizkörper für 224 Dollar ist das beste Beispiel dafür, warum die Reihenfolge auch hier zählt. Ein Designheizkörper sieht im Bad besser aus als ein Paneel, aber wenn die Leistung nicht zum Raum passt, wird das Bad nicht warm – und dann hilft die Optik nicht mehr. Der Ratgeber beschreibt genau diesen Zusammenhang. Deshalb gilt: erst den Wärmebedarf schätzen, dann die Bauart, dann die Farbe. Anthrazit ist eine Entscheidung für das Auge, nicht für die Heizleistung.</p>
+        <p>Ein zweiter Punkt kommt bei älteren Bädern dazu: Der Austausch eines Heizkörpers ist selten ein reiner Tausch. Anschlüsse, Ventile und die Frage, ob ein Ventilheizkörper mit Thermostat gebraucht wird, entscheiden darüber, ob das neue Modell passt. Wer nur nach Maß und Farbe bestellt, hat am Montagetag die falsche Armatur. Deshalb lohnt es sich, die Anschlussmaße am alten Heizkörper abzunehmen, bevor die Bestellung abgeschickt wird – ein Maßband und ein Foto von der Anschlusssituation reichen dafür aus.</p>
+        <h2>Wanne, Rinne oder bodengleich</h2>
+        <p>Wer die Dusche neu aufbaut, entscheidet vor der Kabine über den Ablauf. Eine SMC-Duschwanne für 124 Dollar ist die einfachste Lösung, weil sie den vorhandenen Boden nicht antastet und die Kabine darauf gestellt wird. Eine Duschrinne für 53 Dollar ist der aufwendigere Weg: Sie verlangt einen Eingriff in den Bodenaufbau, dafür verschwindet die Stufe. Wer sich für die Rinne entscheidet, sollte sie zusammen mit der Kabine bestellen, weil die Anschlusshöhe beider Teile zusammenpassen muss. Genau hier entstehen die Nachbestellungen, die sich mit einer gemeinsamen Bestellung vermeiden lassen – und der Rabattcode greift dann auch gleich.</p>
+        <h2>Lieferung, Ersatzteile und die Bewertungen</h2>
+        <p>Auf der Seite stehen 260 Bewertungen, und die wiederkehrenden Punkte darin sind praktisch: schnelle Lieferung, oft innerhalb von drei Werktagen, gute Verpackung, Montageanleitung als Video, kostenlose Ersatzteile bei Bedarf. Ebenso ehrlich sind die Ausnahmen: Ein Kunde berichtet von einem Schminktisch, der in drei Paketen kam, was vorher nicht klar beschrieben war. Wer große Möbel oder Duschkabinen bestellt, sollte deshalb mit mehreren Paketen rechnen und die Sendungsverfolgung im Blick behalten, statt nach dem ersten Paket die Vollständigkeit zu erwarten.</p>
+        <h2>Sechs Punkte vor dem Klick</h2>
+        <ul>
+            <li>Nische messen, bevor die Produktseite geöffnet wird – Breite und Höhe, nicht nur die Breite.</li>
+            <li>Beim Preis die Ausführung prüfen, die zur Nische passt, nicht den kleinsten „ab“-Betrag.</li>
+            <li>Den regulären Preis als Vergleich lesen, damit der Rabatt einordenbar bleibt.</li>
+            <li>Bei Duschkabinen klären, ob eine Wanne oder ein bodengleicher Ablauf dazukommt.</li>
+            <li>Beim Heizkörper zuerst die Leistung, dann die Bauart, dann die Farbe wählen.</li>
+            <li>Für den Rabattcode die Bestellung bündeln, damit die 199-Euro-Grenze erreicht wird.</li>
+        </ul>
+        <blockquote><p>Die Duschkabine wird nach dem Maß gekauft, der Heizkörper nach der Leistung – und der Rabatt entscheidet nur, wann bestellt wird.</p></blockquote>
+        <h2>Der Rabattcode und die Reihenfolge</h2>
+        <p>Der Code NEU10 gilt für den ersten Einkauf ab 199 €. Für die Renovierung bedeutet das: die Teile, die ohnehin zusammen gekauft werden – Duschwand, Wanne, Rinne, vielleicht der Spiegelschrank –, gehören in eine Bestellung, nicht in vier. Wer zuerst nur die Duschrinne bestellt und die Kabine eine Woche später, hat den Gutschein für den kleinen Einkauf verbraucht. Die Reihenfolge bleibt trotzdem: erst messen, dann die Kabine, dann der Heizkörper, dann der Kleinkram. Nur die Bestellung selbst sollte gebündelt werden.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/3176X_btXgy5sf5jfAo2eXLFvZVO7rkZVq1fwYHWidzcCkNSyIjHYu5yPN21kFNf9o0PxDOoOAEVL6OUb9VgmfhWiQmszg1bML2tQ_b1B_bmA_c_c?url=https%3A%2F%2Fsonni24.de%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop von Sonni24</a></p>
+        </div>
+        <p>Die genannten Preise und Rabatte stehen so auf der Startseite; Ausführungen, Aktionen und Verfügbarkeit ändern sich, deshalb gilt der zum Bestellzeitpunkt angezeigte Betrag. Wer die Nische und die Heizkörperleistung vorher notiert hat, kann den endgültigen Preis in zwei Minuten prüfen – und erkennt dabei sofort, ob sich die Ausführung gegenüber dem ersten Eindruck verändert hat.</p>
+        <p style="font-size:13px;color:#888;">Sonni24 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/3176X_btXgy5sf5jfAo2eXLFvZVO7rkZVq1fwYHWidzcCkNSyIjHYu5yPN21kFNf9o0PxDOoOAEVL6OUb9VgmfhWiQmszg1bML2tQ_b1B_bmA_c_c?url=https%3A%2F%2Fsonni24.de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>

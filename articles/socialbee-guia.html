@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialBee plans: count profiles before you count dollars | FreshFinds</title>
+    <meta name="description" content="Six SocialBee tiers run from $29 to $449 a month and from 5 to 150 social profiles. How to match a plan to your client load before the December 1 deadline.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root {
+            --navy:#0F1B2D; --navy-mid:#162337; --blue:#3B82F6; --blue-light:#60A5FA;
+            --sky:#E0EDFF; --ice:#F0F6FF; --white:#FFFFFF; --gray:#8896AB;
+            --gray-dark:#4A5568; --line:#D6E2F0; --shadow:0 8px 24px rgba(15,27,45,0.12);
+            --transition:all 0.3s ease;
+        }
+        body { font-family:'DM Sans',sans-serif; background:var(--ice); color:var(--gray-dark); line-height:1.8; }
+        h1,h2,h3,h4 { font-family:'Sora',sans-serif; color:var(--navy); font-weight:700; }
+        .container { max-width:1240px; margin:0 auto; padding:0 24px; }
+        header { position:sticky; top:0; z-index:999; background:rgba(255,255,255,0.88); backdrop-filter:blur(12px); border-bottom:1px solid var(--line); }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
+        .logo { font-family:'Sora',sans-serif; font-size:22px; font-weight:700; color:var(--navy); text-decoration:none; }
+        .logo span { color:var(--blue); }
+        .nav-links a { color:var(--gray-dark); text-decoration:none; margin-left:30px; font-size:15px; font-weight:500; transition:var(--transition); }
+        .nav-links a:hover { color:var(--blue); }
+        .article-wrap { max-width:760px; margin:60px auto; }
+        .post-meta { color:var(--blue); font-size:13px; font-weight:600; margin-bottom:18px; }
+        .article-wrap h1 { font-size:38px; line-height:1.3; margin-bottom:28px; }
+        .article-body p { font-size:17px; margin-bottom:22px; }
+        .article-body h2 { font-size:24px; margin:42px 0 16px; }
+        .article-body ul, .article-body ol { margin:0 0 22px 20px; }
+        .article-body li { margin-bottom:8px; }
+        .article-body li strong { color:var(--navy); }
+        .article-body a:not(.btn-blue) { color:var(--blue); font-weight:600; text-decoration:none; }
+        .article-body a:not(.btn-blue):hover { color:var(--navy); text-decoration:underline; }
+        .verdict-box { background:var(--navy); border-radius:14px; padding:26px 28px; margin:30px 0; color:#fff; }
+        .verdict-box h4 { color:var(--blue-light); font-size:16px; margin-bottom:8px; }
+        .verdict-box p { color:#B9C6DA; margin-bottom:0; font-size:15px; }
+        .score-line { display:flex; align-items:center; gap:14px; margin:18px 0 4px; }
+        .score { font-family:'Sora',sans-serif; font-size:42px; font-weight:700; color:var(--blue-light); }
+        .stars { color:var(--blue-light); font-size:18px; }
+        .score-label { color:#B9C6DA; font-size:14px; }
+        .info-box { background:var(--white); border:1px solid var(--line); border-left:4px solid var(--blue); border-radius:10px; padding:20px 24px; margin:26px 0; }
+        .info-box h4 { color:var(--blue); font-size:16px; margin-bottom:10px; }
+        .info-box p { margin-bottom:0; font-size:15px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:28px; margin:40px 0; }
+        .pros, .cons { background:var(--white); border:1px solid var(--line); border-radius:14px; padding:26px; }
+        .pros h3, .cons h3 { font-size:17px; margin-bottom:14px; }
+        .pros h3 { color:#16A34A; } .cons h3 { color:#DC2626; }
+        .pros li, .cons li { margin-left:18px; margin-bottom:6px; font-size:15px; }
+        .cta-box { text-align:center; background:linear-gradient(135deg,var(--navy),var(--navy-mid)); border-radius:16px; padding:44px 32px; margin:46px 0; box-shadow:var(--shadow); }
+        .cta-box h3 { color:#fff; font-size:24px; margin-bottom:14px; }
+        .cta-box p { color:var(--gray); margin-bottom:24px; }
+        .btn-blue { display:inline-block; padding:14px 38px; background:var(--blue); color:#fff; text-decoration:none; font-weight:600; border-radius:10px; transition:var(--transition); box-shadow:0 4px 16px rgba(59,130,246,0.35); }
+        .btn-blue:hover { background:var(--blue-light); transform:translateY(-3px); }
+        footer { background:var(--navy); padding:60px 0 30px; margin-top:80px; }
+        .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px; }
+        .footer-col h4 { color:#fff; margin-bottom:18px; font-size:17px; }
+        .footer-col p { color:var(--gray); font-size:14px; }
+        .footer-col a { display:block; color:var(--gray); text-decoration:none; margin-bottom:10px; font-size:14px; transition:var(--transition); }
+        .footer-col a:hover { color:var(--blue-light); }
+        .copyright { text-align:center; color:#5A6A80; font-size:13px; padding-top:20px; border-top:1px solid rgba(255,255,255,0.08); }
+        @media(max-width:768px) { .pros-cons { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr 1fr; } .article-wrap h1 { font-size:28px; } .nav-links { display:none; } }
+        @media(max-width:600px) { .footer-grid { grid-template-columns:1fr; } .nav-links { display:none; } }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">Fresh<span>Finds</span></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Início</a>
+            <a href="../index.html#guides">Guias de Compra</a>
+            <a href="../index.html#about">Sobre Nós</a>
+            <a href="../index.html#privacy">Política de Privacidade</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container article-wrap">
+    <div class="post-meta">Publicado em: 19 de abril de 2026 | Categoria: Software</div>
+    <h1>SocialBee plans: count profiles before you count dollars</h1>
+
+    <div class="article-body">
+        <p>Six plans, six profile ceilings and a Black Friday banner that pushes the cheapest tier hardest: the SocialBee pricing page asks for a decision between $29 and $449 a month before a single post has been scheduled. That order is backwards. The figure that decides the tier is not the budget but the number of social profiles you publish to, and that number rarely moves during a two-week trial.</p>
+        <h2>Count profiles before you count dollars</h2>
+        <p>Every tier is built around capacity. Bootstrap covers 5 social profiles, Accelerate 10, Pro 25, Pro50 50, Pro100 100 and Pro150 150. A social profile is one connected account, so one Facebook page, one Instagram account, one LinkedIn page and one TikTok account count as four. Write the list down before you open the pricing table: brand accounts, client accounts and every platform each of them runs. If the total lands on twelve, Accelerate is the honest fit and Pro is fifty dollars a month for room you will not use this quarter.</p>
+        <h2>What each tier costs</h2>
+        <table>
+            <thead><tr><th>Plan</th><th>Monthly</th><th>Profiles</th><th>Who it fits</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Bootstrap</td><td>$29</td><td>5</td><td>a solopreneur running a handful of accounts</td></tr>
+            <tr>
+            <td>Accelerate</td><td>$49</td><td>10</td><td>a growing business adding platforms</td></tr>
+            <tr>
+            <td>Pro</td><td>$99</td><td>25</td><td>a social media manager handling several brands</td></tr>
+            <tr>
+            <td>Pro50</td><td>$179</td><td>50</td><td>an agency with a live client roster</td></tr>
+            <tr>
+            <td>Pro100</td><td>$329</td><td>100</td><td>a team publishing for many brands</td></tr>
+            <tr>
+            <td>Pro150</td><td>$449</td><td>150</td><td>an organisation publishing at scale</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/0898m5aNw0ev1zuev2Tq69upNzWlH8HOwYzEnqb_b0ev1nZFE5XwxX6DLECqtKvDIATwfV1pRMCIYhotqw6Vo_b061bz1l_abbJMKjS4f7MqQ_c_c?url=https%3A%2F%2Fsocialbee.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Socialbee</a>.</p>
+        <h2>The annual switch is worth 16 percent</h2>
+        <p>Monthly or annual billing is offered on all six plans, and the annual option saves 16 percent against paying monthly. The arithmetic on the page deserves a line-by-line read. Bootstrap is $29 a month, which is $348 a year, or $292.32 on annual billing, a saving of $55.68. Accelerate runs from $588 to $493.92 and saves $94.08. Pro goes from $1,188 to $997.92, saving $190.08. Pro50 drops from $2,148 to $1,804.32, Pro100 from $3,948 to $3,316.32 and Pro150 from $5,388 to $4,525.92. The saving scales with the tier, so the annual decision matters most exactly where the monthly price hurts most.</p>
+        <h2>The sale page and its deadline</h2>
+        <p>The offer printed on the page is 50 percent off for one year or 70 percent off for three months, valid until December 1. Beside the yearly totals the discounted figures appear as $174, $294, $594, $1,074, $1,974 and $2,694, which is half of $348, $588, $1,188, $2,148, $3,948 and $5,388. Whatever tier you have settled on, the discount is an argument for deciding before the deadline rather than after it, because the same capacity costs double once the banner disappears. The discounted monthly figures of $24.20, $40.80 and $82.50 sit next to the standard $29, $49 and $99 in the same table, so read which number applies to the billing period you actually pick.</p>
+        <h2>What the subscription pays for</h2>
+        <p>Four modules carry the product. Create builds posts with AI captions, hashtags and Canva imports. Schedule puts them on a visual calendar, sorts them into content categories and suggests the best time to post, with a bulk editor and first-comment scheduling for the fiddly parts. Analyze tracks performance across networks and exports shareable PDF reports. Engage collects comments, messages and mentions in one inbox. Copilot sits above them all: it proposes a strategy, recommends platforms, builds categories and drafts posts to edit. The page's own claim is that a month of posts can be planned in under an hour, which is the claim worth testing in the trial rather than before it.</p>
+        <h2>Trials, demos and the order to use them</h2>
+        <p>The 14-day free trial covers the Pro plan and needs no card, which makes it the cheapest way to find out whether those four modules match your week. Use it in a week when real posts have to go out, not in a quiet one. If questions remain, there is a bookable live demo, an interactive demo on the site and a recorded walkthrough, and between them they answer most of what a sales call would. The trial also shows the limit that matters after purchase: how many people can work inside one workspace, and whether a client's accounts can be kept apart from another client's.</p>
+        <h2>What the feature list does not promise</h2>
+        <p>SocialBee connects Facebook, Instagram, X, LinkedIn, Pinterest, TikTok, YouTube, Threads, Bluesky and Google Business Profile, but each network's API decides what can be scheduled, analysed or answered from the dashboard. Scheduling works broadly; engagement inboxes and analytics are thinner on platforms with restrictive APIs. A team that lives in LinkedIn and Instagram will never notice. A team that has promised a client full TikTok reporting should check that tab before the annual commitment, not after it.</p>
+        <h2>Five checks before you buy</h2>
+        <ul>
+            <li>Count connected profiles, not brands: one brand on four platforms is four profiles.</li>
+            <li>Decide monthly or annual before December 1, because the 16 percent annual saving and the seasonal discount do not always stack.</li>
+            <li>Run the trial through a real posting week, including the platform whose API is most restrictive.</li>
+            <li>Check how many people need to log in and whether they can share one workspace.</li>
+            <li>Buy for the profile count you will have in six months, not the one you have today.</li>
+        </ul>
+        <blockquote><p>The plan does not get cheaper because the banner says so. It gets cheaper because you counted the profiles before you clicked.</p></blockquote>
+        <h2>A buying order that survives December</h2>
+        <p>Count the profiles, then the people, then choose monthly or annual, then spend the trial week actually publishing. Only after that should the price decide anything. Five profiles or fewer means Bootstrap is enough and the discount is a bonus. Ten means Accelerate. A client roster that pushes past twenty-five makes Pro50 cheaper than two subscriptions running side by side. And if the answer is still unclear at the end of the trial, staying on monthly billing until it is clear costs less than a year of a tier that does not fit, however good the December number looks.</p>
+        <div class="cta-box">
+            <p><a class="btn-blue" href="https://app.partnermatic.com/track/0898m5aNw0ev1zuev2Tq69upNzWlH8HOwYzEnqb_b0ev1nZFE5XwxX6DLECqtKvDIATwfV1pRMCIYhotqw6Vo_b061bz1l_abbJMKjS4f7MqQ_c_c?url=https%3A%2F%2Fsocialbee.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop SocialBee</a></p>
+        </div>
+        <p>Prices, tiers and the December 1 deadline are as printed on the pricing page; because campaigns and plan limits change, the figures shown at checkout are the ones that apply.</p>
+        <p style="font-size:13px;color:#888;">Socialbee 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/0898m5aNw0ev1zuev2Tq69upNzWlH8HOwYzEnqb_b0ev1nZFE5XwxX6DLECqtKvDIATwfV1pRMCIYhotqw6Vo_b061bz1l_abbJMKjS4f7MqQ_c_c?url=https%3A%2F%2Fsocialbee.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+    </div>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>FreshFinds</h4>
+                <p>Site independente de análises e guias de compra cobrindo tecnologia, casa, fitness e essenciais do dia a dia. Testes reais, veredictos honestos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Categorias</h4>
+                <a href="#">Tecnologia</a><a href="#">Casa e Cozinha</a><a href="#">Fitness e Ar Livre</a><a href="#">Essenciais do Dia a Dia</a>
+            </div>
+            <div class="footer-col">
+                <h4>Páginas</h4>
+                <a href="../index.html">Início</a><a href="../index.html#guides">Todos os Guias</a><a href="../index.html#about">Sobre Nós</a>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <a href="#">Política de Privacidade</a><a href="#">Divulgação de Afiliados</a><a href="#">Aviso Legal</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 FreshFinds. Alguns links desta página são links de afiliados — podemos receber uma comissão sem custo extra para você.</div>
+    </div>
+</footer>
+
+</body>
+</html>
